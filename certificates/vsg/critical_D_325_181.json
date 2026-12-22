@@ -1,0 +1,246 @@
+{
+  "system": "third_order_lossy_vsg",
+  "case_id": "vsg_critical_D325_181",
+  "operating_point": "G_z1.0_rx0.125",
+  "parameters": {
+    "J": "1",
+    "D": "325/181",
+    "T_E": "1/5",
+    "k_Q": "2",
+    "b_l": "4/5",
+    "g_l": "1/10",
+    "V_g": "1",
+    "delta_star": "1/10",
+    "E_star": "1",
+    "E_ref": "1"
+  },
+  "states": [
+    "delta",
+    "E",
+    "omega"
+  ],
+  "equilibrium": [
+    "1/10",
+    "1",
+    "0"
+  ],
+  "study_box": [
+    [
+      "-16/5",
+      "29/10"
+    ],
+    [
+      "1/20",
+      "3"
+    ],
+    [
+      "-4",
+      "4"
+    ]
+  ],
+  "study_box_volume": 143.96,
+  "candidates": {
+    "Costa": {
+      "display_name": "Alberto et al.",
+      "group": "analytical_screened_zeta1",
+      "status": "PROVED",
+      "verifier_method": "m06b_projected_sublevel_schur_v2",
+      "certificate_id": "5f0bcd1fe635794cd5714136f22983c2eca5c3f9103c0ba9a2df162b089e474c",
+      "replay_verified": true,
+      "proof_box": [
+        [
+          "-16/5",
+          "29/10"
+        ],
+        [
+          "1/20",
+          "3"
+        ],
+        [
+          "-4",
+          "4"
+        ]
+      ],
+      "is_full_enlarged_box": true,
+      "level_exact": "857/1000",
+      "level_float": 0.857,
+      "center_shift_applied": 0,
+      "pct_bigbox": 7.76395,
+      "n_in_4m": 310558,
+      "ci95_pct": [
+        7.737725,
+        7.790175
+      ],
+      "abs_volume": 11.176982,
+      "exact_params": {
+        "gamma": "3/5"
+      },
+      "expression": "2*E**2/5 + 12*E*omega*sin(delta)/25 - 3*E*omega*cos(delta)/50 - E*sin(delta)/10 - 4*E*cos(delta)/5 + E/2 - 4*delta*sin(1/10)/5 + delta*cos(1/10)/10 + omega**2/2 - 12*omega*sin(1/10)/25 + 3*omega*cos(1/10)/50 - 13*log(E)/10 + log(E)*sin(1/10)/10 + 4*log(E)*cos(1/10)/5 - 9/10 + 9*sin(1/10)/50 + 79*cos(1/10)/100",
+      "notes": "gamma=0.60; exact level c=857/1000 (0.857)"
+    },
+    "Luo": {
+      "display_name": "Luo et al.",
+      "group": "analytical_screened_zeta1",
+      "status": "PROVED",
+      "verifier_method": "m06b_projected_sublevel_schur_v2",
+      "certificate_id": "9c20935c65220d95a79150418fb45c26c359cc5c450c75460ccd742e827a88c5",
+      "replay_verified": true,
+      "proof_box": [
+        [
+          "-16/5",
+          "29/10"
+        ],
+        [
+          "1/20",
+          "3"
+        ],
+        [
+          "-4",
+          "4"
+        ]
+      ],
+      "is_full_enlarged_box": true,
+      "level_exact": "171/125",
+      "level_float": 1.368,
+      "center_shift_applied": 0,
+      "pct_bigbox": 12.747775,
+      "n_in_4m": 509911,
+      "ci95_pct": [
+        12.715091,
+        12.780459
+      ],
+      "abs_volume": 18.351697,
+      "exact_params": {
+        "lambda": "33/1000"
+      },
+      "expression": "2*E**2/5 - E*sin(delta)/10 - 4*E*cos(delta)/5 + E/2 + 27885*delta**2/524176 + 429*delta*omega/7240 - 4*delta*sin(1/10)/5 - 5577*delta/524176 + delta*cos(1/10)/10 + omega**2/2 - 429*omega/72400 - 13*log(E)/10 + log(E)*sin(1/10)/10 + 4*log(E)*cos(1/10)/5 - 9429591/10483520 + 9*sin(1/10)/50 + 79*cos(1/10)/100",
+      "notes": "lambda=0.033; exact level c=171/125 (1.368)"
+    },
+    "LM-DM": {
+      "display_name": "LM-DM",
+      "group": "analytical_screened_zeta1",
+      "status": "PROVED",
+      "verifier_method": "m06b_projected_sublevel_schur_v2",
+      "certificate_id": "c6e1478046b67a3cebc4b48d05eb44d86defd8b02cbdbf7631986151210a6bdb",
+      "replay_verified": true,
+      "proof_box": [
+        [
+          "-16/5",
+          "29/10"
+        ],
+        [
+          "1/20",
+          "3"
+        ],
+        [
+          "-4",
+          "4"
+        ]
+      ],
+      "is_full_enlarged_box": true,
+      "level_exact": "1367/1000",
+      "level_float": 1.367,
+      "center_shift_applied": 0,
+      "pct_bigbox": 12.742325,
+      "n_in_4m": 509693,
+      "ci95_pct": [
+        12.709647,
+        12.775003
+      ],
+      "abs_volume": 18.343851,
+      "exact_params": {
+        "a_U": "1",
+        "eta_prime": "3/50",
+        "c_ew": "0",
+        "c_qe": "0",
+        "c_qq": "53/1000"
+      },
+      "expression": "2*E**2/5 - E*sin(delta)/10 - 4*E*cos(delta)/5 + E/2 + 53*delta**2/1000 + 3*delta*omega/50 - 4*delta*sin(1/10)/5 - 53*delta/5000 + delta*cos(1/10)/10 + omega**2/2 - 3*omega/500 - 13*log(E)/10 + log(E)*sin(1/10)/10 + 4*log(E)*cos(1/10)/5 - 89947/100000 + 9*sin(1/10)/50 + 79*cos(1/10)/100",
+      "notes": "Full Sec. III-B.1 + III-B.2 dissipation matching (a_U=1 fixed, eta'=0.06, c_qq=0.053); exact level c=1367/1000 (1.367)"
+    },
+    "LM-DR": {
+      "display_name": "LM-DR",
+      "group": "analytical_screened_zeta1",
+      "status": "PROVED",
+      "verifier_method": "m06b_projected_sublevel_schur_v2",
+      "certificate_id": null,
+      "replay_verified": true,
+      "proof_box": [
+        [
+          "-16/5",
+          "29/10"
+        ],
+        [
+          "1/20",
+          "3"
+        ],
+        [
+          "-4",
+          "4"
+        ]
+      ],
+      "is_full_enlarged_box": true,
+      "level_exact": "457/100",
+      "level_float": 4.57,
+      "center_shift_applied": 0,
+      "pct_bigbox": 22.279125,
+      "n_in_4m": 891165,
+      "ci95_pct": [
+        22.238373,
+        22.319931
+      ],
+      "abs_volume": 32.073028,
+      "exact_params": {
+        "a_U": "69/20",
+        "eta_prime": "22/25",
+        "c_ew": "-1/20",
+        "c_qe": "-1/100",
+        "c_qq": "29/50"
+      },
+      "expression": "69*E**2/50 - E*delta/100 - E*omega/20 - 69*E*sin(delta)/200 - 69*E*cos(delta)/25 + 863*E/500 + 29*delta**2/50 + 22*delta*omega/25 - 69*delta*sin(1/10)/25 - 53*delta/500 + 69*delta*cos(1/10)/200 + omega**2/2 - 19*omega/500 - 897*log(E)/200 + 69*log(E)*sin(1/10)/200 + 69*log(E)*cos(1/10)/25 - 15501/5000 + 621*sin(1/10)/1000 + 5451*cos(1/10)/2000",
+      "notes": "Jointly screened 5-parameter family at D=325/181 (zeta~1); exact level c=457/100 (4.57)"
+    }
+  },
+  "ablations": {
+    "LM-DR (no q2)": {
+      "display_name": "LM-DR (no q2)",
+      "group": "ablation_c_qq_zero",
+      "status": "PROVED",
+      "verifier_method": "m06b_projected_sublevel_schur_v2",
+      "replay_verified": true,
+      "proof_box": [
+        [
+          "-16/5",
+          "29/10"
+        ],
+        [
+          "1/20",
+          "3"
+        ],
+        [
+          "-4",
+          "4"
+        ]
+      ],
+      "is_full_enlarged_box": true,
+      "level_exact": "41/20",
+      "level_float": 2.05,
+      "pct_bigbox": 10.30685,
+      "n_in_4m": 412274,
+      "ci95_pct": [
+        10.277092,
+        10.336684
+      ],
+      "abs_volume": 14.837741,
+      "exact_params": {
+        "a_U": "253/100",
+        "eta_prime": "21/100",
+        "c_ew": "-3/100",
+        "c_qe": "3/50",
+        "c_qq": "0"
+      },
+      "expression": "253*E**2/250 + 3*E*delta/50 - 3*E*omega/100 - 253*E*sin(delta)/1000 - 253*E*cos(delta)/125 + 1259*E/1000 + 21*delta*omega/100 - 253*delta*sin(1/10)/125 - 3*delta/50 + 253*delta*cos(1/10)/1000 + omega**2/2 + 9*omega/1000 - 3289*log(E)/1000 + 253*log(E)*sin(1/10)/1000 + 253*log(E)*cos(1/10)/125 - 2271/1000 + 2277*sin(1/10)/5000 + 19987*cos(1/10)/10000",
+      "notes": "4-parameter ablation omitting the Sec. III-B.2 q^2 term (c_qq=0); certifies 10.307% vs. 22.279% with q^2."
+    }
+  }
+}

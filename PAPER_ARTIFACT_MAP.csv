@@ -1,0 +1,9 @@
+paper_artifact,description,script,data
+Fig. 1,System topology (diagram),none,none
+Fig. 2,Framework (diagram),none,none
+Fig. 3,Lossy VSG integration paths residuals and Lie derivatives,lyapmatch/visualization/fig3_mechanism.py,none (computed from the model)
+Fig. 4,Lossy VSG certified sets of nine methods (D=5),lyapmatch/visualization/fig4_vsg.py,data/vsg/fig3_manifest.csv; data/vsg/render_3d/
+Fig. 5,PLL case P1 certified sets true ROA and areas,lyapmatch/visualization/fig5_pll.py,certificates/pll/p1_representative.json
+Fig. 6,Five-state GFL-GFM system,lyapmatch/visualization/fig6_hybrid.py,certificates/hybrid/h2_cases.json; data/hybrid/h2_summary.json; data/hybrid/h2_sos_summary.json
+Table I,Screened VSG coefficients and certified levels,lyapmatch/visualization/table1.py,certificates/vsg/nominal_D5.json; certificates/vsg/critical_D_325_181.json
+Supplement,PLL 58-case parameter sweep,lyapmatch/visualization/fig5_pll.py,data/pll/pll_sweep_summary.csv

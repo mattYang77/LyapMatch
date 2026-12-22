@@ -1,0 +1,461 @@
+{
+  "system": "H1",
+  "order": 4,
+  "track": "wide_box",
+  "cases": {
+    "H1_N": {
+      "label": "Nominal",
+      "track": "wide_box",
+      "without_row_correction": {
+        "status": "PROVED",
+        "certified": true,
+        "c_cert_exact": "667/1024",
+        "chi_cert_pct": 21.54,
+        "chi_phys_pct": 9.95,
+        "outer_z_box": [
+          [
+            "-7/4",
+            "9/4"
+          ],
+          [
+            "-33/20",
+            "47/20"
+          ],
+          [
+            "7/10",
+            "13/10"
+          ]
+        ],
+        "expression": "24*delta_L*w_L/29 - 68404*delta_L*sin(1/4)/23055 - 98*delta_L*cos(1/10)/4611 + 98*delta_L*cos(1/4)/4611 + 82222*delta_L*sin(1/10)/23055 + 8*delta_M*w_M/11 - 2750*delta_M*sin(7/20)/1537 - 1145*delta_M*sin(1/10)*cos(1/10)/524 - 20975*delta_M*cos(1/10)*cos(1/4)/1610776 - 8725*delta_M*sin(1/10)*sin(1/4)/805388 + 125*delta_M*sin(1/10)*cos(1/4)/1610776 + 20975*delta_M*sin(1/10)**2/1610776 + 20975*delta_M*cos(1/10)**2/1610776 + 350*delta_M*cos(7/20)/1537 + 1464055*delta_M*sin(1/4)*cos(1/10)/805388 + 49*w_L**2/60 - 6*w_L/29 + w_M**2/2 - 14*w_M/55 - 98*sin(delta_L)/4611 - 350*sin(delta_M)/1537 - 1464055*sin(1/4)*sin(delta_L - 7/20)/1610776 - 20975*sin(delta_L - 7/20)*cos(1/10)/3221552 + 20975*sin(delta_L - 7/20)*cos(1/4)/3221552 + 49*sin(delta_L - 7/20)/4611 + 3519605*sin(1/10)*sin(delta_L - 7/20)/3221552 - 3519605*sin(1/10)*sin(delta_L - delta_M)/3221552 - 20975*sin(delta_L - delta_M)*cos(1/4)/3221552 + 20975*sin(delta_L - delta_M)*cos(1/10)/3221552 + 49*sin(delta_L - delta_M)/4611 + 1464055*sin(1/4)*sin(delta_L - delta_M)/1610776 - 1464055*sin(1/4)*sin(delta_M - 1/4)/1610776 - 20975*sin(delta_M - 1/4)*cos(1/10)/3221552 + 20975*sin(delta_M - 1/4)*cos(1/4)/3221552 + 49*sin(delta_M - 1/4)/4611 + 3519605*sin(1/10)*sin(delta_M - 1/4)/3221552 - 68404*cos(delta_L)/23055 - 2750*cos(delta_M)/1537 - 41111*cos(delta_L - 7/20)/23055 - 20975*sin(1/10)*cos(delta_L - 7/20)/3221552 - 125*cos(1/4)*cos(delta_L - 7/20)/3221552 + 125*cos(1/10)*cos(delta_L - 7/20)/3221552 + 8725*sin(1/4)*cos(delta_L - 7/20)/1610776 - 41111*cos(delta_L - delta_M)/23055 - 8725*sin(1/4)*cos(delta_L - delta_M)/1610776 - 125*cos(1/10)*cos(delta_L - delta_M)/3221552 + 125*cos(1/4)*cos(delta_L - delta_M)/3221552 + 20975*sin(1/10)*cos(delta_L - delta_M)/3221552 - 8725*sin(1/4)*cos(delta_M - 1/4)/1610776 - 125*cos(1/10)*cos(delta_M - 1/4)/3221552 + 125*cos(1/4)*cos(delta_M - 1/4)/3221552 + 20975*sin(1/10)*cos(delta_M - 1/4)/3221552 + 41111*cos(delta_M - 1/4)/23055 - 2032227*sin(1/4)*cos(1/10)/3221552 - 40621*sin(1/10)/46110 - 7068575*sin(1/10)**2/6443104 - 29115*cos(1/10)**2/6443104 - 42125*sin(1/10)*cos(1/4)/6443104 + 29115*cos(1/10)*cos(1/4)/6443104 + 2940325*sin(1/10)*sin(1/4)/3221552 + 1603*sin(1/10)*cos(1/10)/2096 + 17591*sin(1/4)/23055 + 2625*sin(7/20)/3074 + 5255*cos(7/20)/3074 + 27489*cos(1/10)/15370 + 45521*cos(1/4)/15370"
+      },
+      "with_row_correction": {
+        "status": "PROVED",
+        "certified": true,
+        "c_cert_exact": "803/1024",
+        "chi_cert_pct": 23.42,
+        "chi_phys_pct": 10.38,
+        "outer_z_box": [
+          [
+            "-7/4",
+            "9/4"
+          ],
+          [
+            "-33/20",
+            "47/20"
+          ],
+          [
+            "7/10",
+            "13/10"
+          ]
+        ],
+        "expression": "delta_L*w_L - 50256*delta_L*sin(1/4)/16907 - 360*delta_L*cos(1/10)/16907 + 360*delta_L*cos(1/4)/16907 + 60408*delta_L*sin(1/10)/16907 + 23*delta_M*w_M/32 - 2750*delta_M*sin(7/20)/1537 - 1145*delta_M*sin(1/10)*cos(1/10)/524 - 20975*delta_M*cos(1/10)*cos(1/4)/1610776 - 8725*delta_M*sin(1/10)*sin(1/4)/805388 + 125*delta_M*sin(1/10)*cos(1/4)/1610776 + 20975*delta_M*sin(1/10)**2/1610776 + 20975*delta_M*cos(1/10)**2/1610776 + 350*delta_M*cos(7/20)/1537 + 1464055*delta_M*sin(1/4)*cos(1/10)/805388 + 9*w_L**2/11 + 18846*w_L*sin(delta_L)/118349 + 22653*w_L*sin(delta_L - delta_M)/118349 - 135*w_L*cos(delta_L)/118349 + 135*w_L*cos(delta_L - delta_M)/118349 - w_L/4 - 18846*w_L*sin(1/4)/118349 - 135*w_L*cos(1/10)/118349 + 135*w_L*cos(1/4)/118349 + 22653*w_L*sin(1/10)/118349 + w_M**2/2 - 161*w_M/640 + 19731762*sin(delta_L)**2/181902413 + 47435382*sin(delta_L)*sin(delta_L - delta_M)/181902413 - 282690*sin(delta_L)*cos(delta_L)/181902413 + 282690*sin(delta_L)*cos(delta_L - delta_M)/181902413 - 39463524*sin(1/4)*sin(delta_L)/181902413 - 360*sin(delta_L)/16907 - 282690*sin(delta_L)*cos(1/10)/181902413 + 282690*sin(delta_L)*cos(1/4)/181902413 + 47435382*sin(1/10)*sin(delta_L)/181902413 - 350*sin(delta_M)/1537 - 1464055*sin(1/4)*sin(delta_L - 7/20)/1610776 - 20975*sin(delta_L - 7/20)*cos(1/10)/3221552 + 20975*sin(delta_L - 7/20)*cos(1/4)/3221552 + 180*sin(delta_L - 7/20)/16907 + 3519605*sin(1/10)*sin(delta_L - 7/20)/3221552 + 57017601*sin(delta_L - delta_M)**2/363804826 - 339795*sin(delta_L - delta_M)*cos(delta_L)/181902413 + 339795*sin(delta_L - delta_M)*cos(delta_L - delta_M)/181902413 - 297032840449*sin(1/10)*sin(delta_L - delta_M)/381267457648 - 1770159955*sin(delta_L - delta_M)*cos(1/4)/381267457648 + 1770159955*sin(delta_L - delta_M)*cos(1/10)/381267457648 + 180*sin(delta_L - delta_M)/16907 + 123557164859*sin(1/4)*sin(delta_L - delta_M)/190633728824 - 1464055*sin(1/4)*sin(delta_M - 1/4)/1610776 - 20975*sin(delta_M - 1/4)*cos(1/10)/3221552 + 20975*sin(delta_M - 1/4)*cos(1/4)/3221552 + 180*sin(delta_M - 1/4)/16907 + 3519605*sin(1/10)*sin(delta_M - 1/4)/3221552 + 2025*cos(delta_L)**2/363804826 - 2025*cos(delta_L)*cos(delta_L - delta_M)/181902413 - 50256*cos(delta_L)/16907 - 339795*sin(1/10)*cos(delta_L)/181902413 - 2025*cos(1/4)*cos(delta_L)/181902413 + 2025*cos(1/10)*cos(delta_L)/181902413 + 282690*sin(1/4)*cos(delta_L)/181902413 - 2750*cos(delta_M)/1537 - 30204*cos(delta_L - 7/20)/16907 - 20975*sin(1/10)*cos(delta_L - 7/20)/3221552 - 125*cos(1/4)*cos(delta_L - 7/20)/3221552 + 125*cos(1/10)*cos(delta_L - 7/20)/3221552 + 8725*sin(1/4)*cos(delta_L - 7/20)/1610776 + 2025*cos(delta_L - delta_M)**2/363804826 - 30204*cos(delta_L - delta_M)/16907 - 1328854145*sin(1/4)*cos(delta_L - delta_M)/190633728824 - 19038025*cos(1/10)*cos(delta_L - delta_M)/381267457648 + 19038025*cos(1/4)*cos(delta_L - delta_M)/381267457648 + 3194580595*sin(1/10)*cos(delta_L - delta_M)/381267457648 - 8725*sin(1/4)*cos(delta_M - 1/4)/1610776 - 125*cos(1/10)*cos(delta_M - 1/4)/3221552 + 125*cos(1/4)*cos(delta_M - 1/4)/3221552 + 20975*sin(1/10)*cos(delta_M - 1/4)/3221552 + 30204*cos(delta_M - 1/4)/16907 - 239919514983*sin(1/4)*cos(1/10)/381267457648 - 14922*sin(1/10)/16907 - 717049890979*sin(1/10)**2/762534915296 - 3441486735*cos(1/10)**2/762534915296 - 3561030985*sin(1/10)*cos(1/4)/762534915296 - 282690*sin(1/4)*cos(1/4)/181902413 + 2025*cos(1/4)**2/363804826 + 3437242335*cos(1/10)*cos(1/4)/762534915296 + 19731762*sin(1/4)**2/181902413 + 248559962753*sin(1/10)*sin(1/4)/381267457648 + 290877357719*sin(1/10)*cos(1/10)/381267457648 + 12924*sin(1/4)/16907 + 2625*sin(7/20)/3074 + 5255*cos(7/20)/3074 + 2754*cos(1/10)/1537 + 50166*cos(1/4)/16907"
+      },
+      "with_row_correction_cross": {
+        "status": "PROVED",
+        "certified": true,
+        "c_cert_exact": "425/512",
+        "chi_cert_pct": 23.91,
+        "chi_phys_pct": 10.36,
+        "outer_z_box": [
+          [
+            "-7/4",
+            "9/4"
+          ],
+          [
+            "-33/20",
+            "47/20"
+          ],
+          [
+            "7/10",
+            "13/10"
+          ]
+        ],
+        "expression": "33*delta_L*w_L/32 - 50256*delta_L*sin(1/4)/16907 - 360*delta_L*cos(1/10)/16907 + 360*delta_L*cos(1/4)/16907 + 60408*delta_L*sin(1/10)/16907 + 22*delta_M*w_M/31 - 2750*delta_M*sin(7/20)/1537 - 1145*delta_M*sin(1/10)*cos(1/10)/524 - 20975*delta_M*cos(1/10)*cos(1/4)/1610776 - 8725*delta_M*sin(1/10)*sin(1/4)/805388 + 125*delta_M*sin(1/10)*cos(1/4)/1610776 + 20975*delta_M*sin(1/10)**2/1610776 + 20975*delta_M*cos(1/10)**2/1610776 + 350*delta_M*cos(7/20)/1537 + 1464055*delta_M*sin(1/4)*cos(1/10)/805388 + 9*w_L**2/11 + 75384*w_L*sin(delta_L)/388861 + 90612*w_L*sin(delta_L - delta_M)/388861 - 540*w_L*cos(delta_L)/388861 + 540*w_L*cos(delta_L - delta_M)/388861 - 33*w_L/128 - 75384*w_L*sin(1/4)/388861 - 540*w_L*cos(1/10)/388861 + 540*w_L*cos(1/4)/388861 + 90612*w_L*sin(1/10)/388861 + w_M**2/2 - 77*w_M/310 + 78927048*sin(delta_L)**2/597679357 + 189741528*sin(delta_L)*sin(delta_L - delta_M)/597679357 - 1130760*sin(delta_L)*cos(delta_L)/597679357 + 1130760*sin(delta_L)*cos(delta_L - delta_M)/597679357 - 157854096*sin(1/4)*sin(delta_L)/597679357 - 360*sin(delta_L)/16907 - 1130760*sin(delta_L)*cos(1/10)/597679357 + 1130760*sin(delta_L)*cos(1/4)/597679357 + 189741528*sin(1/10)*sin(delta_L)/597679357 - 350*sin(delta_M)/1537 - 1464055*sin(1/4)*sin(delta_L - 7/20)/1610776 - 20975*sin(delta_L - 7/20)*cos(1/10)/3221552 + 20975*sin(delta_L - 7/20)*cos(1/4)/3221552 + 180*sin(delta_L - 7/20)/16907 + 3519605*sin(1/10)*sin(delta_L - 7/20)/3221552 + 114035202*sin(delta_L - delta_M)**2/597679357 - 1359180*sin(delta_L - delta_M)*cos(delta_L)/597679357 + 1359180*sin(delta_L - delta_M)*cos(delta_L - delta_M)/597679357 - 890601553121*sin(1/10)*sin(delta_L - delta_M)/1252735932272 - 5307518195*sin(delta_L - delta_M)*cos(1/4)/1252735932272 + 5307518195*sin(delta_L - delta_M)*cos(1/10)/1252735932272 + 180*sin(delta_L - delta_M)/16907 + 370464770011*sin(1/4)*sin(delta_L - delta_M)/626367966136 - 1464055*sin(1/4)*sin(delta_M - 1/4)/1610776 - 20975*sin(delta_M - 1/4)*cos(1/10)/3221552 + 20975*sin(delta_M - 1/4)*cos(1/4)/3221552 + 180*sin(delta_M - 1/4)/16907 + 3519605*sin(1/10)*sin(delta_M - 1/4)/3221552 + 4050*cos(delta_L)**2/597679357 - 8100*cos(delta_L)*cos(delta_L - delta_M)/597679357 - 50256*cos(delta_L)/16907 - 1359180*sin(1/10)*cos(delta_L)/597679357 - 8100*cos(1/4)*cos(delta_L)/597679357 + 8100*cos(1/10)*cos(delta_L)/597679357 + 1130760*sin(1/4)*cos(delta_L)/597679357 - 2750*cos(delta_M)/1537 - 30204*cos(delta_L - 7/20)/16907 - 20975*sin(1/10)*cos(delta_L - 7/20)/3221552 - 125*cos(1/4)*cos(delta_L - 7/20)/3221552 + 125*cos(1/10)*cos(delta_L - 7/20)/3221552 + 8725*sin(1/4)*cos(delta_L - 7/20)/1610776 + 4050*cos(delta_L - delta_M)**2/597679357 - 30204*cos(delta_L - delta_M)/16907 - 4577848705*sin(1/4)*cos(delta_L - delta_M)/626367966136 - 65585225*cos(1/10)*cos(delta_L - delta_M)/1252735932272 + 65585225*cos(1/4)*cos(delta_L - delta_M)/1252735932272 + 11005200755*sin(1/10)*cos(delta_L - delta_M)/1252735932272 - 8725*sin(1/4)*cos(delta_M - 1/4)/1610776 - 125*cos(1/10)*cos(delta_M - 1/4)/3221552 + 125*cos(1/4)*cos(delta_M - 1/4)/3221552 + 20975*sin(1/10)*cos(delta_M - 1/4)/3221552 + 30204*cos(delta_M - 1/4)/16907 - 787883750487*sin(1/4)*cos(1/10)/1252735932272 - 14922*sin(1/10)/16907 - 2270657576291*sin(1/10)**2/2505471864544 - 11304710415*cos(1/10)**2/2505471864544 - 1130760*sin(1/4)*cos(1/4)/597679357 - 10683087065*sin(1/10)*cos(1/4)/2505471864544 + 4050*cos(1/4)**2/597679357 + 11287732815*cos(1/10)*cos(1/4)/2505471864544 + 78927048*sin(1/4)**2/597679357 + 745679477137*sin(1/10)*sin(1/4)/1252735932272 + 955231167991*sin(1/10)*cos(1/10)/1252735932272 + 12924*sin(1/4)/16907 + 2625*sin(7/20)/3074 + 5255*cos(7/20)/3074 + 2754*cos(1/10)/1537 + 50166*cos(1/4)/16907"
+      },
+      "Strong-Q": {
+        "status": "PROVED",
+        "certified": true,
+        "c_cert_exact": "13/128",
+        "chi_cert_pct": 28.41,
+        "chi_phys_pct": 18.33,
+        "outer_z_box": [
+          [
+            "-7/4",
+            "9/4"
+          ],
+          [
+            "-33/20",
+            "47/20"
+          ],
+          [
+            "7/10",
+            "13/10"
+          ]
+        ],
+        "expression": "68*delta_L**2/173 + 2*delta_L*delta_M/15 + 2*delta_L*w_L/11 + 8*delta_L*w_M/109 - 6311*delta_L/25950 + delta_M**2 + 14*delta_M*w_L/199 + 92*delta_M*w_M/189 - 11*delta_M/15 + 5*w_L**2/158 + 6*w_L*w_M/169 - 767*w_L/10945 + 9*w_M**2/131 - 2777*w_M/14715 + 32953/207600"
+      },
+      "Tang2026": {
+        "status": "REFUTED_NONZERO_EQ_GRAD",
+        "certified": false
+      }
+    },
+    "H1_L": {
+      "label": "High loss",
+      "track": "wide_box",
+      "without_row_correction": {
+        "status": "PROVED",
+        "certified": true,
+        "c_cert_exact": "135/256",
+        "chi_cert_pct": 19.68,
+        "chi_phys_pct": 11.84,
+        "outer_z_box": [
+          [
+            "-7/4",
+            "9/4"
+          ],
+          [
+            "-33/20",
+            "47/20"
+          ],
+          [
+            "7/10",
+            "13/10"
+          ]
+        ],
+        "expression": "23*delta_L*w_L/31 - 400*delta_L*sin(1/4)/143 + 480*delta_L*sin(1/10)/143 + 12*delta_M*w_M/17 - 500*delta_M*sin(7/20)/319 - 24*delta_M*sin(1/10)*cos(1/10)/11 + 20*delta_M*sin(1/4)*cos(1/10)/11 + 200*delta_M*cos(7/20)/319 + 10*w_L**2/13 - 23*w_L/124 + w_M**2/2 - 21*w_M/85 - 200*sin(delta_M)/319 - 10*sin(1/4)*sin(delta_L - 7/20)/11 + 12*sin(1/10)*sin(delta_L - 7/20)/11 - 12*sin(1/10)*sin(delta_L - delta_M)/11 + 10*sin(1/4)*sin(delta_L - delta_M)/11 - 10*sin(1/4)*sin(delta_M - 1/4)/11 + 12*sin(1/10)*sin(delta_M - 1/4)/11 - 400*cos(delta_L)/143 - 500*cos(delta_M)/319 - 240*cos(delta_L - 7/20)/143 - 240*cos(delta_L - delta_M)/143 + 240*cos(delta_M - 1/4)/143 - 7*sin(1/4)*cos(1/10)/11 - 120*sin(1/10)/143 - 12*sin(1/10)**2/11 + 10*sin(1/10)*sin(1/4)/11 + 42*sin(1/10)*cos(1/10)/55 + 100*sin(1/4)/143 + 375*sin(7/20)/319 + 430*cos(7/20)/319 + 240*cos(1/10)/143 + 400*cos(1/4)/143"
+      },
+      "with_row_correction": {
+        "status": "PROVED",
+        "certified": true,
+        "c_cert_exact": "181/256",
+        "chi_cert_pct": 22.54,
+        "chi_phys_pct": 12.3,
+        "outer_z_box": [
+          [
+            "-7/4",
+            "9/4"
+          ],
+          [
+            "-33/20",
+            "47/20"
+          ],
+          [
+            "7/10",
+            "13/10"
+          ]
+        ],
+        "expression": "21*delta_L*w_L/23 - 92*delta_L*sin(1/4)/33 + 184*delta_L*sin(1/10)/55 + 16*delta_M*w_M/23 - 500*delta_M*sin(7/20)/319 - 24*delta_M*sin(1/10)*cos(1/10)/11 + 20*delta_M*sin(1/4)*cos(1/10)/11 + 200*delta_M*cos(7/20)/319 + 23*w_L**2/30 + 23*w_L*sin(delta_L)/132 + 23*w_L*sin(delta_L - delta_M)/110 - 21*w_L/92 - 23*w_L*sin(1/4)/132 + 23*w_L*sin(1/10)/110 + w_M**2/2 - 28*w_M/115 + 115*sin(delta_L)**2/968 + 69*sin(delta_L)*sin(delta_L - delta_M)/242 - 115*sin(1/4)*sin(delta_L)/484 + 69*sin(1/10)*sin(delta_L)/242 - 200*sin(delta_M)/319 - 10*sin(1/4)*sin(delta_L - 7/20)/11 + 12*sin(1/10)*sin(delta_L - 7/20)/11 + 207*sin(delta_L - delta_M)**2/1210 - 453*sin(1/10)*sin(delta_L - delta_M)/605 + 151*sin(1/4)*sin(delta_L - delta_M)/242 - 10*sin(1/4)*sin(delta_M - 1/4)/11 + 12*sin(1/10)*sin(delta_M - 1/4)/11 - 92*cos(delta_L)/33 - 500*cos(delta_M)/319 - 92*cos(delta_L - 7/20)/55 - 92*cos(delta_L - delta_M)/55 + 92*cos(delta_M - 1/4)/55 - 7*sin(1/4)*cos(1/10)/11 - 46*sin(1/10)/55 - 1113*sin(1/10)**2/1210 + 115*sin(1/4)**2/968 + 151*sin(1/10)*sin(1/4)/242 + 42*sin(1/10)*cos(1/10)/55 + 23*sin(1/4)/33 + 375*sin(7/20)/319 + 430*cos(7/20)/319 + 92*cos(1/10)/55 + 92*cos(1/4)/33"
+      },
+      "with_row_correction_cross": {
+        "status": "PROVED",
+        "certified": true,
+        "c_cert_exact": "127/512",
+        "chi_cert_pct": 15.83,
+        "chi_phys_pct": 12.25,
+        "outer_z_box": [
+          [
+            "-7/4",
+            "9/4"
+          ],
+          [
+            "-33/20",
+            "47/20"
+          ],
+          [
+            "7/10",
+            "13/10"
+          ]
+        ],
+        "expression": "3*delta_L*w_L/19 + 12*delta_L*w_M/29 - 230*delta_L*sin(1/4)/143 + 276*delta_L*sin(1/10)/143 + 3*delta_M*w_L/11 + 14*delta_M*w_M/19 - 500*delta_M*sin(7/20)/319 - 24*delta_M*sin(1/10)*cos(1/10)/11 + 20*delta_M*sin(1/4)*cos(1/10)/11 + 200*delta_M*cos(7/20)/319 + 23*w_L**2/52 + 345*w_L*sin(delta_L)/9152 + 207*w_L*sin(delta_L - delta_M)/4576 - 141*w_L/1045 - 345*w_L*sin(1/4)/9152 + 207*w_L*sin(1/10)/4576 + w_M**2/2 - 1991*w_M/5510 + 5175*sin(delta_L)**2/201344 + 3105*sin(delta_L)*sin(delta_L - delta_M)/50336 - 5175*sin(1/4)*sin(delta_L)/100672 + 3105*sin(1/10)*sin(delta_L)/50336 - 200*sin(delta_M)/319 - 10*sin(1/4)*sin(delta_L - 7/20)/11 + 12*sin(1/10)*sin(delta_L - 7/20)/11 + 1863*sin(delta_L - delta_M)**2/50336 - 25593*sin(1/10)*sin(delta_L - delta_M)/25168 + 42655*sin(1/4)*sin(delta_L - delta_M)/50336 - 10*sin(1/4)*sin(delta_M - 1/4)/11 + 12*sin(1/10)*sin(delta_M - 1/4)/11 - 230*cos(delta_L)/143 - 500*cos(delta_M)/319 - 138*cos(delta_L - 7/20)/143 - 138*cos(delta_L - delta_M)/143 + 138*cos(delta_M - 1/4)/143 - 7*sin(1/4)*cos(1/10)/11 - 69*sin(1/10)/143 - 53049*sin(1/10)**2/50336 + 5175*sin(1/4)**2/201344 + 42655*sin(1/10)*sin(1/4)/50336 + 42*sin(1/10)*cos(1/10)/55 + 115*sin(1/4)/286 + 375*sin(7/20)/319 + 138*cos(1/10)/143 + 430*cos(7/20)/319 + 230*cos(1/4)/143"
+      },
+      "Strong-Q": {
+        "status": "PROVED",
+        "certified": true,
+        "c_cert_exact": "201/2048",
+        "chi_cert_pct": 28.33,
+        "chi_phys_pct": 19.54,
+        "outer_z_box": [
+          [
+            "-7/4",
+            "9/4"
+          ],
+          [
+            "-33/20",
+            "47/20"
+          ],
+          [
+            "7/10",
+            "13/10"
+          ]
+        ],
+        "expression": "75*delta_L**2/199 + 4*delta_L*delta_M/31 + 18*delta_L*w_L/103 + 6*delta_L*w_M/85 - 14411*delta_L/61690 + delta_M**2 + 12*delta_M*w_L/175 + 20*delta_M*w_M/41 - 227*delta_M/310 + 6*w_L**2/197 + 6*w_L*w_M/175 - 1743*w_L/25750 + 12*w_M**2/175 - 1313*w_M/6970 + 194133/1233800"
+      },
+      "Tang2026": {
+        "status": "REFUTED_NONZERO_EQ_GRAD",
+        "certified": false
+      }
+    },
+    "H1_W": {
+      "label": "Weak grid",
+      "track": "wide_box",
+      "without_row_correction": {
+        "status": "PROVED",
+        "certified": true,
+        "c_cert_exact": "323/1024",
+        "chi_cert_pct": 18.75,
+        "chi_phys_pct": 15.81,
+        "outer_z_box": [
+          [
+            "-33/20",
+            "47/20"
+          ],
+          [
+            "-31/20",
+            "49/20"
+          ],
+          [
+            "7/10",
+            "13/10"
+          ]
+        ],
+        "expression": "8*delta_L*w_L/29 - 1524*delta_L*sin(7/20)/1603 - 20*delta_L*cos(1/10)/1603 + 20*delta_L*cos(7/20)/1603 + 3056*delta_L*sin(1/10)/1603 + 9*delta_M*w_M/16 - 300*delta_M*sin(9/20)/229 - 10196*delta_M*sin(1/10)*cos(1/10)/3817 - 15280*delta_M*cos(1/10)*cos(7/20)/874093 - 7620*delta_M*sin(1/10)*sin(7/20)/874093 + 100*delta_M*sin(1/10)*cos(7/20)/874093 + 15280*delta_M*sin(1/10)**2/874093 + 15280*delta_M*cos(1/10)**2/874093 + 40*delta_M*cos(9/20)/229 + 1164336*delta_M*sin(7/20)*cos(1/10)/874093 + 5*w_L**2/14 - 14*w_L/145 + w_M**2/2 - 81*w_M/320 - 20*sin(delta_L)/1603 - 40*sin(delta_M)/229 - 582168*sin(7/20)*sin(delta_L - 9/20)/874093 - 7640*sin(delta_L - 9/20)*cos(1/10)/874093 + 10*sin(delta_L - 9/20)/1603 + 7640*sin(delta_L - 9/20)*cos(7/20)/874093 + 1167392*sin(1/10)*sin(delta_L - 9/20)/874093 - 1167392*sin(1/10)*sin(delta_L - delta_M)/874093 - 7640*sin(delta_L - delta_M)*cos(7/20)/874093 + 10*sin(delta_L - delta_M)/1603 + 7640*sin(delta_L - delta_M)*cos(1/10)/874093 + 582168*sin(7/20)*sin(delta_L - delta_M)/874093 - 582168*sin(7/20)*sin(delta_M - 7/20)/874093 - 7640*sin(delta_M - 7/20)*cos(1/10)/874093 + 10*sin(delta_M - 7/20)/1603 + 7640*sin(delta_M - 7/20)*cos(7/20)/874093 + 1167392*sin(1/10)*sin(delta_M - 7/20)/874093 - 1524*cos(delta_L)/1603 - 300*cos(delta_M)/229 - 1528*cos(delta_L - 9/20)/1603 - 7640*sin(1/10)*cos(delta_L - 9/20)/874093 - 50*cos(7/20)*cos(delta_L - 9/20)/874093 + 50*cos(1/10)*cos(delta_L - 9/20)/874093 + 3810*sin(7/20)*cos(delta_L - 9/20)/874093 - 1528*cos(delta_L - delta_M)/1603 - 3810*sin(7/20)*cos(delta_L - delta_M)/874093 - 50*cos(1/10)*cos(delta_L - delta_M)/874093 + 50*cos(7/20)*cos(delta_L - delta_M)/874093 + 7640*sin(1/10)*cos(delta_L - delta_M)/874093 - 3810*sin(7/20)*cos(delta_M - 7/20)/874093 - 50*cos(1/10)*cos(delta_M - 7/20)/874093 + 50*cos(7/20)*cos(delta_M - 7/20)/874093 + 7640*sin(1/10)*cos(delta_M - 7/20)/874093 + 1528*cos(delta_M - 7/20)/1603 - 2600706*sin(7/20)*cos(1/10)/4370465 - 5298*sin(1/10)/8015 - 1174268*sin(1/10)**2/874093 - 6826*cos(1/10)**2/874093 - 7685*sin(1/10)*cos(7/20)/874093 + 6826*cos(1/10)*cos(7/20)/874093 + 585597*sin(1/10)*sin(7/20)/874093 + 2767*sin(7/20)/8015 + 22941*sin(1/10)*cos(1/10)/19085 + 175*sin(9/20)/229 + 1517*cos(7/20)/1603 + 1535*cos(1/10)/1603 + 282*cos(9/20)/229"
+      },
+      "with_row_correction": {
+        "status": "PROVED",
+        "certified": true,
+        "c_cert_exact": "251/512",
+        "chi_cert_pct": 23.16,
+        "chi_phys_pct": 16.76,
+        "outer_z_box": [
+          [
+            "-33/20",
+            "47/20"
+          ],
+          [
+            "-31/20",
+            "49/20"
+          ],
+          [
+            "7/10",
+            "13/10"
+          ]
+        ],
+        "expression": "13*delta_L*w_L/30 - 4191*delta_L*sin(7/20)/4580 - 11*delta_L*cos(1/10)/916 + 11*delta_L*cos(7/20)/916 + 2101*delta_L*sin(1/10)/1145 + 9*delta_M*w_M/16 - 300*delta_M*sin(9/20)/229 - 10196*delta_M*sin(1/10)*cos(1/10)/3817 - 15280*delta_M*cos(1/10)*cos(7/20)/874093 - 7620*delta_M*sin(1/10)*sin(7/20)/874093 + 100*delta_M*sin(1/10)*cos(7/20)/874093 + 15280*delta_M*sin(1/10)**2/874093 + 15280*delta_M*cos(1/10)**2/874093 + 40*delta_M*cos(9/20)/229 + 1164336*delta_M*sin(7/20)*cos(1/10)/874093 + 11*w_L**2/32 + 1143*w_L*sin(delta_L)/9160 + 573*w_L*sin(delta_L - delta_M)/2290 - 3*w_L*cos(delta_L)/1832 + 3*w_L*cos(delta_L - delta_M)/1832 - 91*w_L/600 - 1143*w_L*sin(7/20)/9160 - 3*w_L*cos(1/10)/1832 + 3*w_L*cos(7/20)/1832 + 573*w_L*sin(1/10)/2290 + w_M**2/2 - 81*w_M/320 + 1306449*sin(delta_L)**2/20976400 + 654939*sin(delta_L)*sin(delta_L - delta_M)/2622050 - 3429*sin(delta_L)*cos(delta_L)/2097640 + 3429*sin(delta_L)*cos(delta_L - delta_M)/2097640 - 1306449*sin(7/20)*sin(delta_L)/10488200 - 11*sin(delta_L)/916 - 3429*sin(delta_L)*cos(1/10)/2097640 + 3429*sin(delta_L)*cos(7/20)/2097640 + 654939*sin(1/10)*sin(delta_L)/2622050 - 40*sin(delta_M)/229 - 582168*sin(7/20)*sin(delta_L - 9/20)/874093 - 7640*sin(delta_L - 9/20)*cos(1/10)/874093 + 11*sin(delta_L - 9/20)/1832 + 7640*sin(delta_L - 9/20)*cos(7/20)/874093 + 1167392*sin(1/10)*sin(delta_L - 9/20)/874093 + 328329*sin(delta_L - delta_M)**2/1311025 - 1719*sin(delta_L - delta_M)*cos(delta_L)/524410 + 1719*sin(delta_L - delta_M)*cos(delta_L - delta_M)/524410 - 4176855614*sin(1/10)*sin(delta_L - delta_M)/5004182425 - 10934177*sin(delta_L - delta_M)*cos(7/20)/2001672970 + 10934177*sin(delta_L - delta_M)*cos(1/10)/2001672970 + 11*sin(delta_L - delta_M)/1832 + 4165921437*sin(7/20)*sin(delta_L - delta_M)/10008364850 - 582168*sin(7/20)*sin(delta_M - 7/20)/874093 - 7640*sin(delta_M - 7/20)*cos(1/10)/874093 + 11*sin(delta_M - 7/20)/1832 + 7640*sin(delta_M - 7/20)*cos(7/20)/874093 + 1167392*sin(1/10)*sin(delta_M - 7/20)/874093 + 9*cos(delta_L)**2/839056 - 9*cos(delta_L)*cos(delta_L - delta_M)/419528 - 4191*cos(delta_L)/4580 - 1719*sin(1/10)*cos(delta_L)/524410 - 9*cos(7/20)*cos(delta_L)/419528 + 9*cos(1/10)*cos(delta_L)/419528 + 3429*sin(7/20)*cos(delta_L)/2097640 - 300*cos(delta_M)/229 - 2101*cos(delta_L - 9/20)/2290 - 7640*sin(1/10)*cos(delta_L - 9/20)/874093 - 50*cos(7/20)*cos(delta_L - 9/20)/874093 + 50*cos(1/10)*cos(delta_L - 9/20)/874093 + 3810*sin(7/20)*cos(delta_L - 9/20)/874093 + 9*cos(delta_L - delta_M)**2/839056 - 2101*cos(delta_L - delta_M)/2290 - 47988093*sin(7/20)*cos(delta_L - delta_M)/8006691880 - 125953*cos(1/10)*cos(delta_L - delta_M)/1601338376 + 125953*cos(7/20)*cos(delta_L - delta_M)/1601338376 + 24057023*sin(1/10)*cos(delta_L - delta_M)/2001672970 - 3810*sin(7/20)*cos(delta_M - 7/20)/874093 - 50*cos(1/10)*cos(delta_M - 7/20)/874093 + 50*cos(7/20)*cos(delta_M - 7/20)/874093 + 7640*sin(1/10)*cos(delta_M - 7/20)/874093 + 2101*cos(delta_M - 7/20)/2290 - 4751404899*sin(7/20)*cos(1/10)/8006691880 - 29139*sin(1/10)/45800 - 5469452507*sin(1/10)**2/5004182425 - 24976111*cos(1/10)**2/3202676752 - 3429*sin(7/20)*cos(7/20)/2097640 - 11037227*sin(1/10)*cos(7/20)/2001672970 + 9*cos(7/20)**2/839056 + 12470879*cos(1/10)*cos(7/20)/1601338376 + 1306449*sin(7/20)**2/20976400 + 4205183487*sin(1/10)*sin(7/20)/10008364850 + 30437*sin(7/20)/91600 + 2399536539*sin(1/10)*cos(1/10)/2001672970 + 175*sin(9/20)/229 + 16687*cos(7/20)/18320 + 3377*cos(1/10)/3664 + 282*cos(9/20)/229"
+      },
+      "with_row_correction_cross": {
+        "status": "UNKNOWN_MIN_WIDTH",
+        "certified": false,
+        "c_cert_exact": null,
+        "chi_cert_pct": null,
+        "chi_phys_pct": null,
+        "outer_z_box": null,
+        "expression": "-6*delta_L*w_L/11 + 2*delta_L*w_M/11 - 6096*delta_L*sin(7/20)/12595 - 16*delta_L*cos(1/10)/2519 + 16*delta_L*cos(7/20)/2519 + 12224*delta_L*sin(1/10)/12595 + delta_M*w_L/2 + delta_M*w_M/2 - 300*delta_M*sin(9/20)/229 - 10196*delta_M*sin(1/10)*cos(1/10)/3817 - 15280*delta_M*cos(1/10)*cos(7/20)/874093 - 7620*delta_M*sin(1/10)*sin(7/20)/874093 + 100*delta_M*sin(1/10)*cos(7/20)/874093 + 15280*delta_M*sin(1/10)**2/874093 + 15280*delta_M*cos(1/10)**2/874093 + 40*delta_M*cos(9/20)/229 + 1164336*delta_M*sin(7/20)*cos(1/10)/874093 + 2*w_L**2/11 + 381*w_L*sin(delta_L)/1145 + 764*w_L*sin(delta_L - delta_M)/1145 - w_L*cos(delta_L)/229 + w_L*cos(delta_L - delta_M)/229 - 381*w_L*sin(7/20)/1145 - 3*w_L/88 - w_L*cos(1/10)/229 + w_L*cos(7/20)/229 + 764*w_L*sin(1/10)/1145 + w_M**2/2 - 127*w_M/440 + 435483*sin(delta_L)**2/2622050 + 873252*sin(delta_L)*sin(delta_L - delta_M)/1311025 - 1143*sin(delta_L)*cos(delta_L)/262205 + 1143*sin(delta_L)*cos(delta_L - delta_M)/262205 - 435483*sin(7/20)*sin(delta_L)/1311025 - 16*sin(delta_L)/2519 - 1143*sin(delta_L)*cos(1/10)/262205 + 1143*sin(delta_L)*cos(7/20)/262205 + 873252*sin(1/10)*sin(delta_L)/1311025 - 40*sin(delta_M)/229 - 582168*sin(7/20)*sin(delta_L - 9/20)/874093 - 7640*sin(delta_L - 9/20)*cos(1/10)/874093 + 8*sin(delta_L - 9/20)/2519 + 7640*sin(delta_L - 9/20)*cos(7/20)/874093 + 1167392*sin(1/10)*sin(delta_L - 9/20)/874093 + 875544*sin(delta_L - delta_M)**2/1311025 - 2292*sin(delta_L - delta_M)*cos(delta_L)/262205 + 2292*sin(delta_L - delta_M)*cos(delta_L - delta_M)/262205 - 291084*sin(7/20)*sin(delta_L - delta_M)/5004182425 - 764*sin(delta_L - delta_M)*cos(1/10)/1000836485 + 764*sin(delta_L - delta_M)*cos(7/20)/1000836485 + 583696*sin(1/10)*sin(delta_L - delta_M)/5004182425 + 8*sin(delta_L - delta_M)/2519 - 582168*sin(7/20)*sin(delta_M - 7/20)/874093 - 7640*sin(delta_M - 7/20)*cos(1/10)/874093 + 8*sin(delta_M - 7/20)/2519 + 7640*sin(delta_M - 7/20)*cos(7/20)/874093 + 1167392*sin(1/10)*sin(delta_M - 7/20)/874093 + 3*cos(delta_L)**2/104882 - 3*cos(delta_L)*cos(delta_L - delta_M)/52441 - 6096*cos(delta_L)/12595 - 2292*sin(1/10)*cos(delta_L)/262205 - 3*cos(7/20)*cos(delta_L)/52441 + 3*cos(1/10)*cos(delta_L)/52441 + 1143*sin(7/20)*cos(delta_L)/262205 - 300*cos(delta_M)/229 - 6112*cos(delta_L - 9/20)/12595 - 7640*sin(1/10)*cos(delta_L - 9/20)/874093 - 50*cos(7/20)*cos(delta_L - 9/20)/874093 + 50*cos(1/10)*cos(delta_L - 9/20)/874093 + 3810*sin(7/20)*cos(delta_L - 9/20)/874093 + 3*cos(delta_L - delta_M)**2/104882 - 6112*cos(delta_L - delta_M)/12595 - 8725281*sin(7/20)*cos(delta_L - delta_M)/1000836485 - 22901*cos(1/10)*cos(delta_L - delta_M)/200167297 + 22901*cos(7/20)*cos(delta_L - delta_M)/200167297 + 17496364*sin(1/10)*cos(delta_L - delta_M)/1000836485 - 3810*sin(7/20)*cos(delta_M - 7/20)/874093 - 50*cos(1/10)*cos(delta_M - 7/20)/874093 + 50*cos(7/20)*cos(delta_M - 7/20)/874093 + 7640*sin(1/10)*cos(delta_M - 7/20)/874093 + 6112*cos(delta_M - 7/20)/12595 - 591198843*sin(7/20)*cos(1/10)/1000836485 - 21192*sin(1/10)/62975 - 3114857*cos(1/10)**2/400334594 - 3380732852*sin(1/10)**2/5004182425 - 1143*sin(7/20)*cos(7/20)/262205 - 50761*sin(1/10)*cos(7/20)/1000836485 + 3*cos(7/20)**2/104882 + 19339941*sin(1/10)*sin(7/20)/5004182425 + 1551703*cos(1/10)*cos(7/20)/200167297 + 435483*sin(7/20)**2/2622050 + 11068*sin(7/20)/62975 + 1194300417*sin(1/10)*cos(1/10)/1000836485 + 175*sin(9/20)/229 + 6068*cos(7/20)/12595 + 1228*cos(1/10)/2519 + 282*cos(9/20)/229"
+      },
+      "Strong-Q": {
+        "status": "PROVED",
+        "certified": true,
+        "c_cert_exact": "3/256",
+        "chi_cert_pct": 21.95,
+        "chi_phys_pct": 21.93,
+        "outer_z_box": [
+          [
+            "-33/20",
+            "47/20"
+          ],
+          [
+            "-31/20",
+            "49/20"
+          ],
+          [
+            "7/10",
+            "13/10"
+          ]
+        ],
+        "expression": "10*delta_L**2/1519 + delta_L*delta_M/237 + 2*delta_L*w_L/1435 + delta_L*w_M/896 - 2231*delta_L/342860 + delta_M**2 + delta_M*w_L/334 + 46*delta_M*w_M/99 - 4273*delta_M/4740 + w_L**2/860 + w_L*w_M/793 - 2513*w_L/1369400 + 111*w_M**2/1879 - 5899*w_M/28160 + 19981/97960"
+      },
+      "Tang2026": {
+        "status": "REFUTED_NONZERO_EQ_GRAD",
+        "certified": false
+      }
+    },
+    "H1_P": {
+      "label": "High kp/ki",
+      "track": "wide_box",
+      "without_row_correction": {
+        "status": "PROVED",
+        "certified": true,
+        "c_cert_exact": "2819/2048",
+        "chi_cert_pct": 27.93,
+        "chi_phys_pct": 9.99,
+        "outer_z_box": [
+          [
+            "-7/4",
+            "9/4"
+          ],
+          [
+            "-33/20",
+            "47/20"
+          ],
+          [
+            "7/10",
+            "13/10"
+          ]
+        ],
+        "expression": "65*delta_L*w_L/32 - 44672*delta_L*sin(1/4)/13833 - 320*delta_L*cos(1/10)/13833 + 320*delta_L*cos(1/4)/13833 + 53696*delta_L*sin(1/10)/13833 + 15*delta_M*w_M/31 - 2750*delta_M*sin(7/20)/1537 - 1145*delta_M*sin(1/10)*cos(1/10)/524 - 20975*delta_M*cos(1/10)*cos(1/4)/1610776 - 8725*delta_M*sin(1/10)*sin(1/4)/805388 + 125*delta_M*sin(1/10)*cos(1/4)/1610776 + 20975*delta_M*sin(1/10)**2/1610776 + 20975*delta_M*cos(1/10)**2/1610776 + 350*delta_M*cos(7/20)/1537 + 1464055*delta_M*sin(1/4)*cos(1/10)/805388 + 16*w_L**2/9 - 65*w_L/128 + w_M**2/2 - 21*w_M/124 - 320*sin(delta_L)/13833 - 350*sin(delta_M)/1537 - 1464055*sin(1/4)*sin(delta_L - 7/20)/1610776 - 20975*sin(delta_L - 7/20)*cos(1/10)/3221552 + 20975*sin(delta_L - 7/20)*cos(1/4)/3221552 + 160*sin(delta_L - 7/20)/13833 + 3519605*sin(1/10)*sin(delta_L - 7/20)/3221552 - 3519605*sin(1/10)*sin(delta_L - delta_M)/3221552 - 20975*sin(delta_L - delta_M)*cos(1/4)/3221552 + 20975*sin(delta_L - delta_M)*cos(1/10)/3221552 + 160*sin(delta_L - delta_M)/13833 + 1464055*sin(1/4)*sin(delta_L - delta_M)/1610776 - 1464055*sin(1/4)*sin(delta_M - 1/4)/1610776 - 20975*sin(delta_M - 1/4)*cos(1/10)/3221552 + 20975*sin(delta_M - 1/4)*cos(1/4)/3221552 + 160*sin(delta_M - 1/4)/13833 + 3519605*sin(1/10)*sin(delta_M - 1/4)/3221552 - 44672*cos(delta_L)/13833 - 2750*cos(delta_M)/1537 - 26848*cos(delta_L - 7/20)/13833 - 20975*sin(1/10)*cos(delta_L - 7/20)/3221552 - 125*cos(1/4)*cos(delta_L - 7/20)/3221552 + 125*cos(1/10)*cos(delta_L - 7/20)/3221552 + 8725*sin(1/4)*cos(delta_L - 7/20)/1610776 - 26848*cos(delta_L - delta_M)/13833 - 8725*sin(1/4)*cos(delta_L - delta_M)/1610776 - 125*cos(1/10)*cos(delta_L - delta_M)/3221552 + 125*cos(1/4)*cos(delta_L - delta_M)/3221552 + 20975*sin(1/10)*cos(delta_L - delta_M)/3221552 - 8725*sin(1/4)*cos(delta_M - 1/4)/1610776 - 125*cos(1/10)*cos(delta_M - 1/4)/3221552 + 125*cos(1/4)*cos(delta_M - 1/4)/3221552 + 20975*sin(1/10)*cos(delta_M - 1/4)/3221552 + 26848*cos(delta_M - 1/4)/13833 - 2032227*sin(1/4)*cos(1/10)/3221552 - 13264*sin(1/10)/13833 - 7068575*sin(1/10)**2/6443104 - 29115*cos(1/10)**2/6443104 - 42125*sin(1/10)*cos(1/4)/6443104 + 29115*cos(1/10)*cos(1/4)/6443104 + 2940325*sin(1/10)*sin(1/4)/3221552 + 1603*sin(1/10)*cos(1/10)/2096 + 11488*sin(1/4)/13833 + 2625*sin(7/20)/3074 + 5255*cos(7/20)/3074 + 2992*cos(1/10)/1537 + 14864*cos(1/4)/4611"
+      },
+      "with_row_correction": {
+        "status": "PROVED",
+        "certified": true,
+        "c_cert_exact": "1467/1024",
+        "chi_cert_pct": 30.15,
+        "chi_phys_pct": 11.73,
+        "outer_z_box": [
+          [
+            "-7/4",
+            "9/4"
+          ],
+          [
+            "-33/20",
+            "47/20"
+          ],
+          [
+            "7/10",
+            "13/10"
+          ]
+        ],
+        "expression": "16*delta_L*w_L/21 - 2094*delta_L*sin(1/4)/1537 - 15*delta_L*cos(1/10)/1537 + 15*delta_L*cos(1/4)/1537 + 2517*delta_L*sin(1/10)/1537 + 15*delta_M*w_M/22 - 2750*delta_M*sin(7/20)/1537 - 1145*delta_M*sin(1/10)*cos(1/10)/524 - 20975*delta_M*cos(1/10)*cos(1/4)/1610776 - 8725*delta_M*sin(1/10)*sin(1/4)/805388 + 125*delta_M*sin(1/10)*cos(1/4)/1610776 + 20975*delta_M*sin(1/10)**2/1610776 + 20975*delta_M*cos(1/10)**2/1610776 + 350*delta_M*cos(7/20)/1537 + 1464055*delta_M*sin(1/4)*cos(1/10)/805388 + 3*w_L**2/4 + 8376*w_L*sin(delta_L)/19981 + 10068*w_L*sin(delta_L - delta_M)/19981 - 60*w_L*cos(delta_L)/19981 + 60*w_L*cos(delta_L - delta_M)/19981 - 4*w_L/21 - 8376*w_L*sin(1/4)/19981 - 60*w_L*cos(1/10)/19981 + 60*w_L*cos(1/4)/19981 + 10068*w_L*sin(1/10)/19981 + w_M**2/2 - 21*w_M/88 + 23385792*sin(delta_L)**2/30710797 + 56219712*sin(delta_L)*sin(delta_L - delta_M)/30710797 - 335040*sin(delta_L)*cos(delta_L)/30710797 + 335040*sin(delta_L)*cos(delta_L - delta_M)/30710797 - 46771584*sin(1/4)*sin(delta_L)/30710797 - 335040*sin(delta_L)*cos(1/10)/30710797 - 15*sin(delta_L)/1537 + 335040*sin(delta_L)*cos(1/4)/30710797 + 56219712*sin(1/10)*sin(delta_L)/30710797 - 350*sin(delta_M)/1537 - 1464055*sin(1/4)*sin(delta_L - 7/20)/1610776 - 20975*sin(delta_L - 7/20)*cos(1/10)/3221552 + 15*sin(delta_L - 7/20)/3074 + 20975*sin(delta_L - 7/20)*cos(1/4)/3221552 + 3519605*sin(1/10)*sin(delta_L - 7/20)/3221552 + 33788208*sin(delta_L - delta_M)**2/30710797 - 402720*sin(delta_L - delta_M)*cos(delta_L)/30710797 + 402720*sin(delta_L - delta_M)*cos(delta_L - delta_M)/30710797 - 29664975221*sin(1/4)*sin(delta_L - delta_M)/32184915256 - 424999645*sin(delta_L - delta_M)*cos(1/10)/64369830512 + 15*sin(delta_L - delta_M)/3074 + 424999645*sin(delta_L - delta_M)*cos(1/4)/64369830512 + 71314940431*sin(1/10)*sin(delta_L - delta_M)/64369830512 - 1464055*sin(1/4)*sin(delta_M - 1/4)/1610776 - 20975*sin(delta_M - 1/4)*cos(1/10)/3221552 + 15*sin(delta_M - 1/4)/3074 + 20975*sin(delta_M - 1/4)*cos(1/4)/3221552 + 3519605*sin(1/10)*sin(delta_M - 1/4)/3221552 + 1200*cos(delta_L)**2/30710797 - 2400*cos(delta_L)*cos(delta_L - delta_M)/30710797 - 2094*cos(delta_L)/1537 - 402720*sin(1/10)*cos(delta_L)/30710797 - 2400*cos(1/4)*cos(delta_L)/30710797 + 2400*cos(1/10)*cos(delta_L)/30710797 + 335040*sin(1/4)*cos(delta_L)/30710797 - 2750*cos(delta_M)/1537 - 2517*cos(delta_L - 7/20)/3074 - 20975*sin(1/10)*cos(delta_L - 7/20)/3221552 - 125*cos(1/4)*cos(delta_L - 7/20)/3221552 + 125*cos(1/10)*cos(delta_L - 7/20)/3221552 + 8725*sin(1/4)*cos(delta_L - 7/20)/1610776 + 1200*cos(delta_L - delta_M)**2/30710797 - 2517*cos(delta_L - delta_M)/3074 - 525456145*sin(1/4)*cos(delta_L - delta_M)/32184915256 - 7528025*cos(1/10)*cos(delta_L - delta_M)/64369830512 + 7528025*cos(1/4)*cos(delta_L - delta_M)/64369830512 + 1263202595*sin(1/10)*cos(delta_L - delta_M)/64369830512 - 8725*sin(1/4)*cos(delta_M - 1/4)/1610776 - 125*cos(1/10)*cos(delta_M - 1/4)/3221552 + 125*cos(1/4)*cos(delta_M - 1/4)/3221552 + 20975*sin(1/10)*cos(delta_M - 1/4)/3221552 + 2517*cos(delta_M - 1/4)/3074 - 39903683847*sin(1/4)*cos(1/10)/64369830512 - 2487*sin(1/10)/6148 - 59085882527*sin(1/10)*sin(1/4)/64369830512 - 576716415*cos(1/10)**2/128739661024 - 335040*sin(1/4)*cos(1/4)/30710797 + 402970861*sin(1/10)**2/128739661024 + 1200*cos(1/4)**2/30710797 + 846502615*sin(1/10)*cos(1/4)/128739661024 + 571686015*cos(1/10)*cos(1/4)/128739661024 + 23385792*sin(1/4)**2/30710797 + 48385306471*sin(1/10)*cos(1/10)/64369830512 + 1077*sin(1/4)/3074 + 2625*sin(7/20)/3074 + 5049*cos(1/10)/6148 + 8361*cos(1/4)/6148 + 5255*cos(7/20)/3074"
+      },
+      "with_row_correction_cross": {
+        "status": "PROVED",
+        "certified": true,
+        "c_cert_exact": "333/2048",
+        "chi_cert_pct": 11.67,
+        "chi_phys_pct": 11.79,
+        "outer_z_box": [
+          [
+            "-7/4",
+            "9/4"
+          ],
+          [
+            "-33/20",
+            "47/20"
+          ],
+          [
+            "7/10",
+            "13/10"
+          ]
+        ],
+        "expression": "-10*delta_L*w_L/29 + delta_L*w_M/9 - 20940*delta_L*sin(1/4)/47647 - 150*delta_L*cos(1/10)/47647 + 150*delta_L*cos(1/4)/47647 + 25170*delta_L*sin(1/10)/47647 + 11*delta_M*w_L/29 + 11*delta_M*w_M/14 - 2750*delta_M*sin(7/20)/1537 - 1145*delta_M*sin(1/10)*cos(1/10)/524 - 20975*delta_M*cos(1/10)*cos(1/4)/1610776 - 8725*delta_M*sin(1/10)*sin(1/4)/805388 + 125*delta_M*sin(1/10)*cos(1/4)/1610776 + 20975*delta_M*sin(1/10)**2/1610776 + 20975*delta_M*cos(1/10)**2/1610776 + 350*delta_M*cos(7/20)/1537 + 1464055*delta_M*sin(1/4)*cos(1/10)/805388 + 15*w_L**2/62 + 19544*w_L*sin(delta_L)/47647 + 23492*w_L*sin(delta_L - delta_M)/47647 - 140*w_L*cos(delta_L)/47647 + 140*w_L*cos(delta_L - delta_M)/47647 - 19544*w_L*sin(1/4)/47647 - 27*w_L/580 - 140*w_L*cos(1/10)/47647 + 140*w_L*cos(1/4)/47647 + 23492*w_L*sin(1/10)/47647 + w_M**2/2 - 109*w_M/360 + 54566848*sin(delta_L)**2/73233439 + 131179328*sin(delta_L)*sin(delta_L - delta_M)/73233439 - 781760*sin(delta_L)*cos(delta_L)/73233439 + 781760*sin(delta_L)*cos(delta_L - delta_M)/73233439 - 109133696*sin(1/4)*sin(delta_L)/73233439 - 781760*sin(delta_L)*cos(1/10)/73233439 - 150*sin(delta_L)/47647 + 781760*sin(delta_L)*cos(1/4)/73233439 + 131179328*sin(1/10)*sin(delta_L)/73233439 - 350*sin(delta_M)/1537 - 1464055*sin(1/4)*sin(delta_L - 7/20)/1610776 - 20975*sin(delta_L - 7/20)*cos(1/10)/3221552 + 75*sin(delta_L - 7/20)/47647 + 20975*sin(delta_L - 7/20)*cos(1/4)/3221552 + 3519605*sin(1/10)*sin(delta_L - 7/20)/3221552 + 78839152*sin(delta_L - delta_M)**2/73233439 - 939680*sin(delta_L - delta_M)*cos(delta_L)/73233439 + 939680*sin(delta_L - delta_M)*cos(delta_L - delta_M)/73233439 - 67718107159*sin(1/4)*sin(delta_L - delta_M)/76748644072 - 970173455*sin(delta_L - delta_M)*cos(1/10)/153497288144 + 75*sin(delta_L - delta_M)/47647 + 970173455*sin(delta_L - delta_M)*cos(1/4)/153497288144 + 162795105749*sin(1/10)*sin(delta_L - delta_M)/153497288144 - 1464055*sin(1/4)*sin(delta_M - 1/4)/1610776 - 20975*sin(delta_M - 1/4)*cos(1/10)/3221552 + 75*sin(delta_M - 1/4)/47647 + 20975*sin(delta_M - 1/4)*cos(1/4)/3221552 + 3519605*sin(1/10)*sin(delta_M - 1/4)/3221552 + 2800*cos(delta_L)**2/73233439 - 5600*cos(delta_L)*cos(delta_L - delta_M)/73233439 - 20940*cos(delta_L)/47647 - 939680*sin(1/10)*cos(delta_L)/73233439 - 5600*cos(1/4)*cos(delta_L)/73233439 + 5600*cos(1/10)*cos(delta_L)/73233439 + 781760*sin(1/4)*cos(delta_L)/73233439 - 2750*cos(delta_M)/1537 - 12585*cos(delta_L - 7/20)/47647 - 20975*sin(1/10)*cos(delta_L - 7/20)/3221552 - 125*cos(1/4)*cos(delta_L - 7/20)/3221552 + 125*cos(1/10)*cos(delta_L - 7/20)/3221552 + 8725*sin(1/4)*cos(delta_L - 7/20)/1610776 + 2800*cos(delta_L - delta_M)**2/73233439 - 12585*cos(delta_L - delta_M)/47647 - 1235004555*sin(1/4)*cos(delta_L - delta_M)/76748644072 - 17693475*cos(1/10)*cos(delta_L - delta_M)/153497288144 + 17693475*cos(1/4)*cos(delta_L - delta_M)/153497288144 + 2968965105*sin(1/10)*cos(delta_L - delta_M)/153497288144 - 8725*sin(1/4)*cos(delta_M - 1/4)/1610776 - 125*cos(1/10)*cos(delta_M - 1/4)/3221552 + 125*cos(1/4)*cos(delta_M - 1/4)/3221552 + 20975*sin(1/10)*cos(delta_M - 1/4)/3221552 + 12585*cos(delta_M - 1/4)/47647 - 95190950909*sin(1/4)*cos(1/10)/153497288144 - 134854206213*sin(1/10)*sin(1/4)/153497288144 - 12435*sin(1/10)/95294 - 1375504805*cos(1/10)**2/306994576288 - 781760*sin(1/4)*cos(1/4)/73233439 - 6302667841*sin(1/10)**2/306994576288 + 2800*cos(1/4)**2/73233439 + 1932008685*sin(1/10)*cos(1/4)/306994576288 + 1363767205*cos(1/10)*cos(1/4)/306994576288 + 5385*sin(1/4)/47647 + 54566848*sin(1/4)**2/73233439 + 115423633437*sin(1/10)*cos(1/10)/153497288144 + 25245*cos(1/10)/95294 + 2625*sin(7/20)/3074 + 41805*cos(1/4)/95294 + 5255*cos(7/20)/3074"
+      },
+      "Strong-Q": {
+        "status": "PROVED",
+        "certified": true,
+        "c_cert_exact": "443/2048",
+        "chi_cert_pct": 34.59,
+        "chi_phys_pct": 21.4,
+        "outer_z_box": [
+          [
+            "-7/4",
+            "9/4"
+          ],
+          [
+            "-33/20",
+            "47/20"
+          ],
+          [
+            "7/10",
+            "13/10"
+          ]
+        ],
+        "expression": "delta_L**2 - 15*delta_L*delta_M/61 + 44*delta_L*w_L/183 + 7*delta_L*w_M/38 - 101*delta_L/244 + 40*delta_M**2/63 - 6*delta_M*w_L/193 + 12*delta_M*w_M/49 - 841*delta_M/2196 + 2*w_L**2/73 + 3*w_L*w_M/91 - 17387*w_L/353190 + 4*w_M**2/75 - 701*w_M/5320 + 326/2745"
+      },
+      "Tang2026": {
+        "status": "REFUTED_NONZERO_EQ_GRAD",
+        "certified": false
+      }
+    },
+    "H1_D": {
+      "label": "Low D_M",
+      "track": "wide_box",
+      "without_row_correction": {
+        "status": "PROVED",
+        "certified": true,
+        "c_cert_exact": "23/128",
+        "chi_cert_pct": 24.57,
+        "chi_phys_pct": 24.47,
+        "outer_z_box": [
+          [
+            "-7/4",
+            "9/4"
+          ],
+          [
+            "-33/20",
+            "47/20"
+          ],
+          [
+            "7/10",
+            "13/10"
+          ]
+        ],
+        "expression": "delta_L*w_L/29 - 698*delta_L*sin(1/4)/7685 - delta_L*cos(1/10)/1537 + delta_L*cos(1/4)/1537 + 839*delta_L*sin(1/10)/7685 + delta_M*w_M/11 - 2750*delta_M*sin(7/20)/1537 - 1145*delta_M*sin(1/10)*cos(1/10)/524 - 20975*delta_M*cos(1/10)*cos(1/4)/1610776 - 8725*delta_M*sin(1/10)*sin(1/4)/805388 + 125*delta_M*sin(1/10)*cos(1/4)/1610776 + 20975*delta_M*sin(1/10)**2/1610776 + 20975*delta_M*cos(1/10)**2/1610776 + 350*delta_M*cos(7/20)/1537 + 1464055*delta_M*sin(1/4)*cos(1/10)/805388 + w_L**2/40 - w_L/116 + w_M**2/2 - 7*w_M/220 - sin(delta_L)/1537 - 350*sin(delta_M)/1537 - 1464055*sin(1/4)*sin(delta_L - 7/20)/1610776 - 20975*sin(delta_L - 7/20)*cos(1/10)/3221552 + sin(delta_L - 7/20)/3074 + 20975*sin(delta_L - 7/20)*cos(1/4)/3221552 + 3519605*sin(1/10)*sin(delta_L - 7/20)/3221552 - 3519605*sin(1/10)*sin(delta_L - delta_M)/3221552 - 20975*sin(delta_L - delta_M)*cos(1/4)/3221552 + sin(delta_L - delta_M)/3074 + 20975*sin(delta_L - delta_M)*cos(1/10)/3221552 + 1464055*sin(1/4)*sin(delta_L - delta_M)/1610776 - 1464055*sin(1/4)*sin(delta_M - 1/4)/1610776 - 20975*sin(delta_M - 1/4)*cos(1/10)/3221552 + sin(delta_M - 1/4)/3074 + 20975*sin(delta_M - 1/4)*cos(1/4)/3221552 + 3519605*sin(1/10)*sin(delta_M - 1/4)/3221552 - 698*cos(delta_L)/7685 - 2750*cos(delta_M)/1537 - 839*cos(delta_L - 7/20)/15370 - 20975*sin(1/10)*cos(delta_L - 7/20)/3221552 - 125*cos(1/4)*cos(delta_L - 7/20)/3221552 + 125*cos(1/10)*cos(delta_L - 7/20)/3221552 + 8725*sin(1/4)*cos(delta_L - 7/20)/1610776 - 839*cos(delta_L - delta_M)/15370 - 8725*sin(1/4)*cos(delta_L - delta_M)/1610776 - 125*cos(1/10)*cos(delta_L - delta_M)/3221552 + 125*cos(1/4)*cos(delta_L - delta_M)/3221552 + 20975*sin(1/10)*cos(delta_L - delta_M)/3221552 - 8725*sin(1/4)*cos(delta_M - 1/4)/1610776 - 125*cos(1/10)*cos(delta_M - 1/4)/3221552 + 125*cos(1/4)*cos(delta_M - 1/4)/3221552 + 20975*sin(1/10)*cos(delta_M - 1/4)/3221552 + 839*cos(delta_M - 1/4)/15370 - 2032227*sin(1/4)*cos(1/10)/3221552 - 7068575*sin(1/10)**2/6443104 - 29115*cos(1/10)**2/6443104 - 829*sin(1/10)/30740 - 42125*sin(1/10)*cos(1/4)/6443104 + 29115*cos(1/10)*cos(1/4)/6443104 + 359*sin(1/4)/15370 + 2940325*sin(1/10)*sin(1/4)/3221552 + 1683*cos(1/10)/30740 + 1603*sin(1/10)*cos(1/10)/2096 + 2787*cos(1/4)/30740 + 2625*sin(7/20)/3074 + 5255*cos(7/20)/3074"
+      },
+      "with_row_correction": {
+        "status": "PROVED",
+        "certified": true,
+        "c_cert_exact": "251/1024",
+        "chi_cert_pct": 28.45,
+        "chi_phys_pct": 28.35,
+        "outer_z_box": [
+          [
+            "-7/4",
+            "9/4"
+          ],
+          [
+            "-33/20",
+            "47/20"
+          ],
+          [
+            "7/10",
+            "13/10"
+          ]
+        ],
+        "expression": "-349*delta_L*sin(1/4)/4611 - 5*delta_L*cos(1/10)/9222 + 5*delta_L*cos(1/4)/9222 + 839*delta_L*sin(1/10)/9222 + delta_M*w_M/9 - 2750*delta_M*sin(7/20)/1537 - 1145*delta_M*sin(1/10)*cos(1/10)/524 - 20975*delta_M*cos(1/10)*cos(1/4)/1610776 - 8725*delta_M*sin(1/10)*sin(1/4)/805388 + 125*delta_M*sin(1/10)*cos(1/4)/1610776 + 20975*delta_M*sin(1/10)**2/1610776 + 20975*delta_M*cos(1/10)**2/1610776 + 350*delta_M*cos(7/20)/1537 + 1464055*delta_M*sin(1/4)*cos(1/10)/805388 + w_L**2/48 + 1047*w_L*sin(delta_L)/47647 + 2517*w_L*sin(delta_L - delta_M)/95294 - 15*w_L*cos(delta_L)/95294 + 15*w_L*cos(delta_L - delta_M)/95294 - 1047*w_L*sin(1/4)/47647 - 15*w_L*cos(1/10)/95294 + 15*w_L*cos(1/4)/95294 + 2517*w_L*sin(1/10)/95294 + w_M**2/2 - 7*w_M/180 + 1096209*sin(delta_L)**2/73233439 + 2635299*sin(delta_L)*sin(delta_L - delta_M)/73233439 - 15705*sin(delta_L)*cos(delta_L)/73233439 + 15705*sin(delta_L)*cos(delta_L - delta_M)/73233439 - 2192418*sin(1/4)*sin(delta_L)/73233439 - 5*sin(delta_L)/9222 - 15705*sin(delta_L)*cos(1/10)/73233439 + 15705*sin(delta_L)*cos(1/4)/73233439 + 2635299*sin(1/10)*sin(delta_L)/73233439 - 350*sin(delta_M)/1537 - 1464055*sin(1/4)*sin(delta_L - 7/20)/1610776 - 20975*sin(delta_L - 7/20)*cos(1/10)/3221552 + 5*sin(delta_L - 7/20)/18444 + 20975*sin(delta_L - 7/20)*cos(1/4)/3221552 + 3519605*sin(1/10)*sin(delta_L - 7/20)/3221552 + 6335289*sin(delta_L - delta_M)**2/292933756 - 37755*sin(delta_L - delta_M)*cos(delta_L)/146466878 + 37755*sin(delta_L - delta_M)*cos(delta_L - delta_M)/146466878 - 161059236563*sin(1/10)*sin(delta_L - delta_M)/153497288144 - 959828585*sin(delta_L - delta_M)*cos(1/4)/153497288144 + 5*sin(delta_L - delta_M)/18444 + 959828585*sin(delta_L - delta_M)*cos(1/10)/153497288144 + 66996035233*sin(1/4)*sin(delta_L - delta_M)/76748644072 - 1464055*sin(1/4)*sin(delta_M - 1/4)/1610776 - 20975*sin(delta_M - 1/4)*cos(1/10)/3221552 + 5*sin(delta_M - 1/4)/18444 + 20975*sin(delta_M - 1/4)*cos(1/4)/3221552 + 3519605*sin(1/10)*sin(delta_M - 1/4)/3221552 + 225*cos(delta_L)**2/292933756 - 225*cos(delta_L)*cos(delta_L - delta_M)/146466878 - 349*cos(delta_L)/4611 - 37755*sin(1/10)*cos(delta_L)/146466878 - 225*cos(1/4)*cos(delta_L)/146466878 + 225*cos(1/10)*cos(delta_L)/146466878 + 15705*sin(1/4)*cos(delta_L)/73233439 - 2750*cos(delta_M)/1537 - 839*cos(delta_L - 7/20)/18444 - 20975*sin(1/10)*cos(delta_L - 7/20)/3221552 - 125*cos(1/4)*cos(delta_L - 7/20)/3221552 + 125*cos(1/10)*cos(delta_L - 7/20)/3221552 + 8725*sin(1/4)*cos(delta_L - 7/20)/1610776 + 225*cos(delta_L - delta_M)**2/292933756 - 839*cos(delta_L - delta_M)/18444 - 432178915*sin(1/4)*cos(delta_L - delta_M)/76748644072 - 6191675*cos(1/10)*cos(delta_L - delta_M)/153497288144 + 6191675*cos(1/4)*cos(delta_L - delta_M)/153497288144 + 1038963065*sin(1/10)*cos(delta_L - delta_M)/153497288144 - 8725*sin(1/4)*cos(delta_M - 1/4)/1610776 - 125*cos(1/10)*cos(delta_M - 1/4)/3221552 + 125*cos(1/4)*cos(delta_M - 1/4)/3221552 + 20975*sin(1/10)*cos(delta_M - 1/4)/3221552 + 839*cos(delta_M - 1/4)/18444 - 96796602189*sin(1/4)*cos(1/10)/153497288144 - 330157010153*sin(1/10)**2/306994576288 - 1387006605*cos(1/10)**2/306994576288 - 829*sin(1/10)/36888 - 1927995395*sin(1/10)*cos(1/4)/306994576288 - 15705*sin(1/4)*cos(1/4)/73233439 + 225*cos(1/4)**2/292933756 + 1096209*sin(1/4)**2/73233439 + 1386770805*cos(1/10)*cos(1/4)/306994576288 + 359*sin(1/4)/18444 + 134574078571*sin(1/10)*sin(1/4)/153497288144 + 561*cos(1/10)/12296 + 929*cos(1/4)/12296 + 117353635477*sin(1/10)*cos(1/10)/153497288144 + 2625*sin(7/20)/3074 + 5255*cos(7/20)/3074"
+      },
+      "with_row_correction_cross": {
+        "status": "PROVED",
+        "certified": true,
+        "c_cert_exact": "135/1024",
+        "chi_cert_pct": 22.37,
+        "chi_phys_pct": 22.3,
+        "outer_z_box": [
+          [
+            "-7/4",
+            "9/4"
+          ],
+          [
+            "-33/20",
+            "47/20"
+          ],
+          [
+            "7/10",
+            "13/10"
+          ]
+        ],
+        "expression": "delta_L*w_L/32 - delta_L*w_M/32 - 2792*delta_L*sin(1/4)/38425 - 4*delta_L*cos(1/10)/7685 + 4*delta_L*cos(1/4)/7685 + 3356*delta_L*sin(1/10)/38425 + 10*delta_M*w_M/31 - 2750*delta_M*sin(7/20)/1537 - 1145*delta_M*sin(1/10)*cos(1/10)/524 - 20975*delta_M*cos(1/10)*cos(1/4)/1610776 - 8725*delta_M*sin(1/10)*sin(1/4)/805388 + 125*delta_M*sin(1/10)*cos(1/4)/1610776 + 20975*delta_M*sin(1/10)**2/1610776 + 20975*delta_M*cos(1/10)**2/1610776 + 350*delta_M*cos(7/20)/1537 + 1464055*delta_M*sin(1/4)*cos(1/10)/805388 + w_L**2/50 + 4188*w_L*sin(delta_L)/883775 + 5034*w_L*sin(delta_L - delta_M)/883775 - 6*w_L*cos(delta_L)/176755 + 6*w_L*cos(delta_L - delta_M)/176755 - w_L/128 - 4188*w_L*sin(1/4)/883775 - 6*w_L*cos(1/10)/176755 + 6*w_L*cos(1/4)/176755 + 5034*w_L*sin(1/10)/883775 + w_M**2/2 - 417*w_M/3968 + 4384836*sin(delta_L)**2/1358362175 + 10541196*sin(delta_L)*sin(delta_L - delta_M)/1358362175 - 12564*sin(delta_L)*cos(delta_L)/271672435 + 12564*sin(delta_L)*cos(delta_L - delta_M)/271672435 - 8769672*sin(1/4)*sin(delta_L)/1358362175 - 4*sin(delta_L)/7685 - 12564*sin(delta_L)*cos(1/10)/271672435 + 12564*sin(delta_L)*cos(1/4)/271672435 + 10541196*sin(1/10)*sin(delta_L)/1358362175 - 350*sin(delta_M)/1537 - 1464055*sin(1/4)*sin(delta_L - 7/20)/1610776 - 20975*sin(delta_L - 7/20)*cos(1/10)/3221552 + 2*sin(delta_L - 7/20)/7685 + 20975*sin(delta_L - 7/20)*cos(1/4)/3221552 + 3519605*sin(1/10)*sin(delta_L - 7/20)/3221552 + 6335289*sin(delta_L - delta_M)**2/1358362175 - 15102*sin(delta_L - delta_M)*cos(delta_L)/271672435 + 15102*sin(delta_L - delta_M)*cos(delta_L - delta_M)/271672435 - 3083981377387*sin(1/10)*sin(delta_L - delta_M)/2847127118800 - 3675782333*sin(delta_L - delta_M)*cos(1/4)/569425423760 + 2*sin(delta_L - delta_M)/7685 + 3675782333*sin(delta_L - delta_M)*cos(1/10)/569425423760 + 1282848034217*sin(1/4)*sin(delta_L - delta_M)/1423563559400 - 1464055*sin(1/4)*sin(delta_M - 1/4)/1610776 - 20975*sin(delta_M - 1/4)*cos(1/10)/3221552 + 2*sin(delta_M - 1/4)/7685 + 20975*sin(delta_M - 1/4)*cos(1/4)/3221552 + 3519605*sin(1/10)*sin(delta_M - 1/4)/3221552 + 9*cos(delta_L)**2/54334487 - 18*cos(delta_L)*cos(delta_L - delta_M)/54334487 - 2792*cos(delta_L)/38425 - 15102*sin(1/10)*cos(delta_L)/271672435 - 18*cos(1/4)*cos(delta_L)/54334487 + 18*cos(1/10)*cos(delta_L)/54334487 + 12564*sin(1/4)*cos(delta_L)/271672435 - 2750*cos(delta_M)/1537 - 1678*cos(delta_L - 7/20)/38425 - 20975*sin(1/10)*cos(delta_L - 7/20)/3221552 - 125*cos(1/4)*cos(delta_L - 7/20)/3221552 + 125*cos(1/10)*cos(delta_L - 7/20)/3221552 + 8725*sin(1/4)*cos(delta_L - 7/20)/1610776 + 9*cos(delta_L - delta_M)**2/54334487 - 1678*cos(delta_L - delta_M)/38425 - 1555354447*sin(1/4)*cos(delta_L - delta_M)/284712711880 - 4456603*cos(1/10)*cos(delta_L - delta_M)/113885084752 + 4456603*cos(1/4)*cos(delta_L - delta_M)/113885084752 + 3739089917*sin(1/10)*cos(delta_L - delta_M)/569425423760 - 8725*sin(1/4)*cos(delta_M - 1/4)/1610776 - 125*cos(1/10)*cos(delta_M - 1/4)/3221552 + 125*cos(1/4)*cos(delta_M - 1/4)/3221552 + 20975*sin(1/10)*cos(delta_M - 1/4)/3221552 + 1678*cos(delta_M - 1/4)/38425 - 359179949241*sin(1/4)*cos(1/10)/569425423760 - 6220472339137*sin(1/10)**2/5694254237600 - 1029206637*cos(1/10)**2/227770169504 - 829*sin(1/10)/38425 - 7382496791*sin(1/10)*cos(1/4)/1138850847520 - 12564*sin(1/4)*cos(1/4)/271672435 + 9*cos(1/4)**2/54334487 + 4384836*sin(1/4)**2/1358362175 + 1029168909*cos(1/10)*cos(1/4)/227770169504 + 718*sin(1/4)/38425 + 2576491380059*sin(1/10)*sin(1/4)/2847127118800 + 1683*cos(1/10)/38425 + 2787*cos(1/4)/38425 + 435459259513*sin(1/10)*cos(1/10)/569425423760 + 2625*sin(7/20)/3074 + 5255*cos(7/20)/3074"
+      },
+      "Strong-Q": {
+        "status": "UNKNOWN_MIN_WIDTH",
+        "certified": false,
+        "c_cert_exact": null,
+        "chi_cert_pct": null,
+        "chi_phys_pct": null,
+        "outer_z_box": null,
+        "expression": "2*delta_L**2/347 - 8*delta_L*delta_M/1143 + delta_L*w_L/1000 + 22*delta_L*w_M/1863 - 857*delta_L/1983105 + delta_M**2 - 4*delta_M*w_L/1365 + 92*delta_M*w_M/307 - 7981*delta_M/11430 + 2*w_L**2/1817 + w_L*w_M/277 + 121*w_L/156000 + 464*w_M**2/893 - 616771*w_M/5719410 + 19394419/158648400"
+      },
+      "Tang2026": {
+        "status": "REFUTED_NONZERO_EQ_GRAD",
+        "certified": false
+      }
+    }
+  }
+}

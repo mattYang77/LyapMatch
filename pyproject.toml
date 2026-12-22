@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lyapmatch"
+version = "1.2.0"
+description = "Figure and table scripts for the LyapMatch manuscript"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  { name = "LyapMatch Authors" },
+]
+dependencies = [
+  "numpy>=1.26",
+  "scipy>=1.11",
+  "sympy>=1.12",
+  "matplotlib>=3.8",
+  "pandas>=2.0",
+]
+
+[project.optional-dependencies]
+notebook = [
+  "jupyterlab>=4.0",
+  "ipykernel>=6.25",
+  "nbformat>=5.9",
+  "nbclient>=0.9",
+]
+dev = [
+  "pytest>=8.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["lyapmatch*"]

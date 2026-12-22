@@ -1,0 +1,436 @@
+{
+  "system": "H1",
+  "order": 4,
+  "track": "wide_box",
+  "cases": {
+    "H1_N": {
+      "label": "Nominal",
+      "without_row_correction": {
+        "status": "PROVED",
+        "certified": true,
+        "c_cert_exact": "667/1024",
+        "chi_cert_pct": 21.54,
+        "chi_phys_pct": 9.95,
+        "outer_z_box": [
+          [
+            "-7/4",
+            "9/4"
+          ],
+          [
+            "-33/20",
+            "47/20"
+          ],
+          [
+            "7/10",
+            "13/10"
+          ]
+        ]
+      },
+      "with_row_correction": {
+        "status": "PROVED",
+        "certified": true,
+        "c_cert_exact": "803/1024",
+        "chi_cert_pct": 23.42,
+        "chi_phys_pct": 10.38,
+        "outer_z_box": [
+          [
+            "-7/4",
+            "9/4"
+          ],
+          [
+            "-33/20",
+            "47/20"
+          ],
+          [
+            "7/10",
+            "13/10"
+          ]
+        ]
+      },
+      "with_row_correction_cross": {
+        "status": "PROVED",
+        "certified": true,
+        "c_cert_exact": "425/512",
+        "chi_cert_pct": 23.91,
+        "chi_phys_pct": 10.36,
+        "outer_z_box": [
+          [
+            "-7/4",
+            "9/4"
+          ],
+          [
+            "-33/20",
+            "47/20"
+          ],
+          [
+            "7/10",
+            "13/10"
+          ]
+        ]
+      },
+      "Strong-Q": {
+        "status": "PROVED",
+        "certified": true,
+        "c_cert_exact": "13/128",
+        "chi_cert_pct": 28.41,
+        "chi_phys_pct": 18.33,
+        "outer_z_box": [
+          [
+            "-7/4",
+            "9/4"
+          ],
+          [
+            "-33/20",
+            "47/20"
+          ],
+          [
+            "7/10",
+            "13/10"
+          ]
+        ]
+      },
+      "Tang2026": {
+        "status": "REFUTED_NONZERO_EQ_GRAD",
+        "certified": false
+      }
+    },
+    "H1_L": {
+      "label": "High loss",
+      "without_row_correction": {
+        "status": "PROVED",
+        "certified": true,
+        "c_cert_exact": "135/256",
+        "chi_cert_pct": 19.68,
+        "chi_phys_pct": 11.84,
+        "outer_z_box": [
+          [
+            "-7/4",
+            "9/4"
+          ],
+          [
+            "-33/20",
+            "47/20"
+          ],
+          [
+            "7/10",
+            "13/10"
+          ]
+        ]
+      },
+      "with_row_correction": {
+        "status": "PROVED",
+        "certified": true,
+        "c_cert_exact": "181/256",
+        "chi_cert_pct": 22.54,
+        "chi_phys_pct": 12.3,
+        "outer_z_box": [
+          [
+            "-7/4",
+            "9/4"
+          ],
+          [
+            "-33/20",
+            "47/20"
+          ],
+          [
+            "7/10",
+            "13/10"
+          ]
+        ]
+      },
+      "with_row_correction_cross": {
+        "status": "PROVED",
+        "certified": true,
+        "c_cert_exact": "127/512",
+        "chi_cert_pct": 15.83,
+        "chi_phys_pct": 12.25,
+        "outer_z_box": [
+          [
+            "-7/4",
+            "9/4"
+          ],
+          [
+            "-33/20",
+            "47/20"
+          ],
+          [
+            "7/10",
+            "13/10"
+          ]
+        ]
+      },
+      "Strong-Q": {
+        "status": "PROVED",
+        "certified": true,
+        "c_cert_exact": "201/2048",
+        "chi_cert_pct": 28.33,
+        "chi_phys_pct": 19.54,
+        "outer_z_box": [
+          [
+            "-7/4",
+            "9/4"
+          ],
+          [
+            "-33/20",
+            "47/20"
+          ],
+          [
+            "7/10",
+            "13/10"
+          ]
+        ]
+      },
+      "Tang2026": {
+        "status": "REFUTED_NONZERO_EQ_GRAD",
+        "certified": false
+      }
+    },
+    "H1_W": {
+      "label": "Weak grid",
+      "without_row_correction": {
+        "status": "PROVED",
+        "certified": true,
+        "c_cert_exact": "323/1024",
+        "chi_cert_pct": 18.75,
+        "chi_phys_pct": 15.81,
+        "outer_z_box": [
+          [
+            "-33/20",
+            "47/20"
+          ],
+          [
+            "-31/20",
+            "49/20"
+          ],
+          [
+            "7/10",
+            "13/10"
+          ]
+        ]
+      },
+      "with_row_correction": {
+        "status": "PROVED",
+        "certified": true,
+        "c_cert_exact": "251/512",
+        "chi_cert_pct": 23.16,
+        "chi_phys_pct": 16.76,
+        "outer_z_box": [
+          [
+            "-33/20",
+            "47/20"
+          ],
+          [
+            "-31/20",
+            "49/20"
+          ],
+          [
+            "7/10",
+            "13/10"
+          ]
+        ]
+      },
+      "with_row_correction_cross": {
+        "status": "UNKNOWN_MIN_WIDTH",
+        "certified": false,
+        "c_cert_exact": null,
+        "chi_cert_pct": null,
+        "chi_phys_pct": null,
+        "outer_z_box": null
+      },
+      "Strong-Q": {
+        "status": "PROVED",
+        "certified": true,
+        "c_cert_exact": "3/256",
+        "chi_cert_pct": 21.95,
+        "chi_phys_pct": 21.93,
+        "outer_z_box": [
+          [
+            "-33/20",
+            "47/20"
+          ],
+          [
+            "-31/20",
+            "49/20"
+          ],
+          [
+            "7/10",
+            "13/10"
+          ]
+        ]
+      },
+      "Tang2026": {
+        "status": "REFUTED_NONZERO_EQ_GRAD",
+        "certified": false
+      }
+    },
+    "H1_P": {
+      "label": "High kp/ki",
+      "without_row_correction": {
+        "status": "PROVED",
+        "certified": true,
+        "c_cert_exact": "2819/2048",
+        "chi_cert_pct": 27.93,
+        "chi_phys_pct": 9.99,
+        "outer_z_box": [
+          [
+            "-7/4",
+            "9/4"
+          ],
+          [
+            "-33/20",
+            "47/20"
+          ],
+          [
+            "7/10",
+            "13/10"
+          ]
+        ]
+      },
+      "with_row_correction": {
+        "status": "PROVED",
+        "certified": true,
+        "c_cert_exact": "1467/1024",
+        "chi_cert_pct": 30.15,
+        "chi_phys_pct": 11.73,
+        "outer_z_box": [
+          [
+            "-7/4",
+            "9/4"
+          ],
+          [
+            "-33/20",
+            "47/20"
+          ],
+          [
+            "7/10",
+            "13/10"
+          ]
+        ]
+      },
+      "with_row_correction_cross": {
+        "status": "PROVED",
+        "certified": true,
+        "c_cert_exact": "333/2048",
+        "chi_cert_pct": 11.67,
+        "chi_phys_pct": 11.79,
+        "outer_z_box": [
+          [
+            "-7/4",
+            "9/4"
+          ],
+          [
+            "-33/20",
+            "47/20"
+          ],
+          [
+            "7/10",
+            "13/10"
+          ]
+        ]
+      },
+      "Strong-Q": {
+        "status": "PROVED",
+        "certified": true,
+        "c_cert_exact": "443/2048",
+        "chi_cert_pct": 34.59,
+        "chi_phys_pct": 21.4,
+        "outer_z_box": [
+          [
+            "-7/4",
+            "9/4"
+          ],
+          [
+            "-33/20",
+            "47/20"
+          ],
+          [
+            "7/10",
+            "13/10"
+          ]
+        ]
+      },
+      "Tang2026": {
+        "status": "REFUTED_NONZERO_EQ_GRAD",
+        "certified": false
+      }
+    },
+    "H1_D": {
+      "label": "Low D_M",
+      "without_row_correction": {
+        "status": "PROVED",
+        "certified": true,
+        "c_cert_exact": "23/128",
+        "chi_cert_pct": 24.57,
+        "chi_phys_pct": 24.47,
+        "outer_z_box": [
+          [
+            "-7/4",
+            "9/4"
+          ],
+          [
+            "-33/20",
+            "47/20"
+          ],
+          [
+            "7/10",
+            "13/10"
+          ]
+        ]
+      },
+      "with_row_correction": {
+        "status": "PROVED",
+        "certified": true,
+        "c_cert_exact": "251/1024",
+        "chi_cert_pct": 28.45,
+        "chi_phys_pct": 28.35,
+        "outer_z_box": [
+          [
+            "-7/4",
+            "9/4"
+          ],
+          [
+            "-33/20",
+            "47/20"
+          ],
+          [
+            "7/10",
+            "13/10"
+          ]
+        ]
+      },
+      "with_row_correction_cross": {
+        "status": "PROVED",
+        "certified": true,
+        "c_cert_exact": "135/1024",
+        "chi_cert_pct": 22.37,
+        "chi_phys_pct": 22.3,
+        "outer_z_box": [
+          [
+            "-7/4",
+            "9/4"
+          ],
+          [
+            "-33/20",
+            "47/20"
+          ],
+          [
+            "7/10",
+            "13/10"
+          ]
+        ]
+      },
+      "Strong-Q": {
+        "status": "UNKNOWN_MIN_WIDTH",
+        "certified": false,
+        "c_cert_exact": null,
+        "chi_cert_pct": null,
+        "chi_phys_pct": null,
+        "outer_z_box": null
+      },
+      "Tang2026": {
+        "status": "REFUTED_NONZERO_EQ_GRAD",
+        "certified": false
+      }
+    }
+  }
+}

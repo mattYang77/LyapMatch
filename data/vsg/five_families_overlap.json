@@ -1,0 +1,162 @@
+{
+  "operating_point": "paper_nominal",
+  "D_exact": "5",
+  "study_box": [
+    [
+      "-16/5",
+      "29/10"
+    ],
+    [
+      "1/20",
+      "3"
+    ],
+    [
+      "-4",
+      "4"
+    ]
+  ],
+  "n_uniform": 4000000,
+  "seed": 0,
+  "pairwise": {
+    "Costa__outside__Luo": {
+      "n_a": 305923,
+      "n_b": 508640,
+      "n_a_outside_b": 5965,
+      "pct_a_outside_b_of_a": 1.949837,
+      "union_pct_bigbox": 12.865125
+    },
+    "Costa__outside__LM-DM": {
+      "n_a": 305923,
+      "n_b": 509555,
+      "n_a_outside_b": 5012,
+      "pct_a_outside_b_of_a": 1.638321,
+      "union_pct_bigbox": 12.864175
+    },
+    "Costa__outside__LM-DR": {
+      "n_a": 305923,
+      "n_b": 1089537,
+      "n_a_outside_b": 1499,
+      "pct_a_outside_b_of_a": 0.489993,
+      "union_pct_bigbox": 27.2759
+    },
+    "Costa__outside__LM-DR (no q2)": {
+      "n_a": 305923,
+      "n_b": 486881,
+      "n_a_outside_b": 44043,
+      "pct_a_outside_b_of_a": 14.39676,
+      "union_pct_bigbox": 13.2731
+    },
+    "Luo__outside__Costa": {
+      "n_a": 508640,
+      "n_b": 305923,
+      "n_a_outside_b": 208682,
+      "pct_a_outside_b_of_a": 41.027446,
+      "union_pct_bigbox": 12.865125
+    },
+    "Luo__outside__LM-DM": {
+      "n_a": 508640,
+      "n_b": 509555,
+      "n_a_outside_b": 4359,
+      "pct_a_outside_b_of_a": 0.856991,
+      "union_pct_bigbox": 12.84785
+    },
+    "Luo__outside__LM-DR": {
+      "n_a": 508640,
+      "n_b": 1089537,
+      "n_a_outside_b": 32581,
+      "pct_a_outside_b_of_a": 6.405513,
+      "union_pct_bigbox": 28.05295
+    },
+    "Luo__outside__LM-DR (no q2)": {
+      "n_a": 508640,
+      "n_b": 486881,
+      "n_a_outside_b": 165324,
+      "pct_a_outside_b_of_a": 32.503146,
+      "union_pct_bigbox": 16.305125
+    },
+    "LM-DM__outside__Costa": {
+      "n_a": 509555,
+      "n_b": 305923,
+      "n_a_outside_b": 208644,
+      "pct_a_outside_b_of_a": 40.946316,
+      "union_pct_bigbox": 12.864175
+    },
+    "LM-DM__outside__Luo": {
+      "n_a": 509555,
+      "n_b": 508640,
+      "n_a_outside_b": 5274,
+      "pct_a_outside_b_of_a": 1.035021,
+      "union_pct_bigbox": 12.84785
+    },
+    "LM-DM__outside__LM-DR": {
+      "n_a": 509555,
+      "n_b": 1089537,
+      "n_a_outside_b": 31883,
+      "pct_a_outside_b_of_a": 6.257028,
+      "union_pct_bigbox": 28.0355
+    },
+    "LM-DM__outside__LM-DR (no q2)": {
+      "n_a": 509555,
+      "n_b": 486881,
+      "n_a_outside_b": 165165,
+      "pct_a_outside_b_of_a": 32.413577,
+      "union_pct_bigbox": 16.30115
+    },
+    "LM-DR__outside__Costa": {
+      "n_a": 1089537,
+      "n_b": 305923,
+      "n_a_outside_b": 785113,
+      "pct_a_outside_b_of_a": 72.059324,
+      "union_pct_bigbox": 27.2759
+    },
+    "LM-DR__outside__Luo": {
+      "n_a": 1089537,
+      "n_b": 508640,
+      "n_a_outside_b": 613478,
+      "pct_a_outside_b_of_a": 56.306303,
+      "union_pct_bigbox": 28.05295
+    },
+    "LM-DR__outside__LM-DM": {
+      "n_a": 1089537,
+      "n_b": 509555,
+      "n_a_outside_b": 611865,
+      "pct_a_outside_b_of_a": 56.158258,
+      "union_pct_bigbox": 28.0355
+    },
+    "LM-DR__outside__LM-DR (no q2)": {
+      "n_a": 1089537,
+      "n_b": 486881,
+      "n_a_outside_b": 602656,
+      "pct_a_outside_b_of_a": 55.313037,
+      "union_pct_bigbox": 27.238425
+    },
+    "LM-DR (no q2)__outside__Costa": {
+      "n_a": 486881,
+      "n_b": 305923,
+      "n_a_outside_b": 225001,
+      "pct_a_outside_b_of_a": 46.21273,
+      "union_pct_bigbox": 13.2731
+    },
+    "LM-DR (no q2)__outside__Luo": {
+      "n_a": 486881,
+      "n_b": 508640,
+      "n_a_outside_b": 143565,
+      "pct_a_outside_b_of_a": 29.486671,
+      "union_pct_bigbox": 16.305125
+    },
+    "LM-DR (no q2)__outside__LM-DM": {
+      "n_a": 486881,
+      "n_b": 509555,
+      "n_a_outside_b": 142491,
+      "pct_a_outside_b_of_a": 29.266083,
+      "union_pct_bigbox": 16.30115
+    },
+    "LM-DR (no q2)__outside__LM-DR": {
+      "n_a": 486881,
+      "n_b": 1089537,
+      "n_a_outside_b": 0,
+      "pct_a_outside_b_of_a": 0.0,
+      "union_pct_bigbox": 27.238425
+    }
+  }
+}

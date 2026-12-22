@@ -1,0 +1,1033 @@
+{
+  "system": "H2",
+  "order": 5,
+  "track": "wide_box",
+  "box_half_widths": [
+    2.0,
+    2.0,
+    0.3,
+    6.0,
+    4.0
+  ],
+  "study_box_volume": 921.5999999999999,
+  "cases": {
+    "H2_N": {
+      "label": "Nominal",
+      "with_row_correction": {
+        "status": "PROVED",
+        "verifier_method": "PROVED_CPP_DYADIC_HYBRID",
+        "certified": true,
+        "coeffs": {
+          "h_L": "15/61",
+          "a_L": "15/61",
+          "a_M": "1",
+          "a_E": "393/53",
+          "c_psi": "4/47",
+          "c_LL": "31/52",
+          "c_MM": "58/11",
+          "c_EE": "1051/64",
+          "c_ME": "270/61",
+          "b_psiL": "4/47",
+          "eta_LL": "22/61",
+          "eta_MM": "5/2",
+          "nu_ME": "85/58"
+        },
+        "c_cert_exact": "15/8",
+        "c_cert_float": 1.875,
+        "c_phys_exact": "2445/2048",
+        "outer_z_box": [
+          [
+            "-7/4",
+            "9/4"
+          ],
+          [
+            "-33/20",
+            "47/20"
+          ],
+          [
+            "7/10",
+            "13/10"
+          ]
+        ],
+        "outer_z_box_phys": [
+          [
+            "-7/4",
+            "9/4"
+          ],
+          [
+            "-33/20",
+            "47/20"
+          ],
+          [
+            "7/10",
+            "13/10"
+          ]
+        ],
+        "vol5_abs": 15.3419,
+        "f_track_box": 0.016647000000000002,
+        "chi_cert_pct": 44.083,
+        "f_phys_track_box": 0.005255,
+        "chi_phys_pct": 35.003,
+        "chi_orig_box_pct": 57.785,
+        "radii": {
+          "+delta_L": 1.2466300000000001,
+          "-delta_L": 1.21313,
+          "+delta_M": 0.5488700000000001,
+          "-delta_M": 0.54705,
+          "+E": 0.26736000000000004,
+          "-E": 0.26067,
+          "+w_L": 3.90512,
+          "-w_L": 3.90512,
+          "+w_M": 1.93649,
+          "-w_M": 1.93649,
+          "+(dL+dM)/sqrt2": 0.7329300000000001,
+          "-(dL+dM)/sqrt2": 0.7299800000000001,
+          "+(dL-dM)/sqrt2": 0.6783100000000001,
+          "-(dL-dM)/sqrt2": 0.6773300000000001
+        },
+        "proof_wall_s": 51.151900000000005,
+        "complexity": {
+          "supported": true,
+          "raw_nodes": 688,
+          "depth": 7,
+          "dag_nodes": 395,
+          "shared_subexprs_count": 76,
+          "max_denom_bits": 40,
+          "trig_count": 16,
+          "log_count": 1,
+          "has_analytic_ext": false
+        },
+        "axial_reach_frac": {
+          "pos": [
+            0.62332,
+            0.27444,
+            0.8912,
+            0.65085,
+            0.48412
+          ],
+          "neg": [
+            -0.60657,
+            -0.27353,
+            -0.8689,
+            -0.65085,
+            -0.48412
+          ],
+          "pos_abs": [
+            1.24663,
+            0.54887,
+            0.26736,
+            3.90512,
+            1.93649
+          ],
+          "neg_abs": [
+            1.21313,
+            0.54705,
+            0.26067,
+            3.90512,
+            1.93649
+          ]
+        },
+        "axial_reach_phys_frac": {
+          "pos": [
+            0.48126,
+            0.21871,
+            0.7098,
+            0.51935,
+            0.38631
+          ],
+          "neg": [
+            -0.47124,
+            -0.21813,
+            -0.69577,
+            -0.51935,
+            -0.38631
+          ],
+          "pos_abs": [
+            0.96252,
+            0.43741,
+            0.21294,
+            3.11608,
+            1.54522
+          ],
+          "neg_abs": [
+            0.94247,
+            0.43625,
+            0.20873,
+            3.11608,
+            1.54522
+          ]
+        }
+      },
+      "without_row_correction": {
+        "status": "PROVED",
+        "verifier_method": "PROVED_CPP_DYADIC_HYBRID",
+        "certified": true,
+        "coeffs": {
+          "h_L": "17/60",
+          "a_L": "17/60",
+          "a_M": "1",
+          "a_E": "407/56",
+          "c_LL": "16/35",
+          "c_MM": "307/61",
+          "c_EE": "600/41",
+          "c_ME": "231/61",
+          "eta_LL": "11/26",
+          "eta_MM": "141/58",
+          "nu_ME": "13/11"
+        },
+        "c_cert_exact": "1919/1024",
+        "c_cert_float": 1.8740234375,
+        "c_phys_exact": "2323/2048",
+        "outer_z_box": [
+          [
+            "-7/4",
+            "9/4"
+          ],
+          [
+            "-33/20",
+            "47/20"
+          ],
+          [
+            "7/10",
+            "13/10"
+          ]
+        ],
+        "outer_z_box_phys": [
+          [
+            "-7/4",
+            "9/4"
+          ],
+          [
+            "-33/20",
+            "47/20"
+          ],
+          [
+            "7/10",
+            "13/10"
+          ]
+        ],
+        "vol5_abs": 15.002300000000002,
+        "f_track_box": 0.016279000000000002,
+        "chi_cert_pct": 43.886,
+        "f_phys_track_box": 0.004504,
+        "chi_phys_pct": 33.941,
+        "chi_orig_box_pct": 57.549,
+        "radii": {
+          "+delta_L": 1.4338700000000002,
+          "-delta_L": 1.4102000000000001,
+          "+delta_M": 0.5642900000000001,
+          "-delta_M": 0.56279,
+          "+E": 0.27811,
+          "-E": 0.27045,
+          "+w_L": 3.63709,
+          "-w_L": 3.63709,
+          "+w_M": 1.93599,
+          "-w_M": 1.93599,
+          "+(dL+dM)/sqrt2": 0.75519,
+          "-(dL+dM)/sqrt2": 0.7528300000000001,
+          "+(dL-dM)/sqrt2": 0.7241000000000001,
+          "-(dL-dM)/sqrt2": 0.7207800000000001
+        },
+        "proof_wall_s": 33.553000000000004,
+        "complexity": {
+          "supported": true,
+          "raw_nodes": 501,
+          "depth": 6,
+          "dag_nodes": 310,
+          "shared_subexprs_count": 45,
+          "max_denom_bits": 34,
+          "trig_count": 16,
+          "log_count": 1,
+          "has_analytic_ext": false
+        },
+        "axial_reach_frac": {
+          "pos": [
+            0.71694,
+            0.28215,
+            0.92703,
+            0.60618,
+            0.484
+          ],
+          "neg": [
+            -0.7051,
+            -0.2814,
+            -0.9015,
+            -0.60618,
+            -0.484
+          ],
+          "pos_abs": [
+            1.43387,
+            0.56429,
+            0.27811,
+            3.63709,
+            1.93599
+          ],
+          "neg_abs": [
+            1.4102,
+            0.56279,
+            0.27045,
+            3.63709,
+            1.93599
+          ]
+        }
+      },
+      "M0_matched_E": {
+        "c_cert_exact": "217/1024",
+        "chi_cert_pct": 30.864,
+        "chi_phys_pct": 30.864
+      },
+      "M1_matched_Eshape": {
+        "c_cert_exact": "253/1024",
+        "chi_cert_pct": 30.28,
+        "chi_phys_pct": 29.875
+      },
+      "baselines": {
+        "Strong-Q": {
+          "status": "REFUTED_BOUNDARY",
+          "certified": false
+        },
+        "Bare": {
+          "status": "REFUTED_LOCAL",
+          "certified": false
+        },
+        "Indep": {
+          "status": "REFUTED_LOCAL",
+          "certified": false
+        },
+        "Tang2026": {
+          "status": "NOT_APPLICABLE_FIXED_E",
+          "certified": false
+        }
+      },
+      "A3_damp_only": {
+        "c_cert_exact": "59/512",
+        "chi_cert_pct": 16.64,
+        "chi_phys_pct": 16.64
+      },
+      "A2_frozen_diag": {
+        "c_cert_exact": "53/693",
+        "chi_cert_pct": 11.36,
+        "chi_phys_pct": 11.36
+      }
+    },
+    "H2_L": {
+      "label": "High loss",
+      "with_row_correction": {
+        "status": "PROVED",
+        "verifier_method": "PROVED_CPP_DYADIC_HYBRID",
+        "certified": true,
+        "coeffs": {
+          "h_L": "11/45",
+          "a_L": "11/45",
+          "a_M": "1",
+          "a_E": "175/41",
+          "c_psi": "1/8",
+          "c_LL": "23/61",
+          "c_MM": "295/61",
+          "c_EE": "136/9",
+          "c_ME": "-149/46",
+          "b_psiL": "1/8",
+          "eta_LL": "4/15",
+          "eta_MM": "5/2",
+          "nu_ME": "-23/28"
+        },
+        "c_cert_exact": "3173/2048",
+        "c_cert_float": 1.54931640625,
+        "c_phys_exact": "1233/1024",
+        "outer_z_box": [
+          [
+            "-7/4",
+            "9/4"
+          ],
+          [
+            "-33/20",
+            "47/20"
+          ],
+          [
+            "7/10",
+            "13/10"
+          ]
+        ],
+        "outer_z_box_phys": [
+          [
+            "-7/4",
+            "9/4"
+          ],
+          [
+            "-33/20",
+            "47/20"
+          ],
+          [
+            "7/10",
+            "13/10"
+          ]
+        ],
+        "vol5_abs": 12.834000000000001,
+        "f_track_box": 0.013926000000000001,
+        "chi_cert_pct": 42.537,
+        "f_phys_track_box": 0.0073030000000000005,
+        "chi_phys_pct": 37.386,
+        "chi_orig_box_pct": 55.759,
+        "radii": {
+          "+delta_L": 1.1872200000000002,
+          "-delta_L": 1.1412600000000002,
+          "+delta_M": 0.5150600000000001,
+          "-delta_M": 0.51648,
+          "+E": 0.27829000000000004,
+          "-E": 0.27353000000000005,
+          "+w_L": 3.5603700000000003,
+          "-w_L": 3.5603700000000003,
+          "+w_M": 1.7602900000000001,
+          "-w_M": 1.7602900000000001,
+          "+(dL+dM)/sqrt2": 0.69816,
+          "-(dL+dM)/sqrt2": 0.69876,
+          "+(dL-dM)/sqrt2": 0.63014,
+          "-(dL-dM)/sqrt2": 0.62761
+        },
+        "proof_wall_s": 2.2079000000000004,
+        "complexity": {
+          "supported": true,
+          "raw_nodes": 283,
+          "depth": 7,
+          "dag_nodes": 206,
+          "shared_subexprs_count": 22,
+          "max_denom_bits": 32,
+          "trig_count": 16,
+          "log_count": 1,
+          "has_analytic_ext": false
+        }
+      },
+      "without_row_correction": {
+        "status": "PROVED",
+        "verifier_method": "PROVED_CPP_DYADIC_HYBRID",
+        "certified": true,
+        "coeffs": {
+          "h_L": "7/18",
+          "a_L": "7/18",
+          "a_M": "1",
+          "a_E": "28/3",
+          "c_LL": "21/62",
+          "c_MM": "25/4",
+          "c_EE": "1052/61",
+          "c_ME": "-169/61",
+          "eta_LL": "17/39",
+          "eta_MM": "5/2",
+          "nu_ME": "-5/8"
+        },
+        "c_cert_exact": "4541/2048",
+        "c_cert_float": 2.21728515625,
+        "c_phys_exact": "3761/2048",
+        "outer_z_box": [
+          [
+            "-7/4",
+            "9/4"
+          ],
+          [
+            "-33/20",
+            "47/20"
+          ],
+          [
+            "7/10",
+            "13/10"
+          ]
+        ],
+        "outer_z_box_phys": [
+          [
+            "-7/4",
+            "9/4"
+          ],
+          [
+            "-33/20",
+            "47/20"
+          ],
+          [
+            "7/10",
+            "13/10"
+          ]
+        ],
+        "vol5_abs": 13.9952,
+        "f_track_box": 0.015186000000000002,
+        "chi_cert_pct": 43.28,
+        "f_phys_track_box": 0.009365,
+        "chi_phys_pct": 39.291,
+        "chi_orig_box_pct": 56.803,
+        "radii": {
+          "+delta_L": 1.5321500000000001,
+          "-delta_L": 1.4956900000000002,
+          "+delta_M": 0.55847,
+          "-delta_M": 0.5605300000000001,
+          "+E": 0.28172,
+          "-E": 0.27423000000000003,
+          "+w_L": 3.37686,
+          "-w_L": 3.37686,
+          "+w_M": 2.10584,
+          "-w_M": 2.10584,
+          "+(dL+dM)/sqrt2": 0.75577,
+          "-(dL+dM)/sqrt2": 0.7574200000000001,
+          "+(dL-dM)/sqrt2": 0.72326,
+          "-(dL-dM)/sqrt2": 0.7176300000000001
+        },
+        "proof_wall_s": 14.1308,
+        "complexity": {
+          "supported": true,
+          "raw_nodes": 222,
+          "depth": 6,
+          "dag_nodes": 173,
+          "shared_subexprs_count": 14,
+          "max_denom_bits": 30,
+          "trig_count": 15,
+          "log_count": 1,
+          "has_analytic_ext": false
+        }
+      },
+      "M0_matched_E": {
+        "c_cert_exact": "95/512",
+        "chi_cert_pct": 28.9,
+        "chi_phys_pct": 28.9
+      },
+      "M1_matched_Eshape": {
+        "c_cert_exact": "105/512",
+        "chi_cert_pct": 28.678,
+        "chi_phys_pct": 28.678
+      },
+      "baselines": {
+        "Strong-Q": {
+          "status": "REFUTED_BOUNDARY",
+          "certified": false
+        },
+        "Bare": {
+          "status": "REFUTED_LOCAL",
+          "certified": false
+        },
+        "Indep": {
+          "status": "REFUTED_LOCAL",
+          "certified": false
+        },
+        "Tang2026": {
+          "status": "NOT_APPLICABLE_FIXED_E",
+          "certified": false
+        }
+      }
+    },
+    "H2_W": {
+      "label": "Weak grid",
+      "with_row_correction": {
+        "status": "PROVED",
+        "verifier_method": "PROVED_CPP_DYADIC_HYBRID",
+        "certified": true,
+        "coeffs": {
+          "h_L": "7/33",
+          "a_L": "7/33",
+          "a_M": "1",
+          "a_E": "143/21",
+          "c_psi": "1/10",
+          "c_LL": "19/43",
+          "c_MM": "143/30",
+          "c_EE": "881/58",
+          "c_ME": "16/3",
+          "b_psiL": "1/10",
+          "eta_LL": "8/31",
+          "eta_MM": "5/2",
+          "nu_ME": "115/59"
+        },
+        "c_cert_exact": "213/128",
+        "c_cert_float": 1.6640625,
+        "c_phys_exact": "1581/1024",
+        "outer_z_box": [
+          [
+            "-33/20",
+            "47/20"
+          ],
+          [
+            "-31/20",
+            "49/20"
+          ],
+          [
+            "7/10",
+            "13/10"
+          ]
+        ],
+        "outer_z_box_phys": [
+          [
+            "-33/20",
+            "47/20"
+          ],
+          [
+            "-31/20",
+            "49/20"
+          ],
+          [
+            "7/10",
+            "13/10"
+          ]
+        ],
+        "vol5_abs": 17.088700000000003,
+        "f_track_box": 0.018542000000000003,
+        "chi_cert_pct": 45.044,
+        "f_phys_track_box": 0.015305000000000001,
+        "chi_phys_pct": 43.348,
+        "chi_orig_box_pct": 58.871,
+        "radii": {
+          "+delta_L": 1.2770400000000002,
+          "-delta_L": 1.2398,
+          "+delta_M": 0.5481100000000001,
+          "-delta_M": 0.5452100000000001,
+          "+E": 0.27109000000000005,
+          "-E": 0.26361,
+          "+w_L": 3.96103,
+          "-w_L": 3.96103,
+          "+w_M": 1.82431,
+          "-w_M": 1.82431,
+          "+(dL+dM)/sqrt2": 0.74712,
+          "-(dL+dM)/sqrt2": 0.74333,
+          "+(dL-dM)/sqrt2": 0.6681600000000001,
+          "-(dL-dM)/sqrt2": 0.6701600000000001
+        },
+        "proof_wall_s": 27.701800000000002,
+        "complexity": {
+          "supported": true,
+          "raw_nodes": 688,
+          "depth": 7,
+          "dag_nodes": 395,
+          "shared_subexprs_count": 76,
+          "max_denom_bits": 36,
+          "trig_count": 16,
+          "log_count": 1,
+          "has_analytic_ext": false
+        }
+      },
+      "without_row_correction": {
+        "status": "PROVED",
+        "verifier_method": "PROVED_CPP_DYADIC_HYBRID",
+        "certified": true,
+        "coeffs": {
+          "h_L": "16/51",
+          "a_L": "16/51",
+          "a_M": "1",
+          "a_E": "227/22",
+          "c_LL": "24/41",
+          "c_MM": "262/45",
+          "c_EE": "529/32",
+          "c_ME": "176/51",
+          "eta_LL": "32/63",
+          "eta_MM": "5/2",
+          "nu_ME": "53/48"
+        },
+        "c_cert_exact": "4483/2048",
+        "c_cert_float": 2.18896484375,
+        "c_phys_exact": "4071/2048",
+        "outer_z_box": [
+          [
+            "-33/20",
+            "47/20"
+          ],
+          [
+            "-31/20",
+            "49/20"
+          ],
+          [
+            "7/10",
+            "13/10"
+          ]
+        ],
+        "outer_z_box_phys": [
+          [
+            "-33/20",
+            "47/20"
+          ],
+          [
+            "-31/20",
+            "49/20"
+          ],
+          [
+            "7/10",
+            "13/10"
+          ]
+        ],
+        "vol5_abs": 17.390400000000003,
+        "f_track_box": 0.01887,
+        "chi_cert_pct": 45.202,
+        "f_phys_track_box": 0.014733000000000001,
+        "chi_phys_pct": 43.019,
+        "chi_orig_box_pct": 59.183,
+        "radii": {
+          "+delta_L": 1.41684,
+          "-delta_L": 1.3992000000000002,
+          "+delta_M": 0.58387,
+          "-delta_M": 0.5819500000000001,
+          "+E": 0.28061,
+          "-E": 0.27085000000000004,
+          "+w_L": 3.73559,
+          "-w_L": 3.73559,
+          "+w_M": 2.09235,
+          "-w_M": 2.09235,
+          "+(dL+dM)/sqrt2": 0.7805200000000001,
+          "-(dL+dM)/sqrt2": 0.77776,
+          "+(dL-dM)/sqrt2": 0.74072,
+          "-(dL-dM)/sqrt2": 0.73948
+        },
+        "proof_wall_s": 13.0332,
+        "complexity": {
+          "supported": true,
+          "raw_nodes": 501,
+          "depth": 6,
+          "dag_nodes": 310,
+          "shared_subexprs_count": 45,
+          "max_denom_bits": 33,
+          "trig_count": 16,
+          "log_count": 1,
+          "has_analytic_ext": false
+        }
+      },
+      "M0_matched_E": {
+        "c_cert_exact": "81/512",
+        "chi_cert_pct": 28.889,
+        "chi_phys_pct": 27.236
+      },
+      "M1_matched_Eshape": {
+        "c_cert_exact": "154/943",
+        "chi_cert_pct": 28.775,
+        "chi_phys_pct": 28.775
+      },
+      "baselines": {
+        "Strong-Q": {
+          "status": "REFUTED_BOUNDARY",
+          "certified": false
+        },
+        "Bare": {
+          "status": "REFUTED_LOCAL",
+          "certified": false
+        },
+        "Indep": {
+          "status": "REFUTED_LOCAL",
+          "certified": false
+        },
+        "Tang2026": {
+          "status": "NOT_APPLICABLE_FIXED_E",
+          "certified": false
+        }
+      }
+    },
+    "H2_P": {
+      "label": "High kp/ki",
+      "with_row_correction": {
+        "status": "PROVED",
+        "verifier_method": "PROVED_CPP_DYADIC_HYBRID",
+        "certified": true,
+        "coeffs": {
+          "h_L": "15/61",
+          "a_L": "15/61",
+          "a_M": "1",
+          "a_E": "637/55",
+          "c_psi": "2/53",
+          "c_LL": "3/4",
+          "c_MM": "122/21",
+          "c_EE": "85/6",
+          "c_ME": "190/59",
+          "b_psiL": "2/53",
+          "eta_LL": "23/63",
+          "eta_MM": "5/2",
+          "nu_ME": "65/44"
+        },
+        "c_cert_exact": "2335/1024",
+        "c_cert_float": 2.2802734375,
+        "c_phys_exact": "1441/1024",
+        "outer_z_box": [
+          [
+            "-7/4",
+            "9/4"
+          ],
+          [
+            "-33/20",
+            "47/20"
+          ],
+          [
+            "7/10",
+            "13/10"
+          ]
+        ],
+        "outer_z_box_phys": [
+          [
+            "-7/4",
+            "9/4"
+          ],
+          [
+            "-33/20",
+            "47/20"
+          ],
+          [
+            "7/10",
+            "13/10"
+          ]
+        ],
+        "vol5_abs": 17.4128,
+        "f_track_box": 0.018894,
+        "chi_cert_pct": 45.213,
+        "f_phys_track_box": 0.005261,
+        "chi_phys_pct": 35.012,
+        "chi_orig_box_pct": 59.43,
+        "radii": {
+          "+delta_L": 1.1872,
+          "-delta_L": 1.1327900000000002,
+          "+delta_M": 0.5722600000000001,
+          "-delta_M": 0.5695,
+          "+E": 0.27821,
+          "-E": 0.26835000000000003,
+          "+w_L": 4.30653,
+          "-w_L": 4.30653,
+          "+w_M": 2.13554,
+          "-w_M": 2.13554,
+          "+(dL+dM)/sqrt2": 0.77012,
+          "-(dL+dM)/sqrt2": 0.76544,
+          "+(dL-dM)/sqrt2": 0.6738700000000001,
+          "-(dL-dM)/sqrt2": 0.6759700000000001
+        },
+        "proof_wall_s": 70.4902,
+        "complexity": {
+          "supported": true,
+          "raw_nodes": 688,
+          "depth": 7,
+          "dag_nodes": 395,
+          "shared_subexprs_count": 76,
+          "max_denom_bits": 41,
+          "trig_count": 16,
+          "log_count": 1,
+          "has_analytic_ext": false
+        }
+      },
+      "without_row_correction": {
+        "status": "UNKNOWN",
+        "certified": false,
+        "c_cert_exact": null,
+        "c_phys_exact": null
+      },
+      "M0_matched_E": {
+        "c_cert_exact": "225/1024",
+        "chi_cert_pct": 26.876,
+        "chi_phys_pct": 26.876
+      },
+      "M1_matched_Eshape": {
+        "c_cert_exact": "577/2048",
+        "chi_cert_pct": 30.346,
+        "chi_phys_pct": 30.346
+      },
+      "baselines": {
+        "Strong-Q": {
+          "status": "REFUTED_BOUNDARY",
+          "certified": false
+        },
+        "Bare": {
+          "status": "REFUTED_LOCAL",
+          "certified": false
+        },
+        "Indep": {
+          "status": "REFUTED_LOCAL",
+          "certified": false
+        },
+        "Tang2026": {
+          "status": "NOT_APPLICABLE_FIXED_E",
+          "certified": false
+        }
+      }
+    },
+    "H2_D": {
+      "label": "Low D_M",
+      "with_row_correction": {
+        "status": "PROVED",
+        "verifier_method": "PROVED_CPP_DYADIC_HYBRID",
+        "certified": true,
+        "coeffs": {
+          "h_L": "3/58",
+          "a_L": "3/58",
+          "a_M": "1",
+          "a_E": "89/40",
+          "c_psi": "1/43",
+          "c_LL": "5/53",
+          "c_MM": "13/64",
+          "c_EE": "115/39",
+          "c_ME": "14/37",
+          "b_psiL": "1/43",
+          "eta_LL": "3/64",
+          "eta_MM": "19/44",
+          "nu_ME": "-3/20"
+        },
+        "c_cert_exact": "417/1024",
+        "c_cert_float": 0.4072265625,
+        "c_phys_exact": "371/1024",
+        "outer_z_box": [
+          [
+            "-7/4",
+            "9/4"
+          ],
+          [
+            "-33/20",
+            "47/20"
+          ],
+          [
+            "7/10",
+            "13/10"
+          ]
+        ],
+        "outer_z_box_phys": [
+          [
+            "-7/4",
+            "9/4"
+          ],
+          [
+            "-33/20",
+            "47/20"
+          ],
+          [
+            "7/10",
+            "13/10"
+          ]
+        ],
+        "vol5_abs": 5.5186,
+        "f_track_box": 0.005988,
+        "chi_cert_pct": 35.93,
+        "f_phys_track_box": 0.004433,
+        "chi_phys_pct": 33.833,
+        "chi_orig_box_pct": 47.384,
+        "radii": {
+          "+delta_L": 1.3354300000000001,
+          "-delta_L": 1.28418,
+          "+delta_M": 0.61531,
+          "-delta_M": 0.6047100000000001,
+          "+E": 0.26284,
+          "-E": 0.25437000000000004,
+          "+w_L": 3.9681300000000004,
+          "-w_L": 3.9681300000000004,
+          "+w_M": 0.9024700000000001,
+          "-w_M": 0.9024700000000001,
+          "+(dL+dM)/sqrt2": 0.8256600000000001,
+          "-(dL+dM)/sqrt2": 0.8119700000000001,
+          "+(dL-dM)/sqrt2": 0.74346,
+          "-(dL-dM)/sqrt2": 0.7258100000000001
+        },
+        "proof_wall_s": 5.8033,
+        "complexity": {
+          "supported": true,
+          "raw_nodes": 688,
+          "depth": 7,
+          "dag_nodes": 395,
+          "shared_subexprs_count": 76,
+          "max_denom_bits": 40,
+          "trig_count": 16,
+          "log_count": 1,
+          "has_analytic_ext": false
+        }
+      },
+      "without_row_correction": {
+        "status": "PROVED",
+        "verifier_method": "PROVED_CPP_DYADIC_HYBRID",
+        "certified": true,
+        "coeffs": {
+          "h_L": "1/14",
+          "a_L": "1/14",
+          "a_M": "1",
+          "a_E": "118/49",
+          "c_LL": "6/59",
+          "c_MM": "13/50",
+          "c_EE": "91/30",
+          "c_ME": "3/8",
+          "eta_LL": "5/53",
+          "eta_MM": "26/61",
+          "nu_ME": "-5/61"
+        },
+        "c_cert_exact": "105/256",
+        "c_cert_float": 0.41015625,
+        "c_phys_exact": "195/512",
+        "outer_z_box": [
+          [
+            "-7/4",
+            "9/4"
+          ],
+          [
+            "-33/20",
+            "47/20"
+          ],
+          [
+            "7/10",
+            "13/10"
+          ]
+        ],
+        "outer_z_box_phys": [
+          [
+            "-7/4",
+            "9/4"
+          ],
+          [
+            "-33/20",
+            "47/20"
+          ],
+          [
+            "7/10",
+            "13/10"
+          ]
+        ],
+        "vol5_abs": 4.3131,
+        "f_track_box": 0.00468,
+        "chi_cert_pct": 34.202,
+        "f_phys_track_box": 0.00387,
+        "chi_phys_pct": 32.927,
+        "chi_orig_box_pct": 45.176,
+        "radii": {
+          "+delta_L": 1.3711300000000002,
+          "-delta_L": 1.3482,
+          "+delta_M": 0.6085100000000001,
+          "-delta_M": 0.59933,
+          "+E": 0.25669000000000003,
+          "-E": 0.24842,
+          "+w_L": 3.38886,
+          "-w_L": 3.38886,
+          "+w_M": 0.90571,
+          "-w_M": 0.90571,
+          "+(dL+dM)/sqrt2": 0.8064,
+          "-(dL+dM)/sqrt2": 0.7954000000000001,
+          "+(dL-dM)/sqrt2": 0.76448,
+          "-(dL-dM)/sqrt2": 0.7429300000000001
+        },
+        "proof_wall_s": 30.0268,
+        "complexity": {
+          "supported": true,
+          "raw_nodes": 501,
+          "depth": 6,
+          "dag_nodes": 310,
+          "shared_subexprs_count": 45,
+          "max_denom_bits": 35,
+          "trig_count": 16,
+          "log_count": 1,
+          "has_analytic_ext": false
+        }
+      },
+      "M0_matched_E": {
+        "c_cert_exact": "229/1024",
+        "chi_cert_pct": 30.738,
+        "chi_phys_pct": 30.738
+      },
+      "M1_matched_Eshape": {
+        "c_cert_exact": "163/512",
+        "chi_cert_pct": 32.884,
+        "chi_phys_pct": 30.81
+      },
+      "baselines": {
+        "Strong-Q": {
+          "status": "REFUTED_BOUNDARY",
+          "certified": false
+        },
+        "Bare": {
+          "status": "REFUTED_LOCAL",
+          "certified": false
+        },
+        "Indep": {
+          "status": "REFUTED_LOCAL",
+          "certified": false
+        },
+        "Tang2026": {
+          "status": "NOT_APPLICABLE_FIXED_E",
+          "certified": false
+        }
+      }
+    }
+  }
+}

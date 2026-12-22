@@ -1,0 +1,202 @@
+{
+  "system": "third_order_lossy_vsg",
+  "operating_point": "paper_nominal (D=5)",
+  "study_box": [
+    [
+      "-16/5",
+      "29/10"
+    ],
+    [
+      "1/20",
+      "3"
+    ],
+    [
+      "-4",
+      "4"
+    ]
+  ],
+  "description": "Frozen historical baseline candidates recertified on the common enlarged box (with ALFD proved on a strictly interior nested box).",
+  "baselines": {
+    "Strong-Q": {
+      "display_name": "Strong-Q",
+      "group": "historical_frozen_rechecked",
+      "status": "PROVED",
+      "verifier_method": "m06b_projected_sublevel_schur_v2",
+      "certificate_id": "e54e16ca911eb179d157cdcdf84c99d3dd0657f4652f0e26af518d69a7dd22e1",
+      "replay_verified": true,
+      "proof_box": [
+        [
+          "-16/5",
+          "29/10"
+        ],
+        [
+          "1/20",
+          "3"
+        ],
+        [
+          "-4",
+          "4"
+        ]
+      ],
+      "is_full_enlarged_box": true,
+      "level_exact": "230837/500000",
+      "level_float": 0.461674,
+      "center_shift_applied": 0,
+      "pct_bigbox": 3.3287,
+      "n_in_4m": 133148,
+      "ci95_pct": [
+        3.311142,
+        3.346326
+      ],
+      "exact_params": null,
+      "expression": "41*E**2/80 - 41*E/40 + 7*delta**2/3 + 64*delta*omega/69 - 7*delta/15 + 11*omega**2/71 - 32*omega/345 + 643/1200",
+      "notes": "Full enlarged box"
+    },
+    "CoNSAL": {
+      "display_name": "CoNSAL",
+      "group": "historical_frozen_rechecked",
+      "status": "PROVED",
+      "verifier_method": "m08c_optimize_fixed_level_direct",
+      "certificate_id": "768ede018ba2261d20a60445927310f9a9e12e9968fd2b0253b36300715996b4",
+      "replay_verified": false,
+      "proof_box": [
+        [
+          "-16/5",
+          "29/10"
+        ],
+        [
+          "1/20",
+          "3"
+        ],
+        [
+          "-4",
+          "4"
+        ]
+      ],
+      "is_full_enlarged_box": true,
+      "level_exact": "2391469469392166262427/5120000000000000000000",
+      "level_float": 0.4670838807,
+      "center_shift_applied": 0,
+      "pct_bigbox": 1.508725,
+      "n_in_4m": 60349,
+      "ci95_pct": [
+        1.496802,
+        1.520719
+      ],
+      "exact_params": null,
+      "expression": "594199015139499*omega**2/1000000000000000 + 717563415965299*(E - 1)**2/1000000000000000 + 894518071232979*(delta + 213384181361191*omega/1000000000000000 - 1/10)**2/1000000000000000",
+      "notes": "Full enlarged box"
+    },
+    "ALFD": {
+      "display_name": "ALFD",
+      "group": "fair_gpu_rerun_2026_12_19",
+      "status": "PROVED",
+      "verifier_method": "arb_local_plus_dreal_4.21_bigbox",
+      "certificate_id": null,
+      "replay_verified": null,
+      "proof_box": [
+        [
+          "-16/5",
+          "29/10"
+        ],
+        [
+          "1/20",
+          "3"
+        ],
+        [
+          "-4",
+          "4"
+        ]
+      ],
+      "is_full_enlarged_box": true,
+      "level_exact": "4219226659/906923380",
+      "level_float": 4.652241580760659,
+      "center_shift_applied": 1,
+      "pct_bigbox": 2.6540749999999997,
+      "n_in_4m": 106163,
+      "ci95_pct": [
+        2.638323,
+        2.669827
+      ],
+      "abs_volume": 3.820806,
+      "exact_params": null,
+      "expression": "E**4 - 4*E**3 + 2*E**2*sin(E**2 - 2*E + 1) + 8*E**2 + E*delta**2 - E*delta/5 - 4*E*sin(E**2 - 2*E + 1) - 799*E/100 + 5*delta**2 + 2*delta*omega - delta + 5*omega**2 - omega/5 + sin(E**2 - 2*E + 1)**2 + 2*sin(E**2 - 2*E + 1) + 61/20",
+      "run_id": "p2_nominal_m06a__extended_relaxed__s42",
+      "range_8_runs_pct": [
+        0.29085,
+        2.654075
+      ],
+      "notes": "Best of 8 strictly certified ALFD runs under an equal 8-h GPU budget (extended_relaxed, seed 42). Re-proof requires python-flint (Arb) + dReal 4.21."
+    },
+    "SOS-4": {
+      "display_name": "SOS-4",
+      "group": "historical_frozen_rechecked",
+      "status": "PROVED",
+      "verifier_method": "m06b_projected_sublevel_schur_v2",
+      "certificate_id": "65b1f139cba5b3f52b6b5707f2da47ee22f422c53d52bba4b2027f808a101340",
+      "replay_verified": true,
+      "proof_box": [
+        [
+          "-16/5",
+          "29/10"
+        ],
+        [
+          "1/20",
+          "3"
+        ],
+        [
+          "-4",
+          "4"
+        ]
+      ],
+      "is_full_enlarged_box": true,
+      "level_exact": "997093/1000000",
+      "level_float": 0.997093,
+      "center_shift_applied": 0,
+      "pct_bigbox": 0.036925,
+      "n_in_4m": 1477,
+      "ci95_pct": [
+        0.035066,
+        0.038857
+      ],
+      "exact_params": null,
+      "expression": "36625*E**2/13959 - 6639*E*omega/14584 - 10046*E*sin(delta - 1/10)/11449 - 73250*E/13959 + 289897*omega**2/16828 + 1217973*omega*sin(delta - 1/10)/15613 + 6639*omega/14584 + 204997*sin(delta - 1/10)**2/928 + 10046*sin(delta - 1/10)/11449 - cos(delta - 1/10)/2 + 87209/27918",
+      "notes": "Full enlarged box; periodic V(delta*-pi,1,0)=1 caps full-box sublevel at c<1"
+    },
+    "SOS-6": {
+      "display_name": "SOS-6",
+      "group": "historical_frozen_rechecked",
+      "status": "PROVED",
+      "verifier_method": "m06b_projected_sublevel_schur_v2",
+      "certificate_id": "d71c03c2ff346720e662ead665259ae736bef4f7eebe0a2acbe540234ea91b46",
+      "replay_verified": true,
+      "proof_box": [
+        [
+          "-16/5",
+          "29/10"
+        ],
+        [
+          "1/20",
+          "3"
+        ],
+        [
+          "-4",
+          "4"
+        ]
+      ],
+      "is_full_enlarged_box": true,
+      "level_exact": "993943/1000000",
+      "level_float": 0.993943,
+      "center_shift_applied": 0,
+      "pct_bigbox": 0.038625,
+      "n_in_4m": 1545,
+      "ci95_pct": [
+        0.036723,
+        0.0406
+      ],
+      "exact_params": null,
+      "expression": "8721*E**2/3334 - 1864*E*omega/4591 - 7393*E*sin(delta - 1/10)/7843 - 8721*E/1667 + 122398*omega**2/7373 + 499029*omega*sin(delta - 1/10)/6292 + 1864*omega/4591 + 214493*sin(delta - 1/10)**2/974 + 7393*sin(delta - 1/10)/7843 - cos(delta - 1/10)/2 + 5194/1667",
+      "notes": "Full enlarged box; periodic V(delta*-pi,1,0)=1 caps full-box sublevel at c<1"
+    }
+  }
+}

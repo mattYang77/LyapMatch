@@ -1,0 +1,568 @@
+{
+  "description": "Representative PLL operating points from Section IV-B and Appendix C.",
+  "cases": {
+    "P1": {
+      "system": "second_order_nonlinear_pll",
+      "point": {
+        "id": "fineA_r0d5_b2d0_abm0d2",
+        "phase": "fine_region_A",
+        "rho": "1/2",
+        "alpha": "-2/5",
+        "beta": "2",
+        "alpha_over_beta": "-1/5",
+        "rho_f": 0.5,
+        "alpha_f": -0.4,
+        "beta_f": 2.0,
+        "alpha_over_beta_f": -0.2,
+        "d_star": 1.3320508075688773,
+        "is_benchmark": false
+      },
+      "model_summary": {
+        "rho": 0.5,
+        "alpha": -0.4,
+        "beta": 2.0,
+        "alpha_over_beta": -0.2,
+        "delta_star": 0.5235987755982989,
+        "d_star": 1.3320508075688773,
+        "q_uep_r": 2.0943951023931953,
+        "q_uep_l": -4.188790204786391,
+        "saddle_in_box": true,
+        "neg_damp_l": -1.8930371816028648,
+        "neg_damp_r": 0.845839630406267
+      },
+      "physical": {
+        "physically_realizable_pos_m": true,
+        "m": 0.5555555555555556,
+        "k_p": 22.22222222222222,
+        "k_i": 222.22222222222223,
+        "L_g_i_d": 0.02,
+        "i_d_at_Lg02": 0.09999999999999999,
+        "u_0": 0.5,
+        "V_g_assumed": 1.0,
+        "omega_s_assumed": 20.0,
+        "L_g_assumed": 0.2,
+        "note": "Exact inversion with V_g=1.0 pu, omega_s=20 rad/s, L_g=0.2 pu"
+      },
+      "study_box": [
+        [
+          "-2",
+          "23/10"
+        ],
+        [
+          "-5/2",
+          "3"
+        ]
+      ],
+      "study_area": 23.65,
+      "ding_257_union_box_percent": 20.571617510501177,
+      "ding_257_union_neg_damp_percent": 4.035691724395103,
+      "ding_best_single_box_percent": 19.17872477225116,
+      "sampled_roa_percent": 69.195556640625,
+      "candidates": {
+        "TEF": {
+          "certified": true,
+          "status": "PROVED",
+          "level_exact": "146947691668089338161045911/1208925819614629174706176000",
+          "level_float": 0.12155228160726358,
+          "cert_q_box": [
+            "-473259/250000",
+            "422919/500000"
+          ],
+          "box_percent": 7.156723481839776,
+          "neg_damp_percent": 0.0,
+          "expression": "-q/4 + w**2/4 - cos(q + pi/6)/2 + sqrt(3)/4",
+          "verifier_method": "exact_interval_lasalle_tef"
+        },
+        "LM-DM": {
+          "certified": true,
+          "status": "PROVED",
+          "level_exact": "365886565071636430870783561827/1208925819614629174706176000000",
+          "level_float": 0.30265427302087944,
+          "cert_q_box": [
+            "-2",
+            "1641813/1000000"
+          ],
+          "box_percent": 19.178724772251165,
+          "neg_damp_percent": 3.6733975309245266,
+          "expression": "-q/4 + (-2*q/5 + w + 2*sin(q + pi/6) - 1)**2/4 - cos(q + pi/6)/2 + sqrt(3)/4",
+          "verifier_method": "exact_interval_lasalle_lm_dm",
+          "note": "Equivalent up to positive constant scaling to Zhang et al. (2022) and Ding (lambda=1, k=0)."
+        },
+        "LM-DR": {
+          "certified": true,
+          "status": "PROVED",
+          "level_exact": "4389797/10000000",
+          "level_float": 0.4389797,
+          "cert_q_box": [
+            "-2",
+            "1047/500"
+          ],
+          "box_percent": 32.272076810796754,
+          "neg_damp_percent": 5.097338277213689,
+          "theta_exact": [
+            "49/215",
+            "68/379",
+            "-37/230",
+            "-83/369",
+            "45/112",
+            "59/317"
+          ],
+          "expression": "-37*q*(-2*q/5 + w + 2*sin(q + pi/6) - 1)/230 - 66*q/215 + 34*w*(-2*q/5 + 2*sin(q + pi/6) - 1)/379 + 45*(1 - cos(q))*(-2*q/5 + w + 2*sin(q + pi/6) - 1)/112 - 83*(sin(q + pi/6) - 1/2)*(-2*q/5 + w + 2*sin(q + pi/6) - 1)/369 + 59*(-q/2 - cos(q + pi/6) + sqrt(3)/2)**2/317 + 49*(-2*q/5 + 2*sin(q + pi/6) - 1)**2/860 + (-2*q/5 + w + 2*sin(q + pi/6) - 1)**2/4 - 132*cos(q + pi/6)/215 + 66*sqrt(3)/215",
+          "verifier_method": "m07_projected_feasible_speed_v1"
+        },
+        "SOS-4": {
+          "certified": true,
+          "status": "PROVED",
+          "level_exact": "69913/78125",
+          "level_float": 0.8948864,
+          "cert_q_box": [
+            "-2",
+            "1047/500"
+          ],
+          "box_percent": 17.925068645379078,
+          "neg_damp_percent": 2.1346751696785833,
+          "shape": "diagonal",
+          "expression": "((((((4741*sin(q)**3)*cos(q))/13339 + (((584*w)*sin(q))/899 + (-(3139*w)*sin(q)**2/4906 + ((((3139*w)*sin(q)**2)*cos(q))/4906 + ((59437073*w**2)/118775202 + (((2891*w**2)*cos(q))/15177 + (-(2217*w**2)*sin(q)/9632 + ((((2217*w**2)*sin(q))*cos(q))/9632 + ((3307297*w**3)/261189283 + (((320*w**3)*cos(q))/17287 + ((15*w**4)/9721 + ((46*w**3)*sin(q))/4205))))))))))) - 4741*sin(q)**3/13339) + (4199*sin(q)**2)/5162) - 2315*cos(q)/4264) + 2315/4264",
+          "verifier_method": "m06_direct_finite_box_hessian_local_v1"
+        },
+        "SOS-6": {
+          "certified": true,
+          "status": "PROVED",
+          "level_exact": "4742347/5000000",
+          "level_float": 0.9484694,
+          "cert_q_box": [
+            "-2",
+            "1047/500"
+          ],
+          "box_percent": 18.92922201414997,
+          "neg_damp_percent": 2.8021329280222815,
+          "shape": "diagonal",
+          "expression": "((((((746*sin(q)**3)*cos(q))/7041 + ((((191*sin(q)**4)*cos(q))/4279 + ((((2863*sin(q)**5)*cos(q))/18623 + (((2704*w)*sin(q))/4439 + (-(1738*w)*sin(q)**2/12163 + ((((1738*w)*sin(q)**2)*cos(q))/12163 + (-(1892*w)*sin(q)**3/4211 + ((((1892*w)*sin(q)**3)*cos(q))/4211 + ((30847028*w**2)/66278651 + (((2218*w**2)*cos(q))/9083 + (-(411*w**2)*sin(q)/2468 + ((((411*w**2)*sin(q))*cos(q))/2468 + (-(361*w**2)*sin(q)**2/9046 + ((((361*w**2)*sin(q)**2)*cos(q))/9046 + ((37568*w**3)/1252361 + (((11*w**3)*cos(q))/443 + ((18114*w**4)/9030895 + ((w**4*cos(q))/1783 + (-w**4*sin(q)/3682 + ((w**4*sin(q))*cos(q))/3682))))))))))))))))) - 2863*sin(q)**5/18623)) - 191*sin(q)**4/4279)) - 746*sin(q)**3/7041) + (9351*sin(q)**2)/11617) - cos(q)/2) + 1/2",
+          "verifier_method": "m06_direct_finite_box_hessian_local_v1"
+        }
+      }
+    },
+    "HIL": {
+      "system": "second_order_nonlinear_pll",
+      "point": {
+        "id": "r0d4_b1d0_abp0d0",
+        "phase": "coarse",
+        "rho": "2/5",
+        "alpha": "0",
+        "beta": "1",
+        "alpha_over_beta": "0",
+        "rho_f": 0.4,
+        "alpha_f": 0.0,
+        "beta_f": 1.0,
+        "alpha_over_beta_f": 0.0,
+        "d_star": 0.916515138991168,
+        "is_benchmark": true
+      },
+      "model_summary": {
+        "rho": 0.4,
+        "alpha": 0.0,
+        "beta": 1.0,
+        "alpha_over_beta": 0.0,
+        "delta_star": 0.41151684606748806,
+        "d_star": 0.916515138991168,
+        "q_uep_r": 2.318558961454817,
+        "q_uep_l": -3.9646263457247692,
+        "saddle_in_box": false,
+        "neg_damp_l": -1.9823131728623846,
+        "neg_damp_r": 1.1592794807274085
+      },
+      "physical": {
+        "physically_realizable_pos_m": true,
+        "m": 1.0,
+        "k_p": 20.0,
+        "k_i": 400.0,
+        "L_g_i_d": -0.0,
+        "i_d_at_Lg02": -0.0,
+        "u_0": 0.4,
+        "V_g_assumed": 1.0,
+        "omega_s_assumed": 20.0,
+        "L_g_assumed": 0.2,
+        "note": "Exact inversion with V_g=1.0 pu, omega_s=20 rad/s, L_g=0.2 pu"
+      },
+      "study_box": [
+        [
+          "-2",
+          "23/10"
+        ],
+        [
+          "-5/2",
+          "3"
+        ]
+      ],
+      "study_area": 23.65,
+      "ding_257_union_box_percent": 31.49912615489724,
+      "ding_257_union_neg_damp_percent": 5.740777251105676,
+      "ding_best_single_box_percent": 29.162463623776045,
+      "sampled_roa_percent": 71.441650390625,
+      "candidates": {
+        "TEF": {
+          "certified": true,
+          "status": "PROVED",
+          "level_exact": "13685100889386281304713194431/60446290980731458735308800000",
+          "level_float": 0.22640100273065056,
+          "cert_q_box": [
+            "-247789/125000",
+            "579639/500000"
+          ],
+          "box_percent": 13.187307303808753,
+          "neg_damp_percent": 0.0,
+          "expression": "-q/5 + w**2/4 - cos(q + asin(2/5))/2 + sqrt(21)/10",
+          "verifier_method": "exact_interval_lasalle_tef"
+        },
+        "LM-DM": {
+          "certified": true,
+          "status": "PROVED",
+          "level_exact": "109461992328949523834816113869/241785163922925834941235200000",
+          "level_float": 0.4527241893296764,
+          "cert_q_box": [
+            "-2",
+            "23/10"
+          ],
+          "box_percent": 29.11378370813958,
+          "neg_damp_percent": 4.969394997153986,
+          "expression": "-q/5 + (w + sin(q + asin(2/5)) - 2/5)**2/4 - cos(q + asin(2/5))/2 + sqrt(21)/10",
+          "verifier_method": "exact_interval_lasalle_lm_dm",
+          "note": "Equivalent up to positive constant scaling to Zhang et al. (2022) and Ding (lambda=1, k=0)."
+        },
+        "LM-DR": {
+          "certified": true,
+          "status": "PROVED",
+          "level_exact": "741879/1250000",
+          "level_float": 0.5935032,
+          "cert_q_box": [
+            "-2",
+            "23/10"
+          ],
+          "box_percent": 40.51470258830218,
+          "neg_damp_percent": 6.242584383552524,
+          "theta_exact": [
+            "-5/362",
+            "61/340",
+            "-59/350",
+            "-31/318",
+            "91/340",
+            "71/365"
+          ],
+          "expression": "-59*q*(w + sin(q + asin(2/5)) - 2/5)/350 - 357*q/1810 + 61*w*(sin(q + asin(2/5)) - 2/5)/680 + 91*(1 - cos(q))*(w + sin(q + asin(2/5)) - 2/5)/340 - 5*(sin(q + asin(2/5)) - 2/5)**2/1448 - 31*(sin(q + asin(2/5)) - 2/5)*(w + sin(q + asin(2/5)) - 2/5)/318 + 71*(-2*q/5 - cos(q + asin(2/5)) + sqrt(21)/5)**2/365 + (w + sin(q + asin(2/5)) - 2/5)**2/4 - 357*cos(q + asin(2/5))/724 + 357*sqrt(21)/3620",
+          "verifier_method": "m07_projected_feasible_speed_v1"
+        },
+        "SOS-4": {
+          "certified": true,
+          "status": "PROVED",
+          "level_exact": "10152407/10000000",
+          "level_float": 1.0152407,
+          "cert_q_box": [
+            "-2",
+            "23/10"
+          ],
+          "box_percent": 48.354556154695565,
+          "neg_damp_percent": 7.9747588688491495,
+          "shape": "diagonal",
+          "expression": "(((((1693*sin(q))*cos(q))/19638 + ((((sin(q)**3*cos(q))/20000 + (-295*w/5842 + (((295*w)*cos(q))/5842 + (((46837139*w)*sin(q))/233155947 + ((((2147*w)*sin(q))*cos(q))/15647 + (((10112675*w)*sin(q)**2)/310523158 + ((((531*w)*sin(q)**2)*cos(q))/19631 + ((w*sin(q)**3)/20000 + ((2288269*w**2)/15745520 + (((1817*w**2)*cos(q))/12698 + (((312581*w**2)*sin(q))/6619710 + ((((17*w**2)*sin(q))*cos(q))/526 + (((44*w**2)*sin(q)**2)/883 + ((431*w**3)/14465 + ((85*w**4)/8441 + ((743*w**3)*sin(q))/17158))))))))))))))) + (604611*sin(q)**3)/7780000) + (1620*sin(q)**2)/4499)) - 1693*sin(q)/19638) - 8226*cos(q)/15367) + 8226/15367",
+          "verifier_method": "m06_direct_finite_box_hessian_local_v1"
+        },
+        "SOS-6": {
+          "certified": true,
+          "status": "PROVED",
+          "level_exact": "10178247/10000000",
+          "level_float": 1.0178247,
+          "cert_q_box": [
+            "-2",
+            "23/10"
+          ],
+          "box_percent": 47.312081757517355,
+          "neg_damp_percent": 8.054184584625212,
+          "shape": "diagonal",
+          "expression": "(((((995*sin(q))*cos(q))/12566 + ((((-325*w/7872 + (((325*w)*cos(q))/7872 + (((1099231*w)*sin(q))/7253667 + ((((129*w)*sin(q))*cos(q))/877 + (((859*w)*sin(q)**2)/16699 + (((188*w)*sin(q)**3)/5387 + ((712673*w**2)/4833984 + (((2373*w**2)*cos(q))/14810 + (((520*w**2)*sin(q))/8561 + (((2*w**2)*sin(q)**2)/47 + ((43*w**3)/1386 + (((267*w**3)*sin(q))/5075 + (((56*w**3)*sin(q)**2)/6683 + ((199*w**4)/15406 + (((87*w**4)*sin(q))/10360 + (((34*w**4)*sin(q)**2)/15965 + ((20499*w**5)/19459868 + ((w**5*cos(q))/1831 + (w**6/12434 + ((9*w**5)*sin(q))/11189))))))))))))))))))) + (2*sin(q)**4)/16625) + (756*sin(q)**3)/11087) + (4325*sin(q)**2)/11747)) - 995*sin(q)/12566) - 9091*cos(q)/17105) + 9091/17105",
+          "verifier_method": "m06_direct_finite_box_hessian_local_v1"
+        }
+      }
+    },
+    "P2": {
+      "system": "second_order_nonlinear_pll",
+      "point": {
+        "id": "fineA_r0d4_b2d0_abm0d3",
+        "phase": "fine_region_A",
+        "rho": "2/5",
+        "alpha": "-3/5",
+        "beta": "2",
+        "alpha_over_beta": "-3/10",
+        "rho_f": 0.4,
+        "alpha_f": -0.6,
+        "beta_f": 2.0,
+        "alpha_over_beta_f": -0.3,
+        "d_star": 1.233030277982336,
+        "is_benchmark": false
+      },
+      "model_summary": {
+        "rho": 0.4,
+        "alpha": -0.6,
+        "beta": 2.0,
+        "alpha_over_beta": -0.3,
+        "delta_star": 0.41151684606748806,
+        "d_star": 1.233030277982336,
+        "q_uep_r": 2.318558961454817,
+        "q_uep_l": -3.9646263457247692,
+        "saddle_in_box": false,
+        "neg_damp_l": -1.6776205188469873,
+        "neg_damp_r": 0.8545868267120111
+      },
+      "physical": {
+        "physically_realizable_pos_m": true,
+        "m": 0.45454545454545453,
+        "k_p": 18.18181818181818,
+        "k_i": 181.8181818181818,
+        "L_g_i_d": 0.03,
+        "i_d_at_Lg02": 0.15,
+        "u_0": 0.4,
+        "V_g_assumed": 1.0,
+        "omega_s_assumed": 20.0,
+        "L_g_assumed": 0.2,
+        "note": "Exact inversion with V_g=1.0 pu, omega_s=20 rad/s, L_g=0.2 pu"
+      },
+      "study_box": [
+        [
+          "-2",
+          "23/10"
+        ],
+        [
+          "-5/2",
+          "3"
+        ]
+      ],
+      "study_area": 23.65,
+      "ding_257_union_box_percent": 22.771454222344527,
+      "ding_257_union_neg_damp_percent": 4.314014041044737,
+      "ding_best_single_box_percent": 21.85408071809077,
+      "ding_257_union_envelope": null,
+      "sampled_roa_percent": 67.3828125,
+      "candidates": {
+        "TEF": {
+          "certified": true,
+          "status": "PROVED",
+          "level_exact": "33206668238064671804312429571/241785163922925834941235200000",
+          "level_float": 0.1373395608700375,
+          "cert_q_box": [
+            "-1677619/1000000",
+            "170917/200000"
+          ],
+          "box_percent": 7.832206010463247,
+          "neg_damp_percent": 0.0,
+          "expression": "-q/5 + w**2/4 - cos(q + asin(2/5))/2 + sqrt(21)/10",
+          "verifier_method": "exact_interval_lasalle_tef"
+        },
+        "LM-DM": {
+          "certified": true,
+          "status": "PROVED",
+          "level_exact": "434910449129008214022777084969/1208925819614629174706176000000",
+          "level_float": 0.3597494917162454,
+          "cert_q_box": [
+            "-2",
+            "204121/125000"
+          ],
+          "box_percent": 21.85408071809077,
+          "neg_damp_percent": 4.080859041816974,
+          "expression": "-q/5 + (-3*q/5 + w + 2*sin(q + asin(2/5)) - 4/5)**2/4 - cos(q + asin(2/5))/2 + sqrt(21)/10",
+          "verifier_method": "exact_interval_lasalle_lm_dm",
+          "note": "Equivalent up to positive constant scaling to Zhang et al. (2022) and Ding (lambda=1, k=0)."
+        },
+        "LM-DR": {
+          "certified": true,
+          "status": "PROVED",
+          "level_exact": "5175663/10000000",
+          "level_float": 0.5175663,
+          "cert_q_box": [
+            "-2",
+            "23/10"
+          ],
+          "box_percent": 33.90223498212799,
+          "neg_damp_percent": 6.766740072529352,
+          "theta_exact": [
+            "43/365",
+            "19/180",
+            "-53/376",
+            "-25/222",
+            "149/391",
+            "30/181"
+          ],
+          "expression": "-53*q*(-3*q/5 + w + 2*sin(q + asin(2/5)) - 4/5)/376 - 408*q/1825 + 19*w*(-3*q/5 + 2*sin(q + asin(2/5)) - 4/5)/360 + 149*(1 - cos(q))*(-3*q/5 + w + 2*sin(q + asin(2/5)) - 4/5)/391 - 25*(sin(q + asin(2/5)) - 2/5)*(-3*q/5 + w + 2*sin(q + asin(2/5)) - 4/5)/222 + 43*(-3*q/5 + 2*sin(q + asin(2/5)) - 4/5)**2/1460 + 30*(-2*q/5 - cos(q + asin(2/5)) + sqrt(21)/5)**2/181 + (-3*q/5 + w + 2*sin(q + asin(2/5)) - 4/5)**2/4 - 204*cos(q + asin(2/5))/365 + 204*sqrt(21)/1825",
+          "verifier_method": "m07_projected_feasible_speed_v1"
+        },
+        "SOS-4": {
+          "certified": true,
+          "status": "PROVED",
+          "level_exact": "4655519/5000000",
+          "level_float": 0.9311038,
+          "cert_q_box": [
+            "-2",
+            "23/10"
+          ],
+          "box_percent": 20.52099115498896,
+          "neg_damp_percent": 2.7736128536642486,
+          "shape": "diagonal",
+          "expression": "((((((29*sin(q)**3)*cos(q))/105 + (((1919*w)*sin(q))/3692 + (-(7441*w)*sin(q)**2/14638 + ((((7441*w)*sin(q)**2)*cos(q))/14638 + ((143361869*w**2)/321936004 + (((2629*w**2)*cos(q))/16172 + (-(2246*w**2)*sin(q)/11157 + ((((2246*w**2)*sin(q))*cos(q))/11157 + ((746555*w**3)/101151018 + (((220*w**3)*cos(q))/19311 + ((23*w**4)/16565 + ((373*w**3)*sin(q))/19328))))))))))) - 29*sin(q)**3/105) + (9073*sin(q)**2)/11823) - 8712*cos(q)/17099) + 8712/17099",
+          "verifier_method": "m06_direct_finite_box_hessian_local_v1"
+        },
+        "SOS-6": {
+          "certified": true,
+          "status": "PROVED",
+          "level_exact": "10025863/10000000",
+          "level_float": 1.0025863,
+          "cert_q_box": [
+            "-2",
+            "23/10"
+          ],
+          "box_percent": 22.86240872841959,
+          "neg_damp_percent": 4.025666150263838,
+          "shape": "diagonal",
+          "expression": "((((((122*sin(q)**3)*cos(q))/8233 + ((((1135*sin(q)**5)*cos(q))/5054 + (((8887*w)*sin(q))/16938 + (-(209*w)*sin(q)**2/1063 + ((((209*w)*sin(q)**2)*cos(q))/1063 + (-(3119*w)*sin(q)**3/10112 + ((((3119*w)*sin(q)**3)*cos(q))/10112 + ((98770555*w**2)/242869506 + (((3173*w**2)*cos(q))/16214 + (-(1778*w**2)*sin(q)/12209 + ((((1778*w**2)*sin(q))*cos(q))/12209 + ((9414009*w**3)/322095230 + (((303*w**3)*cos(q))/17090 + ((7*w**4)/4446 + (-(4*w**4)*sin(q)/11119 + (((4*w**4)*sin(q))*cos(q))/11119)))))))))))))) - 1135*sin(q)**5/5054)) - 122*sin(q)**3/8233) + (14780*sin(q)**2)/19973) - cos(q)/2) + 1/2",
+          "verifier_method": "m06_direct_finite_box_hessian_local_v1"
+        }
+      }
+    },
+    "P3": {
+      "system": "second_order_nonlinear_pll",
+      "point": {
+        "id": "r0d4_b1d0_abm0d2",
+        "phase": "coarse",
+        "rho": "2/5",
+        "alpha": "-1/5",
+        "beta": "1",
+        "alpha_over_beta": "-1/5",
+        "rho_f": 0.4,
+        "alpha_f": -0.2,
+        "beta_f": 1.0,
+        "alpha_over_beta_f": -0.2,
+        "d_star": 0.7165151389911679,
+        "is_benchmark": false
+      },
+      "model_summary": {
+        "rho": 0.4,
+        "alpha": -0.2,
+        "beta": 1.0,
+        "alpha_over_beta": -0.2,
+        "delta_star": 0.41151684606748806,
+        "d_star": 0.7165151389911679,
+        "q_uep_r": 2.318558961454817,
+        "q_uep_l": -3.9646263457247692,
+        "saddle_in_box": false,
+        "neg_damp_l": -1.780955252072054,
+        "neg_damp_r": 0.9579215599370778
+      },
+      "physical": {
+        "physically_realizable_pos_m": true,
+        "m": 0.8333333333333334,
+        "k_p": 16.666666666666668,
+        "k_i": 333.33333333333337,
+        "L_g_i_d": 0.01,
+        "i_d_at_Lg02": 0.049999999999999996,
+        "u_0": 0.4,
+        "V_g_assumed": 1.0,
+        "omega_s_assumed": 20.0,
+        "L_g_assumed": 0.2,
+        "note": "Exact inversion with V_g=1.0 pu, omega_s=20 rad/s, L_g=0.2 pu"
+      },
+      "study_box": [
+        [
+          "-2",
+          "23/10"
+        ],
+        [
+          "-5/2",
+          "3"
+        ]
+      ],
+      "study_area": 23.65,
+      "ding_257_union_box_percent": 25.494690255068477,
+      "ding_257_union_neg_damp_percent": 4.775087818559213,
+      "ding_best_single_box_percent": 25.941151786466317,
+      "ding_257_union_envelope": null,
+      "sampled_roa_percent": 64.593505859375,
+      "candidates": {
+        "TEF": {
+          "certified": true,
+          "status": "PROVED",
+          "level_exact": "201494856242464562701762775937/1208925819614629174706176000000",
+          "level_float": 0.16667263861292608,
+          "cert_q_box": [
+            "-890477/500000",
+            "5987/6250"
+          ],
+          "box_percent": 9.567749452234166,
+          "neg_damp_percent": 0.0,
+          "expression": "-q/5 + w**2/4 - cos(q + asin(2/5))/2 + sqrt(21)/10",
+          "verifier_method": "exact_interval_lasalle_tef"
+        },
+        "LM-DM": {
+          "certified": true,
+          "status": "PROVED",
+          "level_exact": "61500667541794325089953386679/151115727451828646838272000000",
+          "level_float": 0.4069772787971323,
+          "cert_q_box": [
+            "-2",
+            "925469/500000"
+          ],
+          "box_percent": 25.261323531995735,
+          "neg_damp_percent": 4.713435938257449,
+          "expression": "-q/5 + (-q/5 + w + sin(q + asin(2/5)) - 2/5)**2/4 - cos(q + asin(2/5))/2 + sqrt(21)/10",
+          "verifier_method": "exact_interval_lasalle_lm_dm",
+          "note": "Equivalent up to positive constant scaling to Zhang et al. (2022) and Ding (lambda=1, k=0)."
+        },
+        "LM-DR": {
+          "certified": true,
+          "status": "PROVED",
+          "level_exact": "220553/400000",
+          "level_float": 0.5513825,
+          "cert_q_box": [
+            "-2",
+            "23/10"
+          ],
+          "box_percent": 32.27343685513982,
+          "neg_damp_percent": 6.704224587308291,
+          "theta_exact": [
+            "29/351",
+            "74/391",
+            "17/246",
+            "-37/216",
+            "4/223",
+            "27/211"
+          ],
+          "expression": "17*q*(-q/5 + w + sin(q + asin(2/5)) - 2/5)/246 - 76*q/351 + 37*w*(-q/5 + sin(q + asin(2/5)) - 2/5)/391 + 4*(1 - cos(q))*(-q/5 + w + sin(q + asin(2/5)) - 2/5)/223 - 37*(sin(q + asin(2/5)) - 2/5)*(-q/5 + w + sin(q + asin(2/5)) - 2/5)/216 + 27*(-2*q/5 - cos(q + asin(2/5)) + sqrt(21)/5)**2/211 + 29*(-q/5 + sin(q + asin(2/5)) - 2/5)**2/1404 + (-q/5 + w + sin(q + asin(2/5)) - 2/5)**2/4 - 190*cos(q + asin(2/5))/351 + 38*sqrt(21)/351",
+          "verifier_method": "m07_projected_feasible_speed_v1"
+        },
+        "SOS-4": {
+          "certified": true,
+          "status": "PROVED",
+          "level_exact": "4684207/5000000",
+          "level_float": 0.9368414,
+          "cert_q_box": [
+            "-2",
+            "23/10"
+          ],
+          "box_percent": 24.470456182038838,
+          "neg_damp_percent": 2.445110329386929,
+          "shape": "diagonal",
+          "expression": "((((((130*sin(q)**3)*cos(q))/2519 + (-1178*w/18567 + (((1178*w)*cos(q))/18567 + (((12876087*w)*sin(q))/376909004 + ((((7287*w)*sin(q))*cos(q))/19297 + (((325*w)*sin(q)**3)/10438 + ((125936246*w**2)/307050545 + (((1574*w**2)*cos(q))/17993 + (((177*w**2)*sin(q))/11435 + (((518*w**2)*sin(q)**2)/17909 + ((26*w**3)/17999 + ((41*w**4)/18630 + ((293*w**3)*sin(q))/5741)))))))))))) - 130*sin(q)**3/2519) + (10739*sin(q)**2)/19786) - 3909*cos(q)/7682) + 3909/7682",
+          "verifier_method": "m06_direct_finite_box_hessian_local_v1"
+        },
+        "SOS-6": {
+          "certified": false,
+          "status": "UNKNOWN",
+          "level_exact": null,
+          "level_float": null,
+          "cert_q_box": null,
+          "box_percent": null,
+          "neg_damp_percent": null,
+          "shape": "diagonal",
+          "expression": "(((((1393*sin(q))*cos(q))/11710 + ((((95*sin(q)**2)*cos(q))/14743 + ((((177*sin(q)**3)*cos(q))/15086 + (((((19*sin(q)**5)*cos(q))/8305 + (-261*w/6118 + (((261*w)*cos(q))/6118 + (((52637279*w)*sin(q))/237920354 + ((((2176*w)*sin(q))*cos(q))/13951 + (((547703*w)*sin(q)**2)/31103726 + ((((717*w)*sin(q)**2)*cos(q))/16183 + (-(189*w)*sin(q)**3/14086 + ((((189*w)*sin(q)**3)*cos(q))/14086 + ((2723841*w**2)/14941550 + (((1729*w**2)*cos(q))/9050 + (((3508217*w**2)*sin(q))/53526670 + ((((1057*w**2)*sin(q))*cos(q))/15430 + (((1752826*w**2)*sin(q)**2)/159001285 + ((((223*w**2)*sin(q)**2)*cos(q))/17657 + (-(5*w**2)*sin(q)**3/2867 + ((((5*w**2)*sin(q)**3)*cos(q))/2867 + ((7168715*w**3)/173424609 + (((278*w**3)*cos(q))/11457 + (((491558*w**3)*sin(q))/17699661 + (-((82*w**3)*sin(q))*cos(q)/13419 + (((29*w**3)*sin(q)**2)/3978 + (((3*w**3)*sin(q)**3)/2669 + ((1359607*w**4)/293476050 + (-(82*w**4)*cos(q)/15425 + (((698499*w**4)*sin(q))/369980000 + (-((34*w**4)*sin(q))*cos(q)/18499 + (((22*w**4)*sin(q)**2)/19689 + (-8953*w**5/53649420 + (-w**5*cos(q)/3828 + (w**6/20000 + ((5*w**5)*sin(q))/18918))))))))))))))))))))))))))))))) + (64844*sin(q)**5)/69670645) + (81*sin(q)**4)/12862)) + (12733693*sin(q)**3)/278925054)) + (37260633*sin(q)**2)/88443257)) - 1393*sin(q)/11710) - 4057*cos(q)/7450) + 4057/7450",
+          "verifier_method": "m06_direct_finite_box_hessian_local_v1"
+        }
+      }
+    }
+  }
+}

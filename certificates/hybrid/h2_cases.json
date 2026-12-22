@@ -1,0 +1,1779 @@
+{
+  "system": "H2",
+  "order": 5,
+  "track": "wide_box",
+  "box_spec": "delta* +/- 2 rad, E in [0.7, 1.3], w_L in [-6, 6], w_M in [-4, 4]",
+  "study_box_volume": 921.5999999999999,
+  "cases": {
+    "H2_N": {
+      "label": "Nominal",
+      "track": "wide_box",
+      "with_row_correction": {
+        "status": "PROVED",
+        "verifier_method": "PROVED_CPP_DYADIC_HYBRID",
+        "certified": true,
+        "coeffs": {
+          "h_L": "15/61",
+          "a_L": "15/61",
+          "a_M": "1",
+          "a_E": "393/53",
+          "c_psi": "4/47",
+          "c_LL": "31/52",
+          "c_MM": "58/11",
+          "c_EE": "1051/64",
+          "c_ME": "270/61",
+          "b_psiL": "4/47",
+          "eta_LL": "22/61",
+          "eta_MM": "5/2",
+          "nu_ME": "85/58"
+        },
+        "c_cert_exact": "15/8",
+        "c_cert_float": 1.875,
+        "c_phys_exact": "2445/2048",
+        "outer_z_box": [
+          [
+            "-7/4",
+            "9/4"
+          ],
+          [
+            "-33/20",
+            "47/20"
+          ],
+          [
+            "7/10",
+            "13/10"
+          ]
+        ],
+        "outer_z_box_phys": [
+          [
+            "-7/4",
+            "9/4"
+          ],
+          [
+            "-33/20",
+            "47/20"
+          ],
+          [
+            "7/10",
+            "13/10"
+          ]
+        ],
+        "expression": "12670578*E**2*sin(delta_L - delta_M)**2/111031343 + 151020*E**2*sin(delta_L - delta_M)*cos(delta_L - delta_M)/111031343 + 450*E**2*cos(delta_L - delta_M)**2/111031343 + 120199511*E**2/5213504 + 270*E*delta_M/61 + 10068*E*w_L*sin(delta_L - delta_M)/72239 + 60*E*w_L*cos(delta_L - delta_M)/72239 + 85*E*w_M/58 + 21082392*E*sin(delta_L)*sin(delta_L - delta_M)/111031343 + 125640*E*sin(delta_L)*cos(delta_L - delta_M)/111031343 - 137550*E*sin(delta_M)/81461 - 151020*E*sin(delta_L - delta_M)*cos(delta_L)/111031343 - 14188935597*E*sin(1/10)*sin(delta_L - delta_M)/888250744 - 84558615*E*sin(delta_L - delta_M)*cos(1/4)/888250744 + 84558615*E*sin(delta_L - delta_M)*cos(1/10)/888250744 + 5902191327*E*sin(1/4)*sin(delta_L - delta_M)/444125372 - 900*E*cos(delta_L)*cos(delta_L - delta_M)/111031343 - 1080750*E*cos(delta_M)/81461 - 36179085*E*sin(1/4)*cos(delta_L - delta_M)/444125372 - 518325*E*cos(1/10)*cos(delta_L - delta_M)/888250744 + 518325*E*cos(1/4)*cos(delta_L - delta_M)/888250744 + 86974935*E*sin(1/10)*cos(delta_L - delta_M)/888250744 - 2791019*E/103456 + 31*delta_L**2/52 + 22*delta_L*w_L/61 - 31*delta_L/104 - 41880*delta_L*sin(1/4)/93757 - 300*delta_L*cos(1/10)/93757 + 300*delta_L*cos(1/4)/93757 + 50340*delta_L*sin(1/10)/93757 + 58*delta_M**2/11 + 5*delta_M*w_M/2 - 27233*delta_M/3355 - 2750*delta_M*sin(7/20)/1537 - 1145*delta_M*sin(1/10)*cos(1/10)/524 - 20975*delta_M*cos(1/10)*cos(1/4)/1610776 - 8725*delta_M*sin(1/10)*sin(1/4)/805388 + 125*delta_M*sin(1/10)*cos(1/4)/1610776 + 20975*delta_M*sin(1/10)**2/1610776 + 20975*delta_M*cos(1/10)**2/1610776 + 350*delta_M*cos(7/20)/1537 + 1464055*delta_M*sin(1/4)*cos(1/10)/805388 + 15*w_L**2/122 + 8376*w_L*sin(delta_L)/72239 - 60*w_L*cos(delta_L)/72239 - 11*w_L/122 - 8376*w_L*sin(1/4)/72239 - 60*w_L*cos(1/10)/72239 + 60*w_L*cos(1/4)/72239 + 10068*w_L*sin(1/10)/72239 + w_M**2/2 - 543*w_M/232 - 1684791*log(E)/81461 - 10558815*log(E)*sin(1/10)**2/651688 - 62925*log(E)*sin(1/10)*cos(1/4)/651688 - 375*log(E)*cos(1/10)*cos(1/4)/651688 + 375*log(E)*cos(1/10)**2/651688 + 26175*log(E)*sin(1/4)*cos(1/10)/325844 + 4392165*log(E)*sin(1/10)*sin(1/4)/325844 + 137550*log(E)*sin(7/20)/81461 + 1080750*log(E)*cos(7/20)/81461 + 8769672*sin(delta_L)**2/111031343 - 125640*sin(delta_L)*cos(delta_L)/111031343 - 17539344*sin(1/4)*sin(delta_L)/111031343 - 300*sin(delta_L)/93757 - 125640*sin(delta_L)*cos(1/10)/111031343 + 125640*sin(delta_L)*cos(1/4)/111031343 + 21082392*sin(1/10)*sin(delta_L)/111031343 + 119000*sin(delta_M)/81461 - 1464055*sin(1/4)*sin(delta_L - 7/20)/1610776 - 20975*sin(delta_L - 7/20)*cos(1/10)/3221552 + 150*sin(delta_L - 7/20)/93757 + 20975*sin(delta_L - 7/20)*cos(1/4)/3221552 + 3519605*sin(1/10)*sin(delta_L - 7/20)/3221552 - 1073152315*sin(1/4)*sin(delta_L - delta_M)/85371128 - 15374675*sin(delta_L - delta_M)*cos(1/10)/170742256 + 150*sin(delta_L - delta_M)/93757 + 15374675*sin(delta_L - delta_M)*cos(1/4)/170742256 + 2579870465*sin(1/10)*sin(delta_L - delta_M)/170742256 - 1464055*sin(1/4)*sin(delta_M - 1/4)/1610776 - 20975*sin(delta_M - 1/4)*cos(1/10)/3221552 + 150*sin(delta_M - 1/4)/93757 + 20975*sin(delta_M - 1/4)*cos(1/4)/3221552 + 3519605*sin(1/10)*sin(delta_M - 1/4)/3221552 + 450*cos(delta_L)**2/111031343 - 41880*cos(delta_L)/93757 - 151020*sin(1/10)*cos(delta_L)/111031343 - 900*cos(1/4)*cos(delta_L)/111031343 + 900*cos(1/10)*cos(delta_L)/111031343 + 125640*sin(1/4)*cos(delta_L)/111031343 + 935000*cos(delta_M)/81461 - 25170*cos(delta_L - 7/20)/93757 - 20975*sin(1/10)*cos(delta_L - 7/20)/3221552 - 125*cos(1/4)*cos(delta_L - 7/20)/3221552 + 125*cos(1/10)*cos(delta_L - 7/20)/3221552 + 8725*sin(1/4)*cos(delta_L - 7/20)/1610776 - 25170*cos(delta_L - delta_M)/93757 - 15374675*sin(1/10)*cos(delta_L - delta_M)/170742256 - 91625*cos(1/4)*cos(delta_L - delta_M)/170742256 + 91625*cos(1/10)*cos(delta_L - delta_M)/170742256 + 6395425*sin(1/4)*cos(delta_L - delta_M)/85371128 - 8725*sin(1/4)*cos(delta_M - 1/4)/1610776 - 125*cos(1/10)*cos(delta_M - 1/4)/3221552 + 125*cos(1/4)*cos(delta_M - 1/4)/3221552 + 20975*sin(1/10)*cos(delta_M - 1/4)/3221552 + 25170*cos(delta_M - 1/4)/93757 - 146542704813*sin(1/4)*cos(1/10)/232721694928 - 12435*sin(1/10)/93757 - 457511726449*sin(1/10)**2/465443389856 - 2101352085*cos(1/10)**2/465443389856 - 2409992035*sin(1/10)*cos(1/4)/465443389856 - 125640*sin(1/4)*cos(1/4)/111031343 + 450*cos(1/4)**2/111031343 + 2099465685*cos(1/10)*cos(1/4)/465443389856 + 8769672*sin(1/4)**2/111031343 + 168217444043*sin(1/10)*sin(1/4)/232721694928 + 10770*sin(1/4)/93757 + 177666704909*sin(1/10)*cos(1/10)/232721694928 + 25245*cos(1/10)/93757 + 2625*sin(7/20)/3074 + 41805*cos(1/4)/93757 + 5255*cos(7/20)/3074 + 2618126412257/568467442400",
+        "vol5_abs": 15.3419,
+        "f_track_box": 0.016647000000000002,
+        "chi_cert_pct": 44.083,
+        "f_phys_track_box": 0.005255,
+        "chi_phys_pct": 35.003,
+        "chi_orig_box_pct": 57.785,
+        "radii": {
+          "+delta_L": 1.2466300000000001,
+          "-delta_L": 1.21313,
+          "+delta_M": 0.5488700000000001,
+          "-delta_M": 0.54705,
+          "+E": 0.26736000000000004,
+          "-E": 0.26067,
+          "+w_L": 3.90512,
+          "-w_L": 3.90512,
+          "+w_M": 1.93649,
+          "-w_M": 1.93649,
+          "+(dL+dM)/sqrt2": 0.7329300000000001,
+          "-(dL+dM)/sqrt2": 0.7299800000000001,
+          "+(dL-dM)/sqrt2": 0.6783100000000001,
+          "-(dL-dM)/sqrt2": 0.6773300000000001
+        },
+        "proof_wall_s": 51.151900000000005,
+        "complexity": {
+          "supported": true,
+          "raw_nodes": 688,
+          "depth": 7,
+          "dag_nodes": 395,
+          "shared_subexprs_count": 76,
+          "max_denom_bits": 40,
+          "trig_count": 16,
+          "log_count": 1,
+          "has_analytic_ext": false
+        }
+      },
+      "without_row_correction": {
+        "status": "PROVED",
+        "verifier_method": "PROVED_CPP_DYADIC_HYBRID",
+        "certified": true,
+        "coeffs": {
+          "h_L": "17/60",
+          "a_L": "17/60",
+          "a_M": "1",
+          "a_E": "407/56",
+          "c_LL": "16/35",
+          "c_MM": "307/61",
+          "c_EE": "600/41",
+          "c_ME": "231/61",
+          "eta_LL": "11/26",
+          "eta_MM": "141/58",
+          "nu_ME": "13/11"
+        },
+        "c_cert_exact": "1919/1024",
+        "c_cert_float": 1.8740234375,
+        "c_phys_exact": "2323/2048",
+        "outer_z_box": [
+          [
+            "-7/4",
+            "9/4"
+          ],
+          [
+            "-33/20",
+            "47/20"
+          ],
+          [
+            "7/10",
+            "13/10"
+          ]
+        ],
+        "outer_z_box_phys": [
+          [
+            "-7/4",
+            "9/4"
+          ],
+          [
+            "-33/20",
+            "47/20"
+          ],
+          [
+            "7/10",
+            "13/10"
+          ]
+        ],
+        "expression": "74587825*E**2/3528952 + 231*E*delta_M/61 + 13*E*w_M/11 - 10175*E*sin(delta_M)/6148 - 1432479235*E*sin(1/10)*sin(delta_L - delta_M)/90203456 - 8536825*E*sin(delta_L - delta_M)*cos(1/4)/90203456 + 8536825*E*sin(delta_L - delta_M)*cos(1/10)/90203456 + 595870385*E*sin(1/4)*sin(delta_L - delta_M)/45101728 - 559625*E*cos(delta_M)/43036 - 3551075*E*sin(1/4)*cos(delta_L - delta_M)/45101728 - 50875*E*cos(1/10)*cos(delta_L - delta_M)/90203456 + 50875*E*cos(1/4)*cos(delta_L - delta_M)/90203456 + 8536825*E*sin(1/10)*cos(delta_L - delta_M)/90203456 - 16334623*E/700280 + 16*delta_L**2/35 + 11*delta_L*w_L/26 - 8*delta_L/35 - 11866*delta_L*sin(1/4)/23055 - 17*delta_L*cos(1/10)/4611 + 17*delta_L*cos(1/4)/4611 + 14263*delta_L*sin(1/10)/23055 + 307*delta_M**2/61 + 141*delta_M*w_M/58 - 4459*delta_M/610 - 2750*delta_M*sin(7/20)/1537 - 1145*delta_M*sin(1/10)*cos(1/10)/524 - 20975*delta_M*cos(1/10)*cos(1/4)/1610776 - 8725*delta_M*sin(1/10)*sin(1/4)/805388 + 125*delta_M*sin(1/10)*cos(1/4)/1610776 + 20975*delta_M*sin(1/10)**2/1610776 + 20975*delta_M*cos(1/10)**2/1610776 + 350*delta_M*cos(7/20)/1537 + 1464055*delta_M*sin(1/4)*cos(1/10)/805388 + 17*w_L**2/120 - 11*w_L/104 + w_M**2/2 - 25937*w_M/12760 - 1744809*log(E)/86072 - 1432479235*log(E)*sin(1/10)**2/90203456 - 8536825*log(E)*sin(1/10)*cos(1/4)/90203456 - 50875*log(E)*cos(1/10)*cos(1/4)/90203456 + 50875*log(E)*cos(1/10)**2/90203456 + 3551075*log(E)*sin(1/4)*cos(1/10)/45101728 + 595870385*log(E)*sin(1/10)*sin(1/4)/45101728 + 10175*log(E)*sin(7/20)/6148 + 559625*log(E)*cos(7/20)/43036 - 17*sin(delta_L)/4611 + 8775*sin(delta_M)/6148 - 1464055*sin(1/4)*sin(delta_L - 7/20)/1610776 - 20975*sin(delta_L - 7/20)*cos(1/10)/3221552 + 17*sin(delta_L - 7/20)/9222 + 20975*sin(delta_L - 7/20)*cos(1/4)/3221552 + 3519605*sin(1/10)*sin(delta_L - 7/20)/3221552 - 554876845*sin(1/4)*sin(delta_L - delta_M)/45101728 - 7949525*sin(delta_L - delta_M)*cos(1/10)/90203456 + 17*sin(delta_L - delta_M)/9222 + 7949525*sin(delta_L - delta_M)*cos(1/4)/90203456 + 1333930295*sin(1/10)*sin(delta_L - delta_M)/90203456 - 1464055*sin(1/4)*sin(delta_M - 1/4)/1610776 - 20975*sin(delta_M - 1/4)*cos(1/10)/3221552 + 17*sin(delta_M - 1/4)/9222 + 20975*sin(delta_M - 1/4)*cos(1/4)/3221552 + 3519605*sin(1/10)*sin(delta_M - 1/4)/3221552 - 11866*cos(delta_L)/23055 + 482625*cos(delta_M)/43036 - 14263*cos(delta_L - 7/20)/46110 - 20975*sin(1/10)*cos(delta_L - 7/20)/3221552 - 125*cos(1/4)*cos(delta_L - 7/20)/3221552 + 125*cos(1/10)*cos(delta_L - 7/20)/3221552 + 8725*sin(1/4)*cos(delta_L - 7/20)/1610776 - 14263*cos(delta_L - delta_M)/46110 - 7949525*sin(1/10)*cos(delta_L - delta_M)/90203456 - 47375*cos(1/4)*cos(delta_L - delta_M)/90203456 + 47375*cos(1/10)*cos(delta_L - delta_M)/90203456 + 3306775*sin(1/4)*cos(delta_L - delta_M)/45101728 - 8725*sin(1/4)*cos(delta_M - 1/4)/1610776 - 125*cos(1/10)*cos(delta_M - 1/4)/3221552 + 125*cos(1/4)*cos(delta_M - 1/4)/3221552 + 20975*sin(1/10)*cos(delta_M - 1/4)/3221552 + 14263*cos(delta_M - 1/4)/46110 - 2032227*sin(1/4)*cos(1/10)/3221552 - 14093*sin(1/10)/92220 - 7068575*sin(1/10)**2/6443104 - 29115*cos(1/10)**2/6443104 - 42125*sin(1/10)*cos(1/4)/6443104 + 29115*cos(1/10)*cos(1/4)/6443104 + 2940325*sin(1/10)*sin(1/4)/3221552 + 6103*sin(1/4)/46110 + 1603*sin(1/10)*cos(1/10)/2096 + 2625*sin(7/20)/3074 + 9537*cos(1/10)/30740 + 15793*cos(1/4)/30740 + 5255*cos(7/20)/3074 + 30513565337/10763303600",
+        "vol5_abs": 15.002300000000002,
+        "f_track_box": 0.016279000000000002,
+        "chi_cert_pct": 43.886,
+        "f_phys_track_box": 0.004504,
+        "chi_phys_pct": 33.941,
+        "chi_orig_box_pct": 57.549,
+        "radii": {
+          "+delta_L": 1.4338700000000002,
+          "-delta_L": 1.4102000000000001,
+          "+delta_M": 0.5642900000000001,
+          "-delta_M": 0.56279,
+          "+E": 0.27811,
+          "-E": 0.27045,
+          "+w_L": 3.63709,
+          "-w_L": 3.63709,
+          "+w_M": 1.93599,
+          "-w_M": 1.93599,
+          "+(dL+dM)/sqrt2": 0.75519,
+          "-(dL+dM)/sqrt2": 0.7528300000000001,
+          "+(dL-dM)/sqrt2": 0.7241000000000001,
+          "-(dL-dM)/sqrt2": 0.7207800000000001
+        },
+        "proof_wall_s": 33.553000000000004,
+        "complexity": {
+          "supported": true,
+          "raw_nodes": 501,
+          "depth": 6,
+          "dag_nodes": 310,
+          "shared_subexprs_count": 45,
+          "max_denom_bits": 34,
+          "trig_count": 16,
+          "log_count": 1,
+          "has_analytic_ext": false
+        }
+      },
+      "ladder": {
+        "M0_matched_E": {
+          "status": "PROVED",
+          "verifier_method": "PROVED_CPP_DYADIC_HYBRID",
+          "certified": true,
+          "coeffs": {
+            "h_L": "5/118",
+            "a_L": "5/118",
+            "a_M": "1",
+            "a_E": "158/71",
+            "c_psi": "1/128",
+            "b_psiL": "1/128",
+            "eta_MM": "36/83"
+          },
+          "c_cert_exact": "217/1024",
+          "c_cert_float": 0.2119140625,
+          "c_phys_exact": "217/1024",
+          "outer_z_box": [
+            [
+              "-7/4",
+              "9/4"
+            ],
+            [
+              "-33/20",
+              "47/20"
+            ],
+            [
+              "7/10",
+              "13/10"
+            ]
+          ],
+          "outer_z_box_phys": [
+            [
+              "-7/4",
+              "9/4"
+            ],
+            [
+              "-33/20",
+              "47/20"
+            ],
+            [
+              "7/10",
+              "13/10"
+            ]
+          ],
+          "expression": "6335289*E**2*sin(delta_L - delta_M)**2/604766464 + 37755*E**2*sin(delta_L - delta_M)*cos(delta_L - delta_M)/302383232 + 225*E**2*cos(delta_L - delta_M)**2/604766464 + 217250*E**2/109127 + 2517*E*w_L*sin(delta_L - delta_M)/196736 + 15*E*w_L*cos(delta_L - delta_M)/196736 + 2635299*E*sin(delta_L)*sin(delta_L - delta_M)/151191616 + 15705*E*sin(delta_L)*cos(delta_L - delta_M)/151191616 - 55300*E*sin(delta_M)/109127 - 37755*E*sin(delta_L - delta_M)*cos(delta_L)/302383232 - 13616627410291*E*sin(1/10)*sin(delta_L - delta_M)/2812466440832 - 81147958345*E*sin(delta_L - delta_M)*cos(1/4)/2812466440832 + 81147958345*E*sin(delta_L - delta_M)*cos(1/10)/2812466440832 + 5664127492481*E*sin(1/4)*sin(delta_L - delta_M)/1406233220416 - 225*E*cos(delta_L)*cos(delta_L - delta_M)/302383232 - 434500*E*cos(delta_M)/109127 - 34047373805*E*sin(1/4)*cos(delta_L - delta_M)/1406233220416 - 487784725*E*cos(1/10)*cos(delta_L - delta_M)/2812466440832 + 487784725*E*cos(1/4)*cos(delta_L - delta_M)/2812466440832 + 81850276855*E*sin(1/10)*cos(delta_L - delta_M)/2812466440832 + 158*E/71 - 6980*delta_L*sin(1/4)/90683 - 50*delta_L*cos(1/10)/90683 + 50*delta_L*cos(1/4)/90683 + 8390*delta_L*sin(1/10)/90683 + 36*delta_M*w_M/83 - 2750*delta_M*sin(7/20)/1537 - 1145*delta_M*sin(1/10)*cos(1/10)/524 - 20975*delta_M*cos(1/10)*cos(1/4)/1610776 - 8725*delta_M*sin(1/10)*sin(1/4)/805388 + 125*delta_M*sin(1/10)*cos(1/4)/1610776 + 20975*delta_M*sin(1/10)**2/1610776 + 20975*delta_M*cos(1/10)**2/1610776 + 350*delta_M*cos(7/20)/1537 + 1464055*delta_M*sin(1/4)*cos(1/10)/805388 + 5*w_L**2/236 + 1047*w_L*sin(delta_L)/98368 - 15*w_L*cos(delta_L)/196736 - 1047*w_L*sin(1/4)/98368 - 15*w_L*cos(1/10)/196736 + 15*w_L*cos(1/4)/196736 + 2517*w_L*sin(1/10)/196736 + w_M**2/2 - 63*w_M/415 - 677346*log(E)/109127 - 278048795*log(E)*sin(1/10)**2/57182548 - 1657025*log(E)*sin(1/10)*cos(1/4)/57182548 - 9875*log(E)*cos(1/10)*cos(1/4)/57182548 + 9875*log(E)*cos(1/10)**2/57182548 + 689275*log(E)*sin(1/4)*cos(1/10)/28591274 + 115660345*log(E)*sin(1/10)*sin(1/4)/28591274 + 55300*log(E)*sin(7/20)/109127 + 434500*log(E)*cos(7/20)/109127 + 1096209*sin(delta_L)**2/151191616 - 15705*sin(delta_L)*cos(delta_L)/151191616 - 1096209*sin(1/4)*sin(delta_L)/75595808 - 50*sin(delta_L)/90683 - 15705*sin(delta_L)*cos(1/10)/151191616 + 15705*sin(delta_L)*cos(1/4)/151191616 + 2635299*sin(1/10)*sin(delta_L)/151191616 + 1050*sin(delta_M)/3763 - 1464055*sin(1/4)*sin(delta_L - 7/20)/1610776 - 20975*sin(delta_L - 7/20)*cos(1/10)/3221552 + 25*sin(delta_L - 7/20)/90683 + 20975*sin(delta_L - 7/20)*cos(1/4)/3221552 + 3519605*sin(1/10)*sin(delta_L - 7/20)/3221552 - 358693475*sin(1/4)*sin(delta_L - delta_M)/114365096 - 5138875*sin(delta_L - delta_M)*cos(1/10)/228730192 + 25*sin(delta_L - delta_M)/90683 + 5138875*sin(delta_L - delta_M)*cos(1/4)/228730192 + 862303225*sin(1/10)*sin(delta_L - delta_M)/228730192 - 1464055*sin(1/4)*sin(delta_M - 1/4)/1610776 - 20975*sin(delta_M - 1/4)*cos(1/10)/3221552 + 25*sin(delta_M - 1/4)/90683 + 20975*sin(delta_M - 1/4)*cos(1/4)/3221552 + 3519605*sin(1/10)*sin(delta_M - 1/4)/3221552 + 225*cos(delta_L)**2/604766464 - 6980*cos(delta_L)/90683 - 37755*sin(1/10)*cos(delta_L)/302383232 - 225*cos(1/4)*cos(delta_L)/302383232 + 225*cos(1/10)*cos(delta_L)/302383232 + 15705*sin(1/4)*cos(delta_L)/151191616 + 8250*cos(delta_M)/3763 - 4195*cos(delta_L - 7/20)/90683 - 20975*sin(1/10)*cos(delta_L - 7/20)/3221552 - 125*cos(1/4)*cos(delta_L - 7/20)/3221552 + 125*cos(1/10)*cos(delta_L - 7/20)/3221552 + 8725*sin(1/4)*cos(delta_L - 7/20)/1610776 - 4195*cos(delta_L - delta_M)/90683 - 5138875*sin(1/10)*cos(delta_L - delta_M)/228730192 - 30625*cos(1/4)*cos(delta_L - delta_M)/228730192 + 30625*cos(1/10)*cos(delta_L - delta_M)/228730192 + 2137625*sin(1/4)*cos(delta_L - delta_M)/114365096 - 8725*sin(1/4)*cos(delta_M - 1/4)/1610776 - 125*cos(1/10)*cos(delta_M - 1/4)/3221552 + 125*cos(1/4)*cos(delta_M - 1/4)/3221552 + 20975*sin(1/10)*cos(delta_M - 1/4)/3221552 + 4195*cos(delta_M - 1/4)/90683 - 460096/109127 - 12492074241*sin(1/4)*cos(1/10)/19806101696 - 86085275341*sin(1/10)**2/79224406784 - 357968565*cos(1/10)**2/79224406784 - 4145*sin(1/10)/181366 - 254038595*sin(1/10)*cos(1/4)/39612203392 - 15705*sin(1/4)*cos(1/4)/151191616 + 225*cos(1/4)**2/604766464 + 1096209*sin(1/4)**2/151191616 + 178969545*cos(1/10)*cos(1/4)/39612203392 + 1795*sin(1/4)/90683 + 17731893931*sin(1/10)*sin(1/4)/19806101696 + 8415*cos(1/10)/181366 + 13935*cos(1/4)/181366 + 30290074151*sin(1/10)*cos(1/10)/39612203392 + 2625*sin(7/20)/3074 + 5255*cos(7/20)/3074",
+          "vol5_abs": 2.5812000000000004,
+          "f_track_box": 0.002801,
+          "chi_cert_pct": 30.864,
+          "f_phys_track_box": 0.002801,
+          "chi_phys_pct": 30.864,
+          "chi_orig_box_pct": 40.566,
+          "radii": {
+            "+delta_L": 1.7097900000000001,
+            "-delta_L": 1.5779500000000002,
+            "+delta_M": 0.4938,
+            "-delta_M": 0.48583000000000004,
+            "+E": 0.26834,
+            "-E": 0.25179,
+            "+w_L": 3.16265,
+            "-w_L": 3.16265,
+            "+w_M": 0.65102,
+            "-w_M": 0.65102,
+            "+(dL+dM)/sqrt2": 0.6901200000000001,
+            "-(dL+dM)/sqrt2": 0.6785300000000001,
+            "+(dL-dM)/sqrt2": 0.6375900000000001,
+            "-(dL-dM)/sqrt2": 0.61745
+          },
+          "proof_wall_s": 1.7602000000000002,
+          "complexity": {
+            "supported": true,
+            "raw_nodes": 659,
+            "depth": 7,
+            "dag_nodes": 366,
+            "shared_subexprs_count": 76,
+            "max_denom_bits": 42,
+            "trig_count": 16,
+            "log_count": 1,
+            "has_analytic_ext": false
+          }
+        },
+        "M1_matched_Eshape": {
+          "status": "PROVED",
+          "verifier_method": "PROVED_CPP_DYADIC_HYBRID",
+          "certified": true,
+          "coeffs": {
+            "h_L": "3/47",
+            "a_L": "3/47",
+            "a_M": "1",
+            "a_E": "57/40",
+            "c_psi": "2/33",
+            "c_EE": "86/41",
+            "c_ME": "27/38",
+            "b_psiL": "2/33",
+            "eta_MM": "21/34",
+            "nu_ME": "23/37"
+          },
+          "c_cert_exact": "253/1024",
+          "c_cert_float": 0.2470703125,
+          "c_phys_exact": "493/2048",
+          "outer_z_box": [
+            [
+              "-7/4",
+              "9/4"
+            ],
+            [
+              "-33/20",
+              "47/20"
+            ],
+            [
+              "7/10",
+              "13/10"
+            ]
+          ],
+          "outer_z_box_phys": [
+            [
+              "-7/4",
+              "9/4"
+            ],
+            [
+              "-33/20",
+              "47/20"
+            ],
+            [
+              "7/10",
+              "13/10"
+            ]
+          ],
+          "expression": "2111763*E**2*sin(delta_L - delta_M)**2/25986059 + 25170*E**2*sin(delta_L - delta_M)*cos(delta_L - delta_M)/25986059 + 75*E**2*cos(delta_L - delta_M)**2/25986059 + 1700131*E**2/504136 + 27*E*delta_M/38 + 1678*E*w_L*sin(delta_L - delta_M)/16907 + 10*E*w_L*cos(delta_L - delta_M)/16907 + 23*E*w_M/37 + 3513732*E*sin(delta_L)*sin(delta_L - delta_M)/25986059 + 20940*E*sin(delta_L)*cos(delta_L - delta_M)/25986059 - 1995*E*sin(delta_M)/6148 - 25170*E*sin(delta_L - delta_M)*cos(delta_L)/25986059 - 642957921795*E*sin(1/10)*sin(delta_L - delta_M)/217867118656 - 3831692025*E*sin(delta_L - delta_M)*cos(1/4)/217867118656 + 3831692025*E*sin(delta_L - delta_M)*cos(1/10)/217867118656 + 267452103345*E*sin(1/4)*sin(delta_L - delta_M)/108933559328 - 150*E*cos(delta_L)*cos(delta_L - delta_M)/25986059 - 15675*E*cos(delta_M)/6148 - 1769435235*E*sin(1/4)*cos(delta_L - delta_M)/108933559328 - 25350075*E*cos(1/10)*cos(delta_L - delta_M)/217867118656 + 25350075*E*cos(1/4)*cos(delta_L - delta_M)/217867118656 + 4253742585*E*sin(1/10)*cos(delta_L - delta_M)/217867118656 - 47033*E/15580 - 8376*delta_L*sin(1/4)/72239 - 60*delta_L*cos(1/10)/72239 + 60*delta_L*cos(1/4)/72239 + 10068*delta_L*sin(1/10)/72239 + 21*delta_M*w_M/34 - 27*delta_M/38 - 2750*delta_M*sin(7/20)/1537 - 1145*delta_M*sin(1/10)*cos(1/10)/524 - 20975*delta_M*cos(1/10)*cos(1/4)/1610776 - 8725*delta_M*sin(1/10)*sin(1/4)/805388 + 125*delta_M*sin(1/10)*cos(1/4)/1610776 + 20975*delta_M*sin(1/10)**2/1610776 + 20975*delta_M*cos(1/10)**2/1610776 + 350*delta_M*cos(7/20)/1537 + 1464055*delta_M*sin(1/4)*cos(1/10)/805388 + 3*w_L**2/94 + 1396*w_L*sin(delta_L)/16907 - 10*w_L*cos(delta_L)/16907 - 1396*w_L*sin(1/4)/16907 - 10*w_L*cos(1/10)/16907 + 10*w_L*cos(1/4)/16907 + 1678*w_L*sin(1/10)/16907 + w_M**2/2 - 21079*w_M/25160 - 244359*log(E)/61480 - 40123497*log(E)*sin(1/10)**2/12886208 - 239115*log(E)*sin(1/10)*cos(1/4)/12886208 - 1425*log(E)*cos(1/10)*cos(1/4)/12886208 + 1425*log(E)*cos(1/10)**2/12886208 + 99465*log(E)*sin(1/4)*cos(1/10)/6443104 + 16690227*log(E)*sin(1/10)*sin(1/4)/6443104 + 1995*log(E)*sin(7/20)/6148 + 15675*log(E)*cos(7/20)/6148 + 1461612*sin(delta_L)**2/25986059 - 20940*sin(delta_L)*cos(delta_L)/25986059 - 2923224*sin(1/4)*sin(delta_L)/25986059 - 60*sin(delta_L)/72239 - 20940*sin(delta_L)*cos(1/10)/25986059 + 20940*sin(delta_L)*cos(1/4)/25986059 + 3513732*sin(1/10)*sin(delta_L)/25986059 + 595*sin(delta_M)/6148 - 1464055*sin(1/4)*sin(delta_L - 7/20)/1610776 - 20975*sin(delta_L - 7/20)*cos(1/10)/3221552 + 30*sin(delta_L - 7/20)/72239 + 20975*sin(delta_L - 7/20)*cos(1/4)/3221552 + 3519605*sin(1/10)*sin(delta_L - 7/20)/3221552 - 10834007*sin(1/4)*sin(delta_L - delta_M)/6443104 - 155215*sin(delta_L - delta_M)*cos(1/10)/12886208 + 30*sin(delta_L - delta_M)/72239 + 155215*sin(delta_L - delta_M)*cos(1/4)/12886208 + 26045077*sin(1/10)*sin(delta_L - delta_M)/12886208 - 1464055*sin(1/4)*sin(delta_M - 1/4)/1610776 - 20975*sin(delta_M - 1/4)*cos(1/10)/3221552 + 30*sin(delta_M - 1/4)/72239 + 20975*sin(delta_M - 1/4)*cos(1/4)/3221552 + 3519605*sin(1/10)*sin(delta_M - 1/4)/3221552 + 75*cos(delta_L)**2/25986059 - 8376*cos(delta_L)/72239 - 25170*sin(1/10)*cos(delta_L)/25986059 - 150*cos(1/4)*cos(delta_L)/25986059 + 150*cos(1/10)*cos(delta_L)/25986059 + 20940*sin(1/4)*cos(delta_L)/25986059 + 4675*cos(delta_M)/6148 - 5034*cos(delta_L - 7/20)/72239 - 20975*sin(1/10)*cos(delta_L - 7/20)/3221552 - 125*cos(1/4)*cos(delta_L - 7/20)/3221552 + 125*cos(1/10)*cos(delta_L - 7/20)/3221552 + 8725*sin(1/4)*cos(delta_L - 7/20)/1610776 - 5034*cos(delta_L - delta_M)/72239 - 155215*sin(1/10)*cos(delta_L - delta_M)/12886208 - 925*cos(1/4)*cos(delta_L - delta_M)/12886208 + 925*cos(1/10)*cos(delta_L - delta_M)/12886208 + 64565*sin(1/4)*cos(delta_L - delta_M)/6443104 - 8725*sin(1/4)*cos(delta_M - 1/4)/1610776 - 125*cos(1/10)*cos(delta_M - 1/4)/3221552 + 125*cos(1/4)*cos(delta_M - 1/4)/3221552 + 20975*sin(1/10)*cos(delta_M - 1/4)/3221552 + 5034*cos(delta_M - 1/4)/72239 - 16933003/47892920 - 34314971649*sin(1/4)*cos(1/10)/54466779664 - 110655887029*sin(1/10)**2/108933559328 - 491932905*cos(1/10)**2/108933559328 - 2487*sin(1/10)/72239 - 606694735*sin(1/10)*cos(1/4)/108933559328 - 20940*sin(1/4)*cos(1/4)/25986059 + 75*cos(1/4)**2/25986059 + 1461612*sin(1/4)**2/25986059 + 491618505*cos(1/10)*cos(1/4)/108933559328 + 2154*sin(1/4)/72239 + 42347292503*sin(1/10)*sin(1/4)/54466779664 + 5049*cos(1/10)/72239 + 41602896257*sin(1/10)*cos(1/10)/54466779664 + 8361*cos(1/4)/72239 + 2625*sin(7/20)/3074 + 5255*cos(7/20)/3074",
+          "vol5_abs": 2.3459000000000003,
+          "f_track_box": 0.0025450000000000004,
+          "chi_cert_pct": 30.28,
+          "f_phys_track_box": 0.00238,
+          "chi_phys_pct": 29.875,
+          "chi_orig_box_pct": 40.101,
+          "radii": {
+            "+delta_L": 0.90158,
+            "-delta_L": 0.85618,
+            "+delta_M": 0.51605,
+            "-delta_M": 0.5061500000000001,
+            "+E": 0.24886000000000003,
+            "-E": 0.24165,
+            "+w_L": 2.78236,
+            "-w_L": 2.78236,
+            "+w_M": 0.7029500000000001,
+            "-w_M": 0.7029500000000001,
+            "+(dL+dM)/sqrt2": 0.72413,
+            "-(dL+dM)/sqrt2": 0.7077300000000001,
+            "+(dL-dM)/sqrt2": 0.5554500000000001,
+            "-(dL-dM)/sqrt2": 0.54893
+          },
+          "proof_wall_s": 2.4197,
+          "complexity": {
+            "supported": true,
+            "raw_nodes": 670,
+            "depth": 7,
+            "dag_nodes": 377,
+            "shared_subexprs_count": 76,
+            "max_denom_bits": 38,
+            "trig_count": 16,
+            "log_count": 1,
+            "has_analytic_ext": false
+          }
+        },
+        "A3_damp_only": {
+          "status": "PROVED",
+          "verifier_method": "PROVED_CPP_DYADIC_HYBRID",
+          "c_cert_exact": "59/512",
+          "expression": "57017601*E**2*sin(delta_L - delta_M)**2/307107970 + 67959*E**2*sin(delta_L - delta_M)*cos(delta_L - delta_M)/30710797 + 405*E**2*cos(delta_L - delta_M)**2/61421594 + 1375*E**2/1537 + 22653*E*w_L*sin(delta_L - delta_M)/99905 + 27*E*w_L*cos(delta_L - delta_M)/19981 + 47435382*E*sin(delta_L)*sin(delta_L - delta_M)/153553985 + 56538*E*sin(delta_L)*cos(delta_L - delta_M)/30710797 - 350*E*sin(delta_M)/1537 - 67959*E*sin(delta_L - delta_M)*cos(delta_L)/30710797 - 291871691677*E*sin(1/10)*sin(delta_L - delta_M)/160924576280 - 347880443*E*sin(delta_L - delta_M)*cos(1/4)/32184915256 + 347880443*E*sin(delta_L - delta_M)*cos(1/10)/32184915256 + 121410274607*E*sin(1/4)*sin(delta_L - delta_M)/80462288140 - 405*E*cos(delta_L)*cos(delta_L - delta_M)/30710797 - 2750*E*cos(delta_M)/1537 - 203960137*E*sin(1/4)*cos(delta_L - delta_M)/16092457628 - 2922065*E*cos(1/10)*cos(delta_L - delta_M)/32184915256 + 2922065*E*cos(1/4)*cos(delta_L - delta_M)/32184915256 + 490322507*E*sin(1/10)*cos(delta_L - delta_M)/32184915256 + E - delta_L*w_L/15 - 8376*delta_L*sin(1/4)/19981 - 60*delta_L*cos(1/10)/19981 + 60*delta_L*cos(1/4)/19981 + 10068*delta_L*sin(1/10)/19981 + 14*delta_M*w_M/23 - 2750*delta_M*sin(7/20)/1537 - 1145*delta_M*sin(1/10)*cos(1/10)/524 - 20975*delta_M*cos(1/10)*cos(1/4)/1610776 - 8725*delta_M*sin(1/10)*sin(1/4)/805388 + 125*delta_M*sin(1/10)*cos(1/4)/1610776 + 20975*delta_M*sin(1/10)**2/1610776 + 20975*delta_M*cos(1/10)**2/1610776 + 350*delta_M*cos(7/20)/1537 + 1464055*delta_M*sin(1/4)*cos(1/10)/805388 + 3*w_L**2/26 + 18846*w_L*sin(delta_L)/99905 - 27*w_L*cos(delta_L)/19981 - 18846*w_L*sin(1/4)/99905 - 27*w_L*cos(1/10)/19981 + 27*w_L*cos(1/4)/19981 + w_L/60 + 22653*w_L*sin(1/10)/99905 + w_M**2/2 - 49*w_M/230 - 4287*log(E)/1537 - 3519605*log(E)*sin(1/10)**2/1610776 - 20975*log(E)*sin(1/10)*cos(1/4)/1610776 - 125*log(E)*cos(1/10)*cos(1/4)/1610776 + 125*log(E)*cos(1/10)**2/1610776 + 8725*log(E)*sin(1/4)*cos(1/10)/805388 + 1464055*log(E)*sin(1/10)*sin(1/4)/805388 + 350*log(E)*sin(7/20)/1537 + 2750*log(E)*cos(7/20)/1537 + 19731762*sin(delta_L)**2/153553985 - 56538*sin(delta_L)*cos(delta_L)/30710797 - 39463524*sin(1/4)*sin(delta_L)/153553985 - 60*sin(delta_L)/19981 - 56538*sin(delta_L)*cos(1/10)/30710797 + 56538*sin(delta_L)*cos(1/4)/30710797 + 47435382*sin(1/10)*sin(delta_L)/153553985 - 1464055*sin(1/4)*sin(delta_L - 7/20)/1610776 - 20975*sin(delta_L - 7/20)*cos(1/10)/3221552 + 30*sin(delta_L - 7/20)/19981 + 20975*sin(delta_L - 7/20)*cos(1/4)/3221552 + 3519605*sin(1/10)*sin(delta_L - 7/20)/3221552 - 1464055*sin(1/4)*sin(delta_L - delta_M)/1610776 - 20975*sin(delta_L - delta_M)*cos(1/10)/3221552 + 30*sin(delta_L - delta_M)/19981 + 20975*sin(delta_L - delta_M)*cos(1/4)/3221552 + 3519605*sin(1/10)*sin(delta_L - delta_M)/3221552 - 1464055*sin(1/4)*sin(delta_M - 1/4)/1610776 - 20975*sin(delta_M - 1/4)*cos(1/10)/3221552 + 30*sin(delta_M - 1/4)/19981 + 20975*sin(delta_M - 1/4)*cos(1/4)/3221552 + 3519605*sin(1/10)*sin(delta_M - 1/4)/3221552 + 405*cos(delta_L)**2/61421594 - 8376*cos(delta_L)/19981 - 67959*sin(1/10)*cos(delta_L)/30710797 - 405*cos(1/4)*cos(delta_L)/30710797 + 405*cos(1/10)*cos(delta_L)/30710797 + 56538*sin(1/4)*cos(delta_L)/30710797 - 5034*cos(delta_L - 7/20)/19981 - 20975*sin(1/10)*cos(delta_L - 7/20)/3221552 - 125*cos(1/4)*cos(delta_L - 7/20)/3221552 + 125*cos(1/10)*cos(delta_L - 7/20)/3221552 + 8725*sin(1/4)*cos(delta_L - 7/20)/1610776 - 5034*cos(delta_L - delta_M)/19981 - 20975*sin(1/10)*cos(delta_L - delta_M)/3221552 - 125*cos(1/4)*cos(delta_L - delta_M)/3221552 + 125*cos(1/10)*cos(delta_L - delta_M)/3221552 + 8725*sin(1/4)*cos(delta_L - delta_M)/1610776 - 8725*sin(1/4)*cos(delta_M - 1/4)/1610776 - 125*cos(1/10)*cos(delta_M - 1/4)/3221552 + 125*cos(1/4)*cos(delta_M - 1/4)/3221552 + 20975*sin(1/10)*cos(delta_M - 1/4)/3221552 + 5034*cos(delta_M - 1/4)/19981 - 2912/1537 - 40487424039*sin(1/4)*cos(1/10)/64369830512 - 2487*sin(1/10)/19981 - 586677093679*sin(1/10)**2/643698305120 - 580897935*cos(1/10)**2/128739661024 - 56538*sin(1/4)*cos(1/4)/30710797 - 556815497*sin(1/10)*cos(1/4)/128739661024 + 405*cos(1/4)**2/61421594 + 580049055*cos(1/10)*cos(1/4)/128739661024 + 19731762*sin(1/4)**2/153553985 + 194328608453*sin(1/10)*sin(1/4)/321849152560 + 2154*sin(1/4)/19981 + 49086965527*sin(1/10)*cos(1/10)/64369830512 + 5049*cos(1/10)/19981 + 2625*sin(7/20)/3074 + 8361*cos(1/4)/19981 + 5255*cos(7/20)/3074"
+        },
+        "A2_frozen_diag": {
+          "status": "PROVED",
+          "verifier_method": "PROVED_CPP_DYADIC_HYBRID",
+          "c_cert_exact": "53/693",
+          "expression": "1375*E**2/1537 - 350*E*sin(delta_M)/1537 - 3519605*E*sin(1/10)*sin(delta_L - delta_M)/1610776 - 20975*E*sin(delta_L - delta_M)*cos(1/4)/1610776 + 20975*E*sin(delta_L - delta_M)*cos(1/10)/1610776 + 1464055*E*sin(1/4)*sin(delta_L - delta_M)/805388 - 2750*E*cos(delta_M)/1537 - 8725*E*sin(1/4)*cos(delta_L - delta_M)/805388 - 125*E*cos(1/10)*cos(delta_L - delta_M)/1610776 + 125*E*cos(1/4)*cos(delta_L - delta_M)/1610776 + 20975*E*sin(1/10)*cos(delta_L - delta_M)/1610776 + E + 7*delta_L*w_L/29 - 2792*delta_L*sin(1/4)/1537 - 20*delta_L*cos(1/10)/1537 + 20*delta_L*cos(1/4)/1537 + 3356*delta_L*sin(1/10)/1537 + 16*delta_M*w_M/19 - 2750*delta_M*sin(7/20)/1537 - 1145*delta_M*sin(1/10)*cos(1/10)/524 - 20975*delta_M*cos(1/10)*cos(1/4)/1610776 - 8725*delta_M*sin(1/10)*sin(1/4)/805388 + 125*delta_M*sin(1/10)*cos(1/4)/1610776 + 20975*delta_M*sin(1/10)**2/1610776 + 20975*delta_M*cos(1/10)**2/1610776 + 350*delta_M*cos(7/20)/1537 + 1464055*delta_M*sin(1/4)*cos(1/10)/805388 + w_L**2/2 - 7*w_L/116 + w_M**2/2 - 28*w_M/95 - 4287*log(E)/1537 - 3519605*log(E)*sin(1/10)**2/1610776 - 20975*log(E)*sin(1/10)*cos(1/4)/1610776 - 125*log(E)*cos(1/10)*cos(1/4)/1610776 + 125*log(E)*cos(1/10)**2/1610776 + 8725*log(E)*sin(1/4)*cos(1/10)/805388 + 1464055*log(E)*sin(1/10)*sin(1/4)/805388 + 350*log(E)*sin(7/20)/1537 + 2750*log(E)*cos(7/20)/1537 - 20*sin(delta_L)/1537 - 1464055*sin(1/4)*sin(delta_L - 7/20)/1610776 - 20975*sin(delta_L - 7/20)*cos(1/10)/3221552 + 20975*sin(delta_L - 7/20)*cos(1/4)/3221552 + 10*sin(delta_L - 7/20)/1537 + 3519605*sin(1/10)*sin(delta_L - 7/20)/3221552 - 1464055*sin(1/4)*sin(delta_L - delta_M)/1610776 - 20975*sin(delta_L - delta_M)*cos(1/10)/3221552 + 20975*sin(delta_L - delta_M)*cos(1/4)/3221552 + 10*sin(delta_L - delta_M)/1537 + 3519605*sin(1/10)*sin(delta_L - delta_M)/3221552 - 1464055*sin(1/4)*sin(delta_M - 1/4)/1610776 - 20975*sin(delta_M - 1/4)*cos(1/10)/3221552 + 20975*sin(delta_M - 1/4)*cos(1/4)/3221552 + 10*sin(delta_M - 1/4)/1537 + 3519605*sin(1/10)*sin(delta_M - 1/4)/3221552 - 2792*cos(delta_L)/1537 - 1678*cos(delta_L - 7/20)/1537 - 20975*sin(1/10)*cos(delta_L - 7/20)/3221552 - 125*cos(1/4)*cos(delta_L - 7/20)/3221552 + 125*cos(1/10)*cos(delta_L - 7/20)/3221552 + 8725*sin(1/4)*cos(delta_L - 7/20)/1610776 - 1678*cos(delta_L - delta_M)/1537 - 20975*sin(1/10)*cos(delta_L - delta_M)/3221552 - 125*cos(1/4)*cos(delta_L - delta_M)/3221552 + 125*cos(1/10)*cos(delta_L - delta_M)/3221552 + 8725*sin(1/4)*cos(delta_L - delta_M)/1610776 - 8725*sin(1/4)*cos(delta_M - 1/4)/1610776 - 125*cos(1/10)*cos(delta_M - 1/4)/3221552 + 125*cos(1/4)*cos(delta_M - 1/4)/3221552 + 20975*sin(1/10)*cos(delta_M - 1/4)/3221552 + 1678*cos(delta_M - 1/4)/1537 - 2912/1537 - 2032227*sin(1/4)*cos(1/10)/3221552 - 829*sin(1/10)/1537 - 7068575*sin(1/10)**2/6443104 - 29115*cos(1/10)**2/6443104 - 42125*sin(1/10)*cos(1/4)/6443104 + 29115*cos(1/10)*cos(1/4)/6443104 + 2940325*sin(1/10)*sin(1/4)/3221552 + 1603*sin(1/10)*cos(1/10)/2096 + 718*sin(1/4)/1537 + 2625*sin(7/20)/3074 + 1683*cos(1/10)/1537 + 5255*cos(7/20)/3074 + 2787*cos(1/4)/1537"
+        }
+      },
+      "baselines": {
+        "Strong-Q": {
+          "status": "REFUTED_BOUNDARY",
+          "certified": false
+        },
+        "Bare": {
+          "status": "REFUTED_LOCAL",
+          "certified": false
+        },
+        "Indep": {
+          "status": "REFUTED_LOCAL",
+          "certified": false
+        },
+        "Tang2026": {
+          "status": "NOT_APPLICABLE_FIXED_E",
+          "certified": false
+        }
+      }
+    },
+    "H2_L": {
+      "label": "High loss",
+      "track": "wide_box",
+      "with_row_correction": {
+        "status": "PROVED",
+        "verifier_method": "PROVED_CPP_DYADIC_HYBRID",
+        "certified": true,
+        "coeffs": {
+          "h_L": "11/45",
+          "a_L": "11/45",
+          "a_M": "1",
+          "a_E": "175/41",
+          "c_psi": "1/8",
+          "c_LL": "23/61",
+          "c_MM": "295/61",
+          "c_EE": "136/9",
+          "c_ME": "-149/46",
+          "b_psiL": "1/8",
+          "eta_LL": "4/15",
+          "eta_MM": "5/2",
+          "nu_ME": "-23/28"
+        },
+        "c_cert_exact": "3173/2048",
+        "c_cert_float": 1.54931640625,
+        "c_phys_exact": "1233/1024",
+        "outer_z_box": [
+          [
+            "-7/4",
+            "9/4"
+          ],
+          [
+            "-33/20",
+            "47/20"
+          ],
+          [
+            "7/10",
+            "13/10"
+          ]
+        ],
+        "outer_z_box_phys": [
+          [
+            "-7/4",
+            "9/4"
+          ],
+          [
+            "-33/20",
+            "47/20"
+          ],
+          [
+            "7/10",
+            "13/10"
+          ]
+        ],
+        "expression": "81*E**2*sin(delta_L - delta_M)**2/484 + 2172494*E**2/117711 - 149*E*delta_M/46 + 9*E*w_L*sin(delta_L - delta_M)/44 - 23*E*w_M/28 + 135*E*sin(delta_L)*sin(delta_L - delta_M)/484 - 35000*E*sin(delta_M)/13079 - 89079*E*sin(1/10)*sin(delta_L - delta_M)/9922 + 148465*E*sin(1/4)*sin(delta_L - delta_M)/19844 - 87500*E*cos(delta_M)/13079 - 8425973*E/339480 + 23*delta_L**2/61 + 4*delta_L*w_L/15 - 23*delta_L/122 - 4*delta_L*sin(1/4)/9 + 8*delta_L*sin(1/10)/15 + 295*delta_M**2/61 + 5*delta_M*w_M/2 - 500*delta_M*sin(7/20)/319 - 24*delta_M*sin(1/10)*cos(1/10)/11 - 205*delta_M/1403 + 20*delta_M*sin(1/4)*cos(1/10)/11 + 200*delta_M*cos(7/20)/319 + 11*w_L**2/90 + 15*w_L*sin(delta_L)/88 - w_L/15 - 15*w_L*sin(1/4)/88 + 9*w_L*sin(1/10)/44 + w_M**2/2 - 3*w_M/56 - 143325*log(E)/13079 - 4200*log(E)*sin(1/10)**2/451 + 3500*log(E)*sin(1/10)*sin(1/4)/451 + 35000*log(E)*sin(7/20)/13079 + 87500*log(E)*cos(7/20)/13079 + 225*sin(delta_L)**2/1936 - 225*sin(1/4)*sin(delta_L)/968 + 135*sin(1/10)*sin(delta_L)/484 + 26800*sin(delta_M)/13079 - 10*sin(1/4)*sin(delta_L - 7/20)/11 + 12*sin(1/10)*sin(delta_L - 7/20)/11 - 3090*sin(1/4)*sin(delta_L - delta_M)/451 + 3708*sin(1/10)*sin(delta_L - delta_M)/451 - 10*sin(1/4)*sin(delta_M - 1/4)/11 + 12*sin(1/10)*sin(delta_M - 1/4)/11 - 4*cos(delta_L)/9 + 67000*cos(delta_M)/13079 - 4*cos(delta_L - 7/20)/15 - 4*cos(delta_L - delta_M)/15 + 4*cos(delta_M - 1/4)/15 - 7*sin(1/4)*cos(1/10)/11 - 2*sin(1/10)/15 - 447*sin(1/10)**2/484 + 225*sin(1/4)**2/1936 + 305*sin(1/10)*sin(1/4)/484 + sin(1/4)/9 + 42*sin(1/10)*cos(1/10)/55 + 4*cos(1/10)/15 + 375*sin(7/20)/319 + 4*cos(1/4)/9 + 430*cos(7/20)/319 + 23054898443/3302970660",
+        "vol5_abs": 12.834000000000001,
+        "f_track_box": 0.013926000000000001,
+        "chi_cert_pct": 42.537,
+        "f_phys_track_box": 0.0073030000000000005,
+        "chi_phys_pct": 37.386,
+        "chi_orig_box_pct": 55.759,
+        "radii": {
+          "+delta_L": 1.1872200000000002,
+          "-delta_L": 1.1412600000000002,
+          "+delta_M": 0.5150600000000001,
+          "-delta_M": 0.51648,
+          "+E": 0.27829000000000004,
+          "-E": 0.27353000000000005,
+          "+w_L": 3.5603700000000003,
+          "-w_L": 3.5603700000000003,
+          "+w_M": 1.7602900000000001,
+          "-w_M": 1.7602900000000001,
+          "+(dL+dM)/sqrt2": 0.69816,
+          "-(dL+dM)/sqrt2": 0.69876,
+          "+(dL-dM)/sqrt2": 0.63014,
+          "-(dL-dM)/sqrt2": 0.62761
+        },
+        "proof_wall_s": 2.2079000000000004,
+        "complexity": {
+          "supported": true,
+          "raw_nodes": 283,
+          "depth": 7,
+          "dag_nodes": 206,
+          "shared_subexprs_count": 22,
+          "max_denom_bits": 32,
+          "trig_count": 16,
+          "log_count": 1,
+          "has_analytic_ext": false
+        }
+      },
+      "without_row_correction": {
+        "status": "PROVED",
+        "verifier_method": "PROVED_CPP_DYADIC_HYBRID",
+        "certified": true,
+        "coeffs": {
+          "h_L": "7/18",
+          "a_L": "7/18",
+          "a_M": "1",
+          "a_E": "28/3",
+          "c_LL": "21/62",
+          "c_MM": "25/4",
+          "c_EE": "1052/61",
+          "c_ME": "-169/61",
+          "eta_LL": "17/39",
+          "eta_MM": "5/2",
+          "nu_ME": "-5/8"
+        },
+        "c_cert_exact": "4541/2048",
+        "c_cert_float": 2.21728515625,
+        "c_phys_exact": "3761/2048",
+        "outer_z_box": [
+          [
+            "-7/4",
+            "9/4"
+          ],
+          [
+            "-33/20",
+            "47/20"
+          ],
+          [
+            "7/10",
+            "13/10"
+          ]
+        ],
+        "outer_z_box_phys": [
+          [
+            "-7/4",
+            "9/4"
+          ],
+          [
+            "-33/20",
+            "47/20"
+          ],
+          [
+            "7/10",
+            "13/10"
+          ]
+        ],
+        "expression": "1433764*E**2/58377 - 169*E*delta_M/61 - 5*E*w_M/8 - 5600*E*sin(delta_M)/957 - 224*E*sin(1/10)*sin(delta_L - delta_M)/11 + 560*E*sin(1/4)*sin(delta_L - delta_M)/33 - 14000*E*cos(delta_M)/957 - 88531*E/3660 + 21*delta_L**2/62 + 17*delta_L*w_L/39 - 70*delta_L*sin(1/4)/99 - 21*delta_L/124 + 28*delta_L*sin(1/10)/33 + 25*delta_M**2/4 + 5*delta_M*w_M/2 - 783*delta_M/488 - 500*delta_M*sin(7/20)/319 - 24*delta_M*sin(1/10)*cos(1/10)/11 + 20*delta_M*sin(1/4)*cos(1/10)/11 + 200*delta_M*cos(7/20)/319 + 7*w_L**2/36 - 17*w_L/156 + w_M**2/2 - w_M/4 - 7644*log(E)/319 - 224*log(E)*sin(1/10)**2/11 + 560*log(E)*sin(1/10)*sin(1/4)/33 + 5600*log(E)*sin(7/20)/957 + 14000*log(E)*cos(7/20)/957 + 5000*sin(delta_M)/957 - 10*sin(1/4)*sin(delta_L - 7/20)/11 + 12*sin(1/10)*sin(delta_L - 7/20)/11 - 530*sin(1/4)*sin(delta_L - delta_M)/33 + 212*sin(1/10)*sin(delta_L - delta_M)/11 - 10*sin(1/4)*sin(delta_M - 1/4)/11 + 12*sin(1/10)*sin(delta_M - 1/4)/11 - 70*cos(delta_L)/99 + 12500*cos(delta_M)/957 - 14*cos(delta_L - 7/20)/33 - 14*cos(delta_L - delta_M)/33 + 14*cos(delta_M - 1/4)/33 - 7*sin(1/4)*cos(1/10)/11 - 7*sin(1/10)/33 - 12*sin(1/10)**2/11 + 10*sin(1/10)*sin(1/4)/11 + 35*sin(1/4)/198 + 42*sin(1/10)*cos(1/10)/55 + 375*sin(7/20)/319 + 240422549/579099840 + 14*cos(1/10)/33 + 70*cos(1/4)/99 + 430*cos(7/20)/319",
+        "vol5_abs": 13.9952,
+        "f_track_box": 0.015186000000000002,
+        "chi_cert_pct": 43.28,
+        "f_phys_track_box": 0.009365,
+        "chi_phys_pct": 39.291,
+        "chi_orig_box_pct": 56.803,
+        "radii": {
+          "+delta_L": 1.5321500000000001,
+          "-delta_L": 1.4956900000000002,
+          "+delta_M": 0.55847,
+          "-delta_M": 0.5605300000000001,
+          "+E": 0.28172,
+          "-E": 0.27423000000000003,
+          "+w_L": 3.37686,
+          "-w_L": 3.37686,
+          "+w_M": 2.10584,
+          "-w_M": 2.10584,
+          "+(dL+dM)/sqrt2": 0.75577,
+          "-(dL+dM)/sqrt2": 0.7574200000000001,
+          "+(dL-dM)/sqrt2": 0.72326,
+          "-(dL-dM)/sqrt2": 0.7176300000000001
+        },
+        "proof_wall_s": 14.1308,
+        "complexity": {
+          "supported": true,
+          "raw_nodes": 222,
+          "depth": 6,
+          "dag_nodes": 173,
+          "shared_subexprs_count": 14,
+          "max_denom_bits": 30,
+          "trig_count": 15,
+          "log_count": 1,
+          "has_analytic_ext": false
+        }
+      },
+      "ladder": {
+        "M0_matched_E": {
+          "status": "PROVED",
+          "verifier_method": "PROVED_CPP_DYADIC_HYBRID",
+          "certified": true,
+          "coeffs": {
+            "h_L": "1/27",
+            "a_L": "1/27",
+            "a_M": "1",
+            "a_E": "151/63",
+            "c_psi": "1/62",
+            "b_psiL": "1/62",
+            "eta_LL": "-1/64",
+            "eta_MM": "9/62"
+          },
+          "c_cert_exact": "95/512",
+          "c_cert_float": 0.185546875,
+          "c_phys_exact": "95/512",
+          "outer_z_box": [
+            [
+              "-7/4",
+              "9/4"
+            ],
+            [
+              "-33/20",
+              "47/20"
+            ],
+            [
+              "7/10",
+              "13/10"
+            ]
+          ],
+          "outer_z_box_phys": [
+            [
+              "-7/4",
+              "9/4"
+            ],
+            [
+              "-33/20",
+              "47/20"
+            ],
+            [
+              "7/10",
+              "13/10"
+            ]
+          ],
+          "expression": "81*E**2*sin(delta_L - delta_M)**2/3751 + 37750*E**2/20097 + 9*E*w_L*sin(delta_L - delta_M)/341 + 135*E*sin(delta_L)*sin(delta_L - delta_M)/3751 - 30200*E*sin(delta_M)/20097 - 408526*E*sin(1/10)*sin(delta_L - delta_M)/78771 + 1021315*E*sin(1/4)*sin(delta_L - delta_M)/236313 - 75500*E*cos(delta_M)/20097 + 151*E/63 - delta_L*w_L/64 - 20*delta_L*sin(1/4)/297 + 8*delta_L*sin(1/10)/99 + 9*delta_M*w_M/62 - 500*delta_M*sin(7/20)/319 - 24*delta_M*sin(1/10)*cos(1/10)/11 + 20*delta_M*sin(1/4)*cos(1/10)/11 + 200*delta_M*cos(7/20)/319 + w_L**2/54 + 15*w_L*sin(delta_L)/682 - 15*w_L*sin(1/4)/682 + 9*w_L*sin(1/10)/341 + w_L/256 + w_M**2/2 - 63*w_M/1240 - 1963*log(E)/319 - 1208*log(E)*sin(1/10)**2/231 + 3020*log(E)*sin(1/10)*sin(1/4)/693 + 30200*log(E)*sin(7/20)/20097 + 75500*log(E)*cos(7/20)/20097 + 225*sin(delta_L)**2/15004 - 225*sin(1/4)*sin(delta_L)/7502 + 135*sin(1/10)*sin(delta_L)/3751 + 1600*sin(delta_M)/1827 - 10*sin(1/4)*sin(delta_L - 7/20)/11 + 12*sin(1/10)*sin(delta_L - 7/20)/11 - 2390*sin(1/4)*sin(delta_L - delta_M)/693 + 956*sin(1/10)*sin(delta_L - delta_M)/231 - 10*sin(1/4)*sin(delta_M - 1/4)/11 + 12*sin(1/10)*sin(delta_M - 1/4)/11 - 20*cos(delta_L)/297 + 4000*cos(delta_M)/1827 - 4*cos(delta_L - 7/20)/99 - 4*cos(delta_L - delta_M)/99 + 4*cos(delta_M - 1/4)/99 - 85919/20097 - 7*sin(1/4)*cos(1/10)/11 - 4011*sin(1/10)**2/3751 - 2*sin(1/10)/99 + 225*sin(1/4)**2/15004 + 5*sin(1/4)/297 + 3275*sin(1/10)*sin(1/4)/3751 + 4*cos(1/10)/99 + 20*cos(1/4)/297 + 42*sin(1/10)*cos(1/10)/55 + 375*sin(7/20)/319 + 430*cos(7/20)/319",
+          "vol5_abs": 1.858,
+          "f_track_box": 0.0020160000000000004,
+          "chi_cert_pct": 28.9,
+          "f_phys_track_box": 0.0020160000000000004,
+          "chi_phys_pct": 28.9,
+          "chi_orig_box_pct": 38.132,
+          "radii": {
+            "+delta_L": 1.4450500000000002,
+            "-delta_L": 1.3253700000000002,
+            "+delta_M": 0.459,
+            "-delta_M": 0.47040000000000004,
+            "+E": 0.25944,
+            "-E": 0.24422000000000002,
+            "+w_L": 3.16536,
+            "-w_L": 3.16536,
+            "+w_M": 0.6091700000000001,
+            "-w_M": 0.6091700000000001,
+            "+(dL+dM)/sqrt2": 0.64448,
+            "-(dL+dM)/sqrt2": 0.6591,
+            "+(dL-dM)/sqrt2": 0.59748,
+            "-(dL-dM)/sqrt2": 0.56469
+          },
+          "proof_wall_s": 2.8641,
+          "complexity": {
+            "supported": true,
+            "raw_nodes": 261,
+            "depth": 7,
+            "dag_nodes": 184,
+            "shared_subexprs_count": 22,
+            "max_denom_bits": 18,
+            "trig_count": 16,
+            "log_count": 1,
+            "has_analytic_ext": false
+          }
+        },
+        "M1_matched_Eshape": {
+          "status": "PROVED",
+          "verifier_method": "PROVED_CPP_DYADIC_HYBRID",
+          "certified": true,
+          "coeffs": {
+            "h_L": "2/31",
+            "a_L": "2/31",
+            "a_M": "1",
+            "a_E": "19/20",
+            "c_psi": "1/23",
+            "c_EE": "28/13",
+            "c_ME": "-20/33",
+            "b_psiL": "1/23",
+            "eta_LL": "1/38",
+            "eta_MM": "40/57",
+            "nu_ME": "-16/39"
+          },
+          "c_cert_exact": "105/512",
+          "c_cert_float": 0.205078125,
+          "c_phys_exact": "105/512",
+          "outer_z_box": [
+            [
+              "-7/4",
+              "9/4"
+            ],
+            [
+              "-33/20",
+              "47/20"
+            ],
+            [
+              "7/10",
+              "13/10"
+            ]
+          ],
+          "outer_z_box_phys": [
+            [
+              "-7/4",
+              "9/4"
+            ],
+            [
+              "-33/20",
+              "47/20"
+            ],
+            [
+              "7/10",
+              "13/10"
+            ]
+          ],
+          "expression": "162*E**2*sin(delta_L - delta_M)**2/2783 + 24039*E**2/8294 - 20*E*delta_M/33 + 18*E*w_L*sin(delta_L - delta_M)/253 - 16*E*w_M/39 + 270*E*sin(delta_L)*sin(delta_L - delta_M)/2783 - 190*E*sin(delta_M)/319 - 27222*E*sin(1/10)*sin(delta_L - delta_M)/13915 + 4537*E*sin(1/4)*sin(delta_L - delta_M)/2783 - 475*E*cos(delta_M)/319 - 26989*E/8580 + delta_L*w_L/38 - 40*delta_L*sin(1/4)/341 + 48*delta_L*sin(1/10)/341 + 40*delta_M*w_M/57 - 500*delta_M*sin(7/20)/319 - 24*delta_M*sin(1/10)*cos(1/10)/11 + 20*delta_M*sin(1/4)*cos(1/10)/11 + 200*delta_M*cos(7/20)/319 + 20*delta_M/33 + w_L**2/31 + 15*w_L*sin(delta_L)/253 - 15*w_L*sin(1/4)/253 - w_L/152 + 18*w_L*sin(1/10)/253 + w_M**2/2 + 122*w_M/741 - 15561*log(E)/6380 - 114*log(E)*sin(1/10)**2/55 + 19*log(E)*sin(1/10)*sin(1/4)/11 + 190*log(E)*sin(7/20)/319 + 475*log(E)*cos(7/20)/319 + 225*sin(delta_L)**2/5566 - 225*sin(1/4)*sin(delta_L)/2783 + 270*sin(1/10)*sin(delta_L)/2783 - 10*sin(delta_M)/319 - 10*sin(1/4)*sin(delta_L - 7/20)/11 + 12*sin(1/10)*sin(delta_L - 7/20)/11 - 9*sin(1/4)*sin(delta_L - delta_M)/11 + 54*sin(1/10)*sin(delta_L - delta_M)/55 - 10*sin(1/4)*sin(delta_M - 1/4)/11 + 12*sin(1/10)*sin(delta_M - 1/4)/11 - 40*cos(delta_L)/341 - 25*cos(delta_M)/319 - 24*cos(delta_L - 7/20)/341 - 24*cos(delta_L - delta_M)/341 + 24*cos(delta_M - 1/4)/341 - 7*sin(1/4)*cos(1/10)/11 - 2874*sin(1/10)**2/2783 - 12*sin(1/10)/341 + 225*sin(1/4)**2/5566 + 10*sin(1/4)/341 + 2260*sin(1/10)*sin(1/4)/2783 + 24*cos(1/10)/341 + 42*sin(1/10)*cos(1/10)/55 + 40*cos(1/4)/341 + 61511/248820 + 375*sin(7/20)/319 + 430*cos(7/20)/319",
+          "vol5_abs": 1.7878,
+          "f_track_box": 0.00194,
+          "chi_cert_pct": 28.678,
+          "f_phys_track_box": 0.00194,
+          "chi_phys_pct": 28.678,
+          "chi_orig_box_pct": 38.011,
+          "radii": {
+            "+delta_L": 0.90363,
+            "-delta_L": 0.8619800000000001,
+            "+delta_M": 0.47412000000000004,
+            "-delta_M": 0.48495000000000005,
+            "+E": 0.25126000000000004,
+            "-E": 0.24603000000000003,
+            "+w_L": 2.5213900000000002,
+            "-w_L": 2.5213900000000002,
+            "+w_M": 0.64043,
+            "-w_M": 0.64043,
+            "+(dL+dM)/sqrt2": 0.662,
+            "-(dL+dM)/sqrt2": 0.6742400000000001,
+            "+(dL-dM)/sqrt2": 0.54408,
+            "-(dL-dM)/sqrt2": 0.52517
+          },
+          "proof_wall_s": 0.446,
+          "complexity": {
+            "supported": true,
+            "raw_nodes": 272,
+            "depth": 7,
+            "dag_nodes": 195,
+            "shared_subexprs_count": 22,
+            "max_denom_bits": 18,
+            "trig_count": 16,
+            "log_count": 1,
+            "has_analytic_ext": false
+          }
+        },
+        "A3_damp_only": {
+          "status": "PROVED",
+          "verifier_method": "PROVED_CPP_DYADIC_HYBRID",
+          "c_cert_exact": "207/2048",
+          "expression": "24786*E**2*sin(delta_L - delta_M)**2/87725 + 250*E**2/319 + 2754*E*w_L*sin(delta_L - delta_M)/7975 + 8262*E*sin(delta_L)*sin(delta_L - delta_M)/17545 - 200*E*sin(delta_M)/319 - 141828*E*sin(1/10)*sin(delta_L - delta_M)/87725 + 23638*E*sin(1/4)*sin(delta_L - delta_M)/17545 - 500*E*cos(delta_M)/319 + E - delta_L*w_L/16 - 36*delta_L*sin(1/4)/55 + 216*delta_L*sin(1/10)/275 + 23*delta_M*w_M/29 - 500*delta_M*sin(7/20)/319 - 24*delta_M*sin(1/10)*cos(1/10)/11 + 20*delta_M*sin(1/4)*cos(1/10)/11 + 200*delta_M*cos(7/20)/319 + 9*w_L**2/50 + 459*w_L*sin(delta_L)/1595 - 459*w_L*sin(1/4)/1595 + w_L/64 + 2754*w_L*sin(1/10)/7975 + w_M**2/2 - 161*w_M/580 - 819*log(E)/319 - 24*log(E)*sin(1/10)**2/11 + 20*log(E)*sin(1/10)*sin(1/4)/11 + 200*log(E)*sin(7/20)/319 + 500*log(E)*cos(7/20)/319 + 1377*sin(delta_L)**2/7018 - 1377*sin(1/4)*sin(delta_L)/3509 + 8262*sin(1/10)*sin(delta_L)/17545 - 10*sin(1/4)*sin(delta_L - 7/20)/11 + 12*sin(1/10)*sin(delta_L - 7/20)/11 - 10*sin(1/4)*sin(delta_L - delta_M)/11 + 12*sin(1/10)*sin(delta_L - delta_M)/11 - 10*sin(1/4)*sin(delta_M - 1/4)/11 + 12*sin(1/10)*sin(delta_M - 1/4)/11 - 36*cos(delta_L)/55 - 108*cos(delta_L - 7/20)/275 - 108*cos(delta_L - delta_M)/275 + 108*cos(delta_M - 1/4)/275 - 569/319 - 7*sin(1/4)*cos(1/10)/11 - 54*sin(1/10)/275 - 70914*sin(1/10)**2/87725 + 7688*sin(1/10)*sin(1/4)/17545 + 1377*sin(1/4)**2/7018 + 9*sin(1/4)/55 + 42*sin(1/10)*cos(1/10)/55 + 108*cos(1/10)/275 + 375*sin(7/20)/319 + 36*cos(1/4)/55 + 430*cos(7/20)/319"
+        },
+        "A2_frozen_diag": {
+          "status": "REFUTED_BOUNDARY",
+          "verifier_method": "REFUTED_BOUNDARY",
+          "c_cert_exact": null,
+          "expression": "250*E**2/319 - 200*E*sin(delta_M)/319 - 24*E*sin(1/10)*sin(delta_L - delta_M)/11 + 20*E*sin(1/4)*sin(delta_L - delta_M)/11 - 500*E*cos(delta_M)/319 + E + 10*delta_L*w_L/31 - 150*delta_L*sin(1/4)/77 + 180*delta_L*sin(1/10)/77 + 16*delta_M*w_M/19 - 500*delta_M*sin(7/20)/319 - 24*delta_M*sin(1/10)*cos(1/10)/11 + 20*delta_M*sin(1/4)*cos(1/10)/11 + 200*delta_M*cos(7/20)/319 + 15*w_L**2/28 - 5*w_L/62 + w_M**2/2 - 28*w_M/95 - 819*log(E)/319 - 24*log(E)*sin(1/10)**2/11 + 20*log(E)*sin(1/10)*sin(1/4)/11 + 200*log(E)*sin(7/20)/319 + 500*log(E)*cos(7/20)/319 - 10*sin(1/4)*sin(delta_L - 7/20)/11 + 12*sin(1/10)*sin(delta_L - 7/20)/11 - 10*sin(1/4)*sin(delta_L - delta_M)/11 + 12*sin(1/10)*sin(delta_L - delta_M)/11 - 10*sin(1/4)*sin(delta_M - 1/4)/11 + 12*sin(1/10)*sin(delta_M - 1/4)/11 - 150*cos(delta_L)/77 - 90*cos(delta_L - 7/20)/77 - 90*cos(delta_L - delta_M)/77 + 90*cos(delta_M - 1/4)/77 - 569/319 - 7*sin(1/4)*cos(1/10)/11 - 45*sin(1/10)/77 - 12*sin(1/10)**2/11 + 10*sin(1/10)*sin(1/4)/11 + 42*sin(1/10)*cos(1/10)/55 + 75*sin(1/4)/154 + 375*sin(7/20)/319 + 90*cos(1/10)/77 + 430*cos(7/20)/319 + 150*cos(1/4)/77"
+        }
+      },
+      "baselines": {
+        "Strong-Q": {
+          "status": "REFUTED_BOUNDARY",
+          "certified": false
+        },
+        "Bare": {
+          "status": "REFUTED_LOCAL",
+          "certified": false
+        },
+        "Indep": {
+          "status": "REFUTED_LOCAL",
+          "certified": false
+        },
+        "Tang2026": {
+          "status": "NOT_APPLICABLE_FIXED_E",
+          "certified": false
+        }
+      }
+    },
+    "H2_W": {
+      "label": "Weak grid",
+      "track": "wide_box",
+      "with_row_correction": {
+        "status": "PROVED",
+        "verifier_method": "PROVED_CPP_DYADIC_HYBRID",
+        "certified": true,
+        "coeffs": {
+          "h_L": "7/33",
+          "a_L": "7/33",
+          "a_M": "1",
+          "a_E": "143/21",
+          "c_psi": "1/10",
+          "c_LL": "19/43",
+          "c_MM": "143/30",
+          "c_EE": "881/58",
+          "c_ME": "16/3",
+          "b_psiL": "1/10",
+          "eta_LL": "8/31",
+          "eta_MM": "5/2",
+          "nu_ME": "115/59"
+        },
+        "c_cert_exact": "213/128",
+        "c_cert_float": 1.6640625,
+        "c_phys_exact": "1581/1024",
+        "outer_z_box": [
+          [
+            "-33/20",
+            "47/20"
+          ],
+          [
+            "-31/20",
+            "49/20"
+          ],
+          [
+            "7/10",
+            "13/10"
+          ]
+        ],
+        "outer_z_box_phys": [
+          [
+            "-33/20",
+            "47/20"
+          ],
+          [
+            "-31/20",
+            "49/20"
+          ],
+          [
+            "7/10",
+            "13/10"
+          ]
+        ],
+        "expression": "1313316*E**2*sin(delta_L - delta_M)**2/6555125 + 3438*E**2*sin(delta_L - delta_M)*cos(delta_L - delta_M)/1311025 + 9*E**2*cos(delta_L - delta_M)**2/1048820 + 1826943*E**2/92974 + 16*E*delta_M/3 + 1146*E*w_L*sin(delta_L - delta_M)/5725 + 3*E*w_L*cos(delta_L - delta_M)/2290 + 115*E*w_M/59 + 1309878*E*sin(delta_L)*sin(delta_L - delta_M)/6555125 + 3429*E*sin(delta_L)*cos(delta_L - delta_M)/2622050 - 5720*E*sin(delta_M)/4809 - 3438*E*sin(delta_L - delta_M)*cos(delta_L)/1311025 - 849691228616*E*sin(1/10)*sin(delta_L - delta_M)/47767195875 - 1112161294*E*sin(delta_L - delta_M)*cos(7/20)/9553439175 + 1112161294*E*sin(delta_L - delta_M)*cos(1/10)/9553439175 + 141244484338*E*sin(7/20)*sin(delta_L - delta_M)/15922398625 - 9*E*cos(delta_L)*cos(delta_L - delta_M)/524410 - 14300*E*cos(delta_M)/1603 - 386408041*E*sin(7/20)*cos(delta_L - delta_M)/6368959450 - 3042583*E*cos(1/10)*cos(delta_L - delta_M)/3821375670 + 3042583*E*cos(7/20)*cos(delta_L - delta_M)/3821375670 + 1162266706*E*sin(1/10)*cos(delta_L - delta_M)/9553439175 - 79078*E/3045 + 19*delta_L**2/43 + 8*delta_L*w_L/31 - 133*delta_L/430 - 3556*delta_L*sin(7/20)/12595 - 28*delta_L*cos(1/10)/7557 + 28*delta_L*cos(7/20)/7557 + 21392*delta_L*sin(1/10)/37785 + 143*delta_M**2/30 + 5*delta_M*w_M/2 - 2887*delta_M/300 - 300*delta_M*sin(9/20)/229 - 10196*delta_M*sin(1/10)*cos(1/10)/3817 - 15280*delta_M*cos(1/10)*cos(7/20)/874093 - 7620*delta_M*sin(1/10)*sin(7/20)/874093 + 100*delta_M*sin(1/10)*cos(7/20)/874093 + 15280*delta_M*sin(1/10)**2/874093 + 15280*delta_M*cos(1/10)**2/874093 + 40*delta_M*cos(9/20)/229 + 1164336*delta_M*sin(7/20)*cos(1/10)/874093 + 7*w_L**2/66 + 1143*w_L*sin(delta_L)/11450 - 3*w_L*cos(delta_L)/2290 - 14*w_L/155 - 1143*w_L*sin(7/20)/11450 - 3*w_L*cos(1/10)/2290 + 3*w_L*cos(7/20)/2290 + 1146*w_L*sin(1/10)/5725 + w_M**2/2 - 1451*w_M/472 - 75647*log(E)/4809 - 30352192*log(E)*sin(1/10)**2/1668723 - 198640*log(E)*sin(1/10)*cos(7/20)/1668723 - 1300*log(E)*cos(1/10)*cos(7/20)/1668723 + 1300*log(E)*cos(1/10)**2/1668723 + 33020*log(E)*sin(7/20)*cos(1/10)/556241 + 5045456*log(E)*sin(1/10)*sin(7/20)/556241 + 5720*log(E)*sin(9/20)/4809 + 14300*log(E)*cos(9/20)/1603 + 1306449*sin(delta_L)**2/26220500 - 3429*sin(delta_L)*cos(delta_L)/2622050 - 1306449*sin(7/20)*sin(delta_L)/13110250 - 28*sin(delta_L)/7557 - 3429*sin(delta_L)*cos(1/10)/2622050 + 3429*sin(delta_L)*cos(7/20)/2622050 + 1309878*sin(1/10)*sin(delta_L)/6555125 + 4880*sin(delta_M)/4809 - 582168*sin(7/20)*sin(delta_L - 9/20)/874093 - 7640*sin(delta_L - 9/20)*cos(1/10)/874093 + 14*sin(delta_L - 9/20)/7557 + 7640*sin(delta_L - 9/20)*cos(7/20)/874093 + 1167392*sin(1/10)*sin(delta_L - 9/20)/874093 - 51424840*sin(7/20)*sin(delta_L - delta_M)/6118651 - 2024600*sin(delta_L - delta_M)*cos(1/10)/18355953 + 14*sin(delta_L - delta_M)/7557 + 2024600*sin(delta_L - delta_M)*cos(7/20)/18355953 + 309358880*sin(1/10)*sin(delta_L - delta_M)/18355953 - 582168*sin(7/20)*sin(delta_M - 7/20)/874093 - 7640*sin(delta_M - 7/20)*cos(1/10)/874093 + 14*sin(delta_M - 7/20)/7557 + 7640*sin(delta_M - 7/20)*cos(7/20)/874093 + 1167392*sin(1/10)*sin(delta_M - 7/20)/874093 + 9*cos(delta_L)**2/1048820 - 3556*cos(delta_L)/12595 - 3438*sin(1/10)*cos(delta_L)/1311025 - 9*cos(7/20)*cos(delta_L)/524410 + 9*cos(1/10)*cos(delta_L)/524410 + 3429*sin(7/20)*cos(delta_L)/2622050 + 12200*cos(delta_M)/1603 - 10696*cos(delta_L - 9/20)/37785 - 7640*sin(1/10)*cos(delta_L - 9/20)/874093 - 50*cos(7/20)*cos(delta_L - 9/20)/874093 + 50*cos(1/10)*cos(delta_L - 9/20)/874093 + 3810*sin(7/20)*cos(delta_L - 9/20)/874093 - 10696*cos(delta_L - delta_M)/37785 - 2024600*sin(1/10)*cos(delta_L - delta_M)/18355953 - 13250*cos(7/20)*cos(delta_L - delta_M)/18355953 + 13250*cos(1/10)*cos(delta_L - delta_M)/18355953 + 336550*sin(7/20)*cos(delta_L - delta_M)/6118651 - 3810*sin(7/20)*cos(delta_M - 7/20)/874093 - 50*cos(1/10)*cos(delta_M - 7/20)/874093 + 50*cos(7/20)*cos(delta_M - 7/20)/874093 + 7640*sin(1/10)*cos(delta_M - 7/20)/874093 + 10696*cos(delta_M - 7/20)/37785 - 5942528247*sin(7/20)*cos(1/10)/10008364850 - 12362*sin(1/10)/62975 - 28600494328*sin(1/10)**2/25020912125 - 31228727*cos(1/10)**2/4003345940 - 30873779*sin(1/10)*cos(7/20)/5004182425 - 3429*sin(7/20)*cos(7/20)/2622050 + 9*cos(7/20)**2/1048820 + 1306449*sin(7/20)**2/26220500 + 15597187*cos(1/10)*cos(7/20)/2001672970 + 11762909799*sin(1/10)*sin(7/20)/25020912125 + 19369*sin(7/20)/188925 + 6002122059*sin(1/10)*cos(1/10)/5004182425 + 10619*cos(7/20)/37785 + 2149*cos(1/10)/7557 + 175*sin(9/20)/229 + 282*cos(9/20)/229 + 176045674313/23987292000",
+        "vol5_abs": 17.088700000000003,
+        "f_track_box": 0.018542000000000003,
+        "chi_cert_pct": 45.044,
+        "f_phys_track_box": 0.015305000000000001,
+        "chi_phys_pct": 43.348,
+        "chi_orig_box_pct": 58.871,
+        "radii": {
+          "+delta_L": 1.2770400000000002,
+          "-delta_L": 1.2398,
+          "+delta_M": 0.5481100000000001,
+          "-delta_M": 0.5452100000000001,
+          "+E": 0.27109000000000005,
+          "-E": 0.26361,
+          "+w_L": 3.96103,
+          "-w_L": 3.96103,
+          "+w_M": 1.82431,
+          "-w_M": 1.82431,
+          "+(dL+dM)/sqrt2": 0.74712,
+          "-(dL+dM)/sqrt2": 0.74333,
+          "+(dL-dM)/sqrt2": 0.6681600000000001,
+          "-(dL-dM)/sqrt2": 0.6701600000000001
+        },
+        "proof_wall_s": 27.701800000000002,
+        "complexity": {
+          "supported": true,
+          "raw_nodes": 688,
+          "depth": 7,
+          "dag_nodes": 395,
+          "shared_subexprs_count": 76,
+          "max_denom_bits": 36,
+          "trig_count": 16,
+          "log_count": 1,
+          "has_analytic_ext": false
+        }
+      },
+      "without_row_correction": {
+        "status": "PROVED",
+        "verifier_method": "PROVED_CPP_DYADIC_HYBRID",
+        "certified": true,
+        "coeffs": {
+          "h_L": "16/51",
+          "a_L": "16/51",
+          "a_M": "1",
+          "a_E": "227/22",
+          "c_LL": "24/41",
+          "c_MM": "262/45",
+          "c_EE": "529/32",
+          "c_ME": "176/51",
+          "eta_LL": "32/63",
+          "eta_MM": "5/2",
+          "nu_ME": "53/48"
+        },
+        "c_cert_exact": "4483/2048",
+        "c_cert_float": 2.18896484375,
+        "c_phys_exact": "4071/2048",
+        "outer_z_box": [
+          [
+            "-33/20",
+            "47/20"
+          ],
+          [
+            "-31/20",
+            "49/20"
+          ],
+          [
+            "7/10",
+            "13/10"
+          ]
+        ],
+        "outer_z_box_phys": [
+          [
+            "-33/20",
+            "47/20"
+          ],
+          [
+            "-31/20",
+            "49/20"
+          ],
+          [
+            "7/10",
+            "13/10"
+          ]
+        ],
+        "expression": "1877351*E**2/80608 + 176*E*delta_M/51 + 53*E*w_M/48 - 4540*E*sin(delta_M)/2519 - 264997984*E*sin(1/10)*sin(delta_L - delta_M)/9615023 - 1734280*E*sin(delta_L - delta_M)*cos(7/20)/9615023 + 1734280*E*sin(delta_L - delta_M)*cos(1/10)/9615023 + 132152136*E*sin(7/20)*sin(delta_L - delta_M)/9615023 - 34050*E*cos(delta_M)/2519 - 864870*E*sin(7/20)*cos(delta_L - delta_M)/9615023 - 11350*E*cos(1/10)*cos(delta_L - delta_M)/9615023 + 11350*E*cos(7/20)*cos(delta_L - delta_M)/9615023 + 1734280*E*sin(1/10)*cos(delta_L - delta_M)/9615023 - 363487*E/14960 + 24*delta_L**2/41 + 32*delta_L*w_L/63 - 84*delta_L/205 - 8128*delta_L*sin(7/20)/19465 - 64*delta_L*cos(1/10)/11679 + 64*delta_L*cos(7/20)/11679 + 48896*delta_L*sin(1/10)/58395 + 262*delta_M**2/45 + 5*delta_M*w_M/2 - 11081*delta_M/1275 - 300*delta_M*sin(9/20)/229 - 10196*delta_M*sin(1/10)*cos(1/10)/3817 - 15280*delta_M*cos(1/10)*cos(7/20)/874093 - 7620*delta_M*sin(1/10)*sin(7/20)/874093 + 100*delta_M*sin(1/10)*cos(7/20)/874093 + 15280*delta_M*sin(1/10)**2/874093 + 15280*delta_M*cos(1/10)**2/874093 + 40*delta_M*cos(9/20)/229 + 1164336*delta_M*sin(7/20)*cos(1/10)/874093 + 8*w_L**2/51 - 8*w_L/45 + w_M**2/2 - 107*w_M/48 - 120083*log(E)/5038 - 264997984*log(E)*sin(1/10)**2/9615023 - 1734280*log(E)*sin(1/10)*cos(7/20)/9615023 - 11350*log(E)*cos(1/10)*cos(7/20)/9615023 + 11350*log(E)*cos(1/10)**2/9615023 + 864870*log(E)*sin(7/20)*cos(1/10)/9615023 + 132152136*log(E)*sin(1/10)*sin(7/20)/9615023 + 4540*log(E)*sin(9/20)/2519 + 34050*log(E)*cos(9/20)/2519 - 64*sin(delta_L)/11679 + 4100*sin(delta_M)/2519 - 582168*sin(7/20)*sin(delta_L - 9/20)/874093 - 7640*sin(delta_L - 9/20)*cos(1/10)/874093 + 32*sin(delta_L - 9/20)/11679 + 7640*sin(delta_L - 9/20)*cos(7/20)/874093 + 1167392*sin(1/10)*sin(delta_L - 9/20)/874093 - 125748288*sin(7/20)*sin(delta_L - delta_M)/9615023 - 1650240*sin(delta_L - delta_M)*cos(1/10)/9615023 + 32*sin(delta_L - delta_M)/11679 + 1650240*sin(delta_L - delta_M)*cos(7/20)/9615023 + 252156672*sin(1/10)*sin(delta_L - delta_M)/9615023 - 582168*sin(7/20)*sin(delta_M - 7/20)/874093 - 7640*sin(delta_M - 7/20)*cos(1/10)/874093 + 32*sin(delta_M - 7/20)/11679 + 7640*sin(delta_M - 7/20)*cos(7/20)/874093 + 1167392*sin(1/10)*sin(delta_M - 7/20)/874093 - 8128*cos(delta_L)/19465 + 30750*cos(delta_M)/2519 - 24448*cos(delta_L - 9/20)/58395 - 7640*sin(1/10)*cos(delta_L - 9/20)/874093 - 50*cos(7/20)*cos(delta_L - 9/20)/874093 + 50*cos(1/10)*cos(delta_L - 9/20)/874093 + 3810*sin(7/20)*cos(delta_L - 9/20)/874093 - 24448*cos(delta_L - delta_M)/58395 - 1650240*sin(1/10)*cos(delta_L - delta_M)/9615023 - 10800*cos(7/20)*cos(delta_L - delta_M)/9615023 + 10800*cos(1/10)*cos(delta_L - delta_M)/9615023 + 822960*sin(7/20)*cos(delta_L - delta_M)/9615023 - 3810*sin(7/20)*cos(delta_M - 7/20)/874093 - 50*cos(1/10)*cos(delta_M - 7/20)/874093 + 50*cos(7/20)*cos(delta_M - 7/20)/874093 + 7640*sin(1/10)*cos(delta_M - 7/20)/874093 + 24448*cos(delta_M - 7/20)/58395 - 2600706*sin(7/20)*cos(1/10)/4370465 - 28256*sin(1/10)/97325 - 1174268*sin(1/10)**2/874093 - 6826*cos(1/10)**2/874093 - 7685*sin(1/10)*cos(7/20)/874093 + 6826*cos(1/10)*cos(7/20)/874093 + 585597*sin(1/10)*sin(7/20)/874093 + 44272*sin(7/20)/291975 + 22941*sin(1/10)*cos(1/10)/19085 + 175*sin(9/20)/229 + 24272*cos(7/20)/58395 + 4912*cos(1/10)/11679 + 282*cos(9/20)/229 + 15858448743/7022972000",
+        "vol5_abs": 17.390400000000003,
+        "f_track_box": 0.01887,
+        "chi_cert_pct": 45.202,
+        "f_phys_track_box": 0.014733000000000001,
+        "chi_phys_pct": 43.019,
+        "chi_orig_box_pct": 59.183,
+        "radii": {
+          "+delta_L": 1.41684,
+          "-delta_L": 1.3992000000000002,
+          "+delta_M": 0.58387,
+          "-delta_M": 0.5819500000000001,
+          "+E": 0.28061,
+          "-E": 0.27085000000000004,
+          "+w_L": 3.73559,
+          "-w_L": 3.73559,
+          "+w_M": 2.09235,
+          "-w_M": 2.09235,
+          "+(dL+dM)/sqrt2": 0.7805200000000001,
+          "-(dL+dM)/sqrt2": 0.77776,
+          "+(dL-dM)/sqrt2": 0.74072,
+          "-(dL-dM)/sqrt2": 0.73948
+        },
+        "proof_wall_s": 13.0332,
+        "complexity": {
+          "supported": true,
+          "raw_nodes": 501,
+          "depth": 6,
+          "dag_nodes": 310,
+          "shared_subexprs_count": 45,
+          "max_denom_bits": 33,
+          "trig_count": 16,
+          "log_count": 1,
+          "has_analytic_ext": false
+        }
+      },
+      "ladder": {
+        "M0_matched_E": {
+          "status": "PROVED",
+          "verifier_method": "PROVED_CPP_DYADIC_HYBRID",
+          "certified": true,
+          "coeffs": {
+            "h_L": "2/49",
+            "a_L": "2/49",
+            "a_M": "1",
+            "a_E": "145/64",
+            "eta_LL": "1/64",
+            "eta_MM": "2/21"
+          },
+          "c_cert_exact": "81/512",
+          "c_cert_float": 0.158203125,
+          "c_phys_exact": "289/2048",
+          "outer_z_box": [
+            [
+              "-33/20",
+              "47/20"
+            ],
+            [
+              "-31/20",
+              "49/20"
+            ],
+            [
+              "7/10",
+              "13/10"
+            ]
+          ],
+          "outer_z_box_phys": [
+            [
+              "-33/20",
+              "47/20"
+            ],
+            [
+              "-31/20",
+              "49/20"
+            ],
+            [
+              "7/10",
+              "13/10"
+            ]
+          ],
+          "expression": "10875*E**2/7328 - 725*E*sin(delta_M)/1832 - 5289745*E*sin(1/10)*sin(delta_L - delta_M)/874093 - 138475*E*sin(delta_L - delta_M)*cos(7/20)/3496372 + 138475*E*sin(delta_L - delta_M)*cos(1/10)/3496372 + 10551795*E*sin(7/20)*sin(delta_L - delta_M)/3496372 - 10875*E*cos(delta_M)/3664 - 276225*E*sin(7/20)*cos(delta_L - delta_M)/13985488 - 3625*E*cos(1/10)*cos(delta_L - delta_M)/13985488 + 3625*E*cos(7/20)*cos(delta_L - delta_M)/13985488 + 138475*E*sin(1/10)*cos(delta_L - delta_M)/3496372 + 145*E/64 + delta_L*w_L/64 - 3048*delta_L*sin(7/20)/56105 - 8*delta_L*cos(1/10)/11221 + 8*delta_L*cos(7/20)/11221 + 6112*delta_L*sin(1/10)/56105 + 2*delta_M*w_M/21 - 300*delta_M*sin(9/20)/229 - 10196*delta_M*sin(1/10)*cos(1/10)/3817 - 15280*delta_M*cos(1/10)*cos(7/20)/874093 - 7620*delta_M*sin(1/10)*sin(7/20)/874093 + 100*delta_M*sin(1/10)*cos(7/20)/874093 + 15280*delta_M*sin(1/10)**2/874093 + 15280*delta_M*cos(1/10)**2/874093 + 40*delta_M*cos(9/20)/229 + 1164336*delta_M*sin(7/20)*cos(1/10)/874093 + w_L**2/49 - 7*w_L/1280 + w_M**2/2 - 3*w_M/70 - 76705*log(E)/14656 - 5289745*log(E)*sin(1/10)**2/874093 - 138475*log(E)*sin(1/10)*cos(7/20)/3496372 - 3625*log(E)*cos(1/10)*cos(7/20)/13985488 + 3625*log(E)*cos(1/10)**2/13985488 + 276225*log(E)*sin(7/20)*cos(1/10)/13985488 + 10551795*log(E)*sin(1/10)*sin(7/20)/3496372 + 725*log(E)*sin(9/20)/1832 + 10875*log(E)*cos(9/20)/3664 - 8*sin(delta_L)/11221 + 405*sin(delta_M)/1832 - 582168*sin(7/20)*sin(delta_L - 9/20)/874093 - 7640*sin(delta_L - 9/20)*cos(1/10)/874093 + 4*sin(delta_L - 9/20)/11221 + 7640*sin(delta_L - 9/20)*cos(7/20)/874093 + 1167392*sin(1/10)*sin(delta_L - 9/20)/874093 - 8223123*sin(7/20)*sin(delta_L - delta_M)/3496372 - 107915*sin(delta_L - delta_M)*cos(1/10)/3496372 + 4*sin(delta_L - delta_M)/11221 + 107915*sin(delta_L - delta_M)*cos(7/20)/3496372 + 4122353*sin(1/10)*sin(delta_L - delta_M)/874093 - 582168*sin(7/20)*sin(delta_M - 7/20)/874093 - 7640*sin(delta_M - 7/20)*cos(1/10)/874093 + 4*sin(delta_M - 7/20)/11221 + 7640*sin(delta_M - 7/20)*cos(7/20)/874093 + 1167392*sin(1/10)*sin(delta_M - 7/20)/874093 - 3048*cos(delta_L)/56105 + 6075*cos(delta_M)/3664 - 3056*cos(delta_L - 9/20)/56105 - 7640*sin(1/10)*cos(delta_L - 9/20)/874093 - 50*cos(7/20)*cos(delta_L - 9/20)/874093 + 50*cos(1/10)*cos(delta_L - 9/20)/874093 + 3810*sin(7/20)*cos(delta_L - 9/20)/874093 - 3056*cos(delta_L - delta_M)/56105 - 107915*sin(1/10)*cos(delta_L - delta_M)/3496372 - 2825*cos(7/20)*cos(delta_L - delta_M)/13985488 + 2825*cos(1/10)*cos(delta_L - delta_M)/13985488 + 215265*sin(7/20)*cos(delta_L - delta_M)/13985488 - 3810*sin(7/20)*cos(delta_M - 7/20)/874093 - 50*cos(1/10)*cos(delta_M - 7/20)/874093 + 50*cos(7/20)*cos(delta_M - 7/20)/874093 + 7640*sin(1/10)*cos(delta_M - 7/20)/874093 + 3056*cos(delta_M - 7/20)/56105 - 54955/14656 - 2600706*sin(7/20)*cos(1/10)/4370465 - 1174268*sin(1/10)**2/874093 - 6826*cos(1/10)**2/874093 - 10596*sin(1/10)/280525 - 7685*sin(1/10)*cos(7/20)/874093 + 5534*sin(7/20)/280525 + 6826*cos(1/10)*cos(7/20)/874093 + 585597*sin(1/10)*sin(7/20)/874093 + 3034*cos(7/20)/56105 + 614*cos(1/10)/11221 + 22941*sin(1/10)*cos(1/10)/19085 + 175*sin(9/20)/229 + 282*cos(9/20)/229",
+          "vol5_abs": 1.8543,
+          "f_track_box": 0.0020120000000000003,
+          "chi_cert_pct": 28.889,
+          "f_phys_track_box": 0.0014990000000000001,
+          "chi_phys_pct": 27.236,
+          "chi_orig_box_pct": 38.009,
+          "radii": {
+            "+delta_L": 1.5899400000000001,
+            "-delta_L": 1.53502,
+            "+delta_M": 0.5111600000000001,
+            "-delta_M": 0.49596,
+            "+E": 0.25208,
+            "-E": 0.23444,
+            "+w_L": 2.7842300000000004,
+            "-w_L": 2.7842300000000004,
+            "+w_M": 0.5625,
+            "-w_M": 0.5625,
+            "+(dL+dM)/sqrt2": 0.7140700000000001,
+            "-(dL+dM)/sqrt2": 0.69288,
+            "+(dL-dM)/sqrt2": 0.6544800000000001,
+            "-(dL-dM)/sqrt2": 0.63473
+          },
+          "proof_wall_s": 4.583900000000001,
+          "complexity": {
+            "supported": true,
+            "raw_nodes": 479,
+            "depth": 6,
+            "dag_nodes": 288,
+            "shared_subexprs_count": 45,
+            "max_denom_bits": 24,
+            "trig_count": 16,
+            "log_count": 1,
+            "has_analytic_ext": false
+          }
+        },
+        "M1_matched_Eshape": {
+          "status": "PROVED",
+          "verifier_method": "PROVED_CPP_DYADIC_HYBRID",
+          "certified": true,
+          "coeffs": {
+            "h_L": "1/24",
+            "a_L": "1/24",
+            "a_M": "1",
+            "a_E": "19/14",
+            "c_psi": "1/25",
+            "c_EE": "4/3",
+            "c_ME": "23/50",
+            "b_psiL": "1/25",
+            "eta_MM": "14/29",
+            "nu_ME": "29/50"
+          },
+          "c_cert_exact": "154/943",
+          "c_cert_float": 0.16330858960763522,
+          "c_phys_exact": "154/943",
+          "outer_z_box": [
+            [
+              "-33/20",
+              "47/20"
+            ],
+            [
+              "-31/20",
+              "49/20"
+            ],
+            [
+              "7/10",
+              "13/10"
+            ]
+          ],
+          "outer_z_box_phys": [
+            [
+              "-33/20",
+              "47/20"
+            ],
+            [
+              "-31/20",
+              "49/20"
+            ],
+            [
+              "7/10",
+              "13/10"
+            ]
+          ],
+          "expression": "2626632*E**2*sin(delta_L - delta_M)**2/32775625 + 6876*E**2*sin(delta_L - delta_M)*cos(delta_L - delta_M)/6555125 + 9*E**2*cos(delta_L - delta_M)**2/2622050 + 10687*E**2/4809 + 23*E*delta_M/50 + 2292*E*w_L*sin(delta_L - delta_M)/28625 + 3*E*w_L*cos(delta_L - delta_M)/5725 + 29*E*w_M/50 + 2619756*E*sin(delta_L)*sin(delta_L - delta_M)/32775625 + 3429*E*sin(delta_L)*cos(delta_L - delta_M)/6555125 - 380*E*sin(delta_M)/1603 - 6876*E*sin(delta_L - delta_M)*cos(delta_L)/6555125 - 3034214659184*E*sin(1/10)*sin(delta_L - delta_M)/875731924375 - 3971485156*E*sin(delta_L - delta_M)*cos(7/20)/175146384875 + 3971485156*E*sin(delta_L - delta_M)*cos(1/10)/175146384875 + 1513135844436*E*sin(7/20)*sin(delta_L - delta_M)/875731924375 - 9*E*cos(delta_L)*cos(delta_L - delta_M)/1311025 - 2850*E*cos(delta_M)/1603 - 2163783201*E*sin(7/20)*cos(delta_L - delta_M)/175146384875 - 5679221*E*cos(1/10)*cos(delta_L - delta_M)/35029276975 + 5679221*E*cos(7/20)*cos(delta_L - delta_M)/35029276975 + 4338924844*E*sin(1/10)*cos(delta_L - delta_M)/175146384875 - 31847*E/21000 - 127*delta_L*sin(7/20)/2290 - delta_L*cos(1/10)/1374 + delta_L*cos(7/20)/1374 + 382*delta_L*sin(1/10)/3435 + 14*delta_M*w_M/29 - 300*delta_M*sin(9/20)/229 - 23*delta_M/50 - 10196*delta_M*sin(1/10)*cos(1/10)/3817 - 15280*delta_M*cos(1/10)*cos(7/20)/874093 - 7620*delta_M*sin(1/10)*sin(7/20)/874093 + 100*delta_M*sin(1/10)*cos(7/20)/874093 + 15280*delta_M*sin(1/10)**2/874093 + 15280*delta_M*cos(1/10)**2/874093 + 40*delta_M*cos(9/20)/229 + 1164336*delta_M*sin(7/20)*cos(1/10)/874093 + w_L**2/48 + 1143*w_L*sin(delta_L)/28625 - 3*w_L*cos(delta_L)/5725 - 1143*w_L*sin(7/20)/28625 - 3*w_L*cos(1/10)/5725 + 3*w_L*cos(7/20)/5725 + 2292*w_L*sin(1/10)/28625 + w_M**2/2 - 578*w_M/725 - 10051*log(E)/3206 - 22180448*log(E)*sin(1/10)**2/6118651 - 145160*log(E)*sin(1/10)*cos(7/20)/6118651 - 950*log(E)*cos(1/10)*cos(7/20)/6118651 + 950*log(E)*cos(1/10)**2/6118651 + 72390*log(E)*sin(7/20)*cos(1/10)/6118651 + 11061192*log(E)*sin(1/10)*sin(7/20)/6118651 + 380*log(E)*sin(9/20)/1603 + 2850*log(E)*cos(9/20)/1603 + 1306449*sin(delta_L)**2/65551250 - 3429*sin(delta_L)*cos(delta_L)/6555125 - 1306449*sin(7/20)*sin(delta_L)/32775625 - sin(delta_L)/1374 - 3429*sin(delta_L)*cos(1/10)/6555125 + 3429*sin(delta_L)*cos(7/20)/6555125 + 2619756*sin(1/10)*sin(delta_L)/32775625 + 100*sin(delta_M)/1603 - 582168*sin(7/20)*sin(delta_L - 9/20)/874093 - 7640*sin(delta_L - 9/20)*cos(1/10)/874093 + sin(delta_L - 9/20)/2748 + 7640*sin(delta_L - 9/20)*cos(7/20)/874093 + 1167392*sin(1/10)*sin(delta_L - 9/20)/874093 - 6986016*sin(7/20)*sin(delta_L - delta_M)/6118651 - 91680*sin(delta_L - delta_M)*cos(1/10)/6118651 + sin(delta_L - delta_M)/2748 + 91680*sin(delta_L - delta_M)*cos(7/20)/6118651 + 14008704*sin(1/10)*sin(delta_L - delta_M)/6118651 - 582168*sin(7/20)*sin(delta_M - 7/20)/874093 - 7640*sin(delta_M - 7/20)*cos(1/10)/874093 + sin(delta_M - 7/20)/2748 + 7640*sin(delta_M - 7/20)*cos(7/20)/874093 + 1167392*sin(1/10)*sin(delta_M - 7/20)/874093 + 9*cos(delta_L)**2/2622050 - 127*cos(delta_L)/2290 - 6876*sin(1/10)*cos(delta_L)/6555125 - 9*cos(7/20)*cos(delta_L)/1311025 + 9*cos(1/10)*cos(delta_L)/1311025 + 3429*sin(7/20)*cos(delta_L)/6555125 + 750*cos(delta_M)/1603 - 191*cos(delta_L - 9/20)/3435 - 7640*sin(1/10)*cos(delta_L - 9/20)/874093 - 50*cos(7/20)*cos(delta_L - 9/20)/874093 + 50*cos(1/10)*cos(delta_L - 9/20)/874093 + 3810*sin(7/20)*cos(delta_L - 9/20)/874093 - 191*cos(delta_L - delta_M)/3435 - 91680*sin(1/10)*cos(delta_L - delta_M)/6118651 - 600*cos(7/20)*cos(delta_L - delta_M)/6118651 + 600*cos(1/10)*cos(delta_L - delta_M)/6118651 + 45720*sin(7/20)*cos(delta_L - delta_M)/6118651 - 3810*sin(7/20)*cos(delta_M - 7/20)/874093 - 50*cos(1/10)*cos(delta_M - 7/20)/874093 + 50*cos(7/20)*cos(delta_M - 7/20)/874093 + 7640*sin(1/10)*cos(delta_M - 7/20)/874093 + 191*cos(delta_M - 7/20)/3435 - 3394037/4809000 - 14875953357*sin(7/20)*cos(1/10)/25020912125 - 158041253156*sin(1/10)**2/125104560625 - 78123347*cos(1/10)**2/10008364850 - 883*sin(1/10)/22900 - 193737433*sin(1/10)*cos(7/20)/25020912125 - 3429*sin(7/20)*cos(7/20)/6555125 + 9*cos(7/20)**2/2622050 + 1306449*sin(7/20)**2/65551250 + 2767*sin(7/20)/137400 + 39044497*cos(1/10)*cos(7/20)/5004182425 + 73813961973*sin(1/10)*sin(7/20)/125104560625 + 1517*cos(7/20)/27480 + 307*cos(1/10)/5496 + 30049978833*sin(1/10)*cos(1/10)/25020912125 + 175*sin(9/20)/229 + 282*cos(9/20)/229",
+          "vol5_abs": 1.818,
+          "f_track_box": 0.0019730000000000004,
+          "chi_cert_pct": 28.775,
+          "f_phys_track_box": 0.0019730000000000004,
+          "chi_phys_pct": 28.775,
+          "chi_orig_box_pct": 38.094,
+          "radii": {
+            "+delta_L": 0.90619,
+            "-delta_L": 0.8676400000000001,
+            "+delta_M": 0.49111000000000005,
+            "-delta_M": 0.4761,
+            "+E": 0.24025000000000002,
+            "-E": 0.23117000000000001,
+            "+w_L": 2.7997900000000002,
+            "-w_L": 2.7997900000000002,
+            "+w_M": 0.5715,
+            "-w_M": 0.5715,
+            "+(dL+dM)/sqrt2": 0.7176,
+            "-(dL+dM)/sqrt2": 0.6935800000000001,
+            "+(dL-dM)/sqrt2": 0.5262100000000001,
+            "-(dL-dM)/sqrt2": 0.52339
+          },
+          "proof_wall_s": 2.878,
+          "complexity": {
+            "supported": true,
+            "raw_nodes": 670,
+            "depth": 7,
+            "dag_nodes": 377,
+            "shared_subexprs_count": 76,
+            "max_denom_bits": 40,
+            "trig_count": 16,
+            "log_count": 1,
+            "has_analytic_ext": false
+          }
+        },
+        "A3_damp_only": {
+          "status": "PROVED",
+          "verifier_method": "PROVED_CPP_DYADIC_HYBRID",
+          "c_cert_exact": "95/1024",
+          "expression": "1313316*E**2*sin(delta_L - delta_M)**2/6555125 + 3438*E**2*sin(delta_L - delta_M)*cos(delta_L - delta_M)/1311025 + 9*E**2*cos(delta_L - delta_M)**2/1048820 + 150*E**2/229 + 1146*E*w_L*sin(delta_L - delta_M)/5725 + 3*E*w_L*cos(delta_L - delta_M)/2290 + 1309878*E*sin(delta_L)*sin(delta_L - delta_M)/6555125 + 3429*E*sin(delta_L)*cos(delta_L - delta_M)/2622050 - 40*E*sin(delta_M)/229 - 3438*E*sin(delta_L - delta_M)*cos(delta_L)/1311025 - 56807337656*E*sin(1/10)*sin(delta_L - delta_M)/25020912125 - 74355154*E*sin(delta_L - delta_M)*cos(7/20)/5004182425 + 74355154*E*sin(delta_L - delta_M)*cos(1/10)/5004182425 + 28329313674*E*sin(7/20)*sin(delta_L - delta_M)/25020912125 - 9*E*cos(delta_L)*cos(delta_L - delta_M)/524410 - 300*E*cos(delta_M)/229 - 100337493*E*sin(7/20)*cos(delta_L - delta_M)/10008364850 - 263353*E*cos(1/10)*cos(delta_L - delta_M)/2001672970 + 263353*E*cos(7/20)*cos(delta_L - delta_M)/2001672970 + 100600846*E*sin(1/10)*cos(delta_L - delta_M)/5004182425 + E + delta_L*w_L/22 - 1524*delta_L*sin(7/20)/5725 - 4*delta_L*cos(1/10)/1145 + 4*delta_L*cos(7/20)/1145 + 3056*delta_L*sin(1/10)/5725 + 15*delta_M*w_M/31 - 300*delta_M*sin(9/20)/229 - 10196*delta_M*sin(1/10)*cos(1/10)/3817 - 15280*delta_M*cos(1/10)*cos(7/20)/874093 - 7620*delta_M*sin(1/10)*sin(7/20)/874093 + 100*delta_M*sin(1/10)*cos(7/20)/874093 + 15280*delta_M*sin(1/10)**2/874093 + 15280*delta_M*cos(1/10)**2/874093 + 40*delta_M*cos(9/20)/229 + 1164336*delta_M*sin(7/20)*cos(1/10)/874093 + w_L**2/10 + 1143*w_L*sin(delta_L)/11450 - 3*w_L*cos(delta_L)/2290 - 1143*w_L*sin(7/20)/11450 - 7*w_L/440 - 3*w_L*cos(1/10)/2290 + 3*w_L*cos(7/20)/2290 + 1146*w_L*sin(1/10)/5725 + w_M**2/2 - 27*w_M/124 - 529*log(E)/229 - 2334784*log(E)*sin(1/10)**2/874093 - 15280*log(E)*sin(1/10)*cos(7/20)/874093 - 100*log(E)*cos(1/10)*cos(7/20)/874093 + 100*log(E)*cos(1/10)**2/874093 + 7620*log(E)*sin(7/20)*cos(1/10)/874093 + 1164336*log(E)*sin(1/10)*sin(7/20)/874093 + 40*log(E)*sin(9/20)/229 + 300*log(E)*cos(9/20)/229 + 1306449*sin(delta_L)**2/26220500 - 3429*sin(delta_L)*cos(delta_L)/2622050 - 1306449*sin(7/20)*sin(delta_L)/13110250 - 4*sin(delta_L)/1145 - 3429*sin(delta_L)*cos(1/10)/2622050 + 3429*sin(delta_L)*cos(7/20)/2622050 + 1309878*sin(1/10)*sin(delta_L)/6555125 - 582168*sin(7/20)*sin(delta_L - 9/20)/874093 - 7640*sin(delta_L - 9/20)*cos(1/10)/874093 + 2*sin(delta_L - 9/20)/1145 + 7640*sin(delta_L - 9/20)*cos(7/20)/874093 + 1167392*sin(1/10)*sin(delta_L - 9/20)/874093 - 582168*sin(7/20)*sin(delta_L - delta_M)/874093 - 7640*sin(delta_L - delta_M)*cos(1/10)/874093 + 2*sin(delta_L - delta_M)/1145 + 7640*sin(delta_L - delta_M)*cos(7/20)/874093 + 1167392*sin(1/10)*sin(delta_L - delta_M)/874093 - 582168*sin(7/20)*sin(delta_M - 7/20)/874093 - 7640*sin(delta_M - 7/20)*cos(1/10)/874093 + 2*sin(delta_M - 7/20)/1145 + 7640*sin(delta_M - 7/20)*cos(7/20)/874093 + 1167392*sin(1/10)*sin(delta_M - 7/20)/874093 + 9*cos(delta_L)**2/1048820 - 1524*cos(delta_L)/5725 - 3438*sin(1/10)*cos(delta_L)/1311025 - 9*cos(7/20)*cos(delta_L)/524410 + 9*cos(1/10)*cos(delta_L)/524410 + 3429*sin(7/20)*cos(delta_L)/2622050 - 1528*cos(delta_L - 9/20)/5725 - 7640*sin(1/10)*cos(delta_L - 9/20)/874093 - 50*cos(7/20)*cos(delta_L - 9/20)/874093 + 50*cos(1/10)*cos(delta_L - 9/20)/874093 + 3810*sin(7/20)*cos(delta_L - 9/20)/874093 - 1528*cos(delta_L - delta_M)/5725 - 7640*sin(1/10)*cos(delta_L - delta_M)/874093 - 50*cos(7/20)*cos(delta_L - delta_M)/874093 + 50*cos(1/10)*cos(delta_L - delta_M)/874093 + 3810*sin(7/20)*cos(delta_L - delta_M)/874093 - 3810*sin(7/20)*cos(delta_M - 7/20)/874093 - 50*cos(1/10)*cos(delta_M - 7/20)/874093 + 50*cos(7/20)*cos(delta_M - 7/20)/874093 + 7640*sin(1/10)*cos(delta_M - 7/20)/874093 + 1528*cos(delta_M - 7/20)/5725 - 379/229 - 5942528247*sin(7/20)*cos(1/10)/10008364850 - 5298*sin(1/10)/28625 - 28600494328*sin(1/10)**2/25020912125 - 31228727*cos(1/10)**2/4003345940 - 30873779*sin(1/10)*cos(7/20)/5004182425 - 3429*sin(7/20)*cos(7/20)/2622050 + 9*cos(7/20)**2/1048820 + 1306449*sin(7/20)**2/26220500 + 15597187*cos(1/10)*cos(7/20)/2001672970 + 11762909799*sin(1/10)*sin(7/20)/25020912125 + 2767*sin(7/20)/28625 + 6002122059*sin(1/10)*cos(1/10)/5004182425 + 1517*cos(7/20)/5725 + 307*cos(1/10)/1145 + 175*sin(9/20)/229 + 282*cos(9/20)/229"
+        },
+        "A2_frozen_diag": {
+          "status": "PROVED",
+          "verifier_method": "PROVED_CPP_DYADIC_HYBRID",
+          "c_cert_exact": "3/32",
+          "expression": "150*E**2/229 - 40*E*sin(delta_M)/229 - 2334784*E*sin(1/10)*sin(delta_L - delta_M)/874093 - 15280*E*sin(delta_L - delta_M)*cos(7/20)/874093 + 15280*E*sin(delta_L - delta_M)*cos(1/10)/874093 + 1164336*E*sin(7/20)*sin(delta_L - delta_M)/874093 - 300*E*cos(delta_M)/229 - 7620*E*sin(7/20)*cos(delta_L - delta_M)/874093 - 100*E*cos(1/10)*cos(delta_L - delta_M)/874093 + 100*E*cos(7/20)*cos(delta_L - delta_M)/874093 + 15280*E*sin(1/10)*cos(delta_L - delta_M)/874093 + E + delta_L*w_L/6 - 2794*delta_L*sin(7/20)/3435 - 22*delta_L*cos(1/10)/2061 + 22*delta_L*cos(7/20)/2061 + 16808*delta_L*sin(1/10)/10305 + 16*delta_M*w_M/31 - 300*delta_M*sin(9/20)/229 - 10196*delta_M*sin(1/10)*cos(1/10)/3817 - 15280*delta_M*cos(1/10)*cos(7/20)/874093 - 7620*delta_M*sin(1/10)*sin(7/20)/874093 + 100*delta_M*sin(1/10)*cos(7/20)/874093 + 15280*delta_M*sin(1/10)**2/874093 + 15280*delta_M*cos(1/10)**2/874093 + 40*delta_M*cos(9/20)/229 + 1164336*delta_M*sin(7/20)*cos(1/10)/874093 + 11*w_L**2/36 - 7*w_L/120 + w_M**2/2 - 36*w_M/155 - 529*log(E)/229 - 2334784*log(E)*sin(1/10)**2/874093 - 15280*log(E)*sin(1/10)*cos(7/20)/874093 - 100*log(E)*cos(1/10)*cos(7/20)/874093 + 100*log(E)*cos(1/10)**2/874093 + 7620*log(E)*sin(7/20)*cos(1/10)/874093 + 1164336*log(E)*sin(1/10)*sin(7/20)/874093 + 40*log(E)*sin(9/20)/229 + 300*log(E)*cos(9/20)/229 - 22*sin(delta_L)/2061 - 582168*sin(7/20)*sin(delta_L - 9/20)/874093 - 7640*sin(delta_L - 9/20)*cos(1/10)/874093 + 11*sin(delta_L - 9/20)/2061 + 7640*sin(delta_L - 9/20)*cos(7/20)/874093 + 1167392*sin(1/10)*sin(delta_L - 9/20)/874093 - 582168*sin(7/20)*sin(delta_L - delta_M)/874093 - 7640*sin(delta_L - delta_M)*cos(1/10)/874093 + 11*sin(delta_L - delta_M)/2061 + 7640*sin(delta_L - delta_M)*cos(7/20)/874093 + 1167392*sin(1/10)*sin(delta_L - delta_M)/874093 - 582168*sin(7/20)*sin(delta_M - 7/20)/874093 - 7640*sin(delta_M - 7/20)*cos(1/10)/874093 + 11*sin(delta_M - 7/20)/2061 + 7640*sin(delta_M - 7/20)*cos(7/20)/874093 + 1167392*sin(1/10)*sin(delta_M - 7/20)/874093 - 2794*cos(delta_L)/3435 - 8404*cos(delta_L - 9/20)/10305 - 7640*sin(1/10)*cos(delta_L - 9/20)/874093 - 50*cos(7/20)*cos(delta_L - 9/20)/874093 + 50*cos(1/10)*cos(delta_L - 9/20)/874093 + 3810*sin(7/20)*cos(delta_L - 9/20)/874093 - 8404*cos(delta_L - delta_M)/10305 - 7640*sin(1/10)*cos(delta_L - delta_M)/874093 - 50*cos(7/20)*cos(delta_L - delta_M)/874093 + 50*cos(1/10)*cos(delta_L - delta_M)/874093 + 3810*sin(7/20)*cos(delta_L - delta_M)/874093 - 3810*sin(7/20)*cos(delta_M - 7/20)/874093 - 50*cos(1/10)*cos(delta_M - 7/20)/874093 + 50*cos(7/20)*cos(delta_M - 7/20)/874093 + 7640*sin(1/10)*cos(delta_M - 7/20)/874093 + 8404*cos(delta_M - 7/20)/10305 - 379/229 - 2600706*sin(7/20)*cos(1/10)/4370465 - 9713*sin(1/10)/17175 - 1174268*sin(1/10)**2/874093 - 6826*cos(1/10)**2/874093 - 7685*sin(1/10)*cos(7/20)/874093 + 6826*cos(1/10)*cos(7/20)/874093 + 585597*sin(1/10)*sin(7/20)/874093 + 30437*sin(7/20)/103050 + 22941*sin(1/10)*cos(1/10)/19085 + 175*sin(9/20)/229 + 16687*cos(7/20)/20610 + 3377*cos(1/10)/4122 + 282*cos(9/20)/229"
+        }
+      },
+      "baselines": {
+        "Strong-Q": {
+          "status": "REFUTED_BOUNDARY",
+          "certified": false
+        },
+        "Bare": {
+          "status": "REFUTED_LOCAL",
+          "certified": false
+        },
+        "Indep": {
+          "status": "REFUTED_LOCAL",
+          "certified": false
+        },
+        "Tang2026": {
+          "status": "NOT_APPLICABLE_FIXED_E",
+          "certified": false
+        }
+      }
+    },
+    "H2_P": {
+      "label": "High kp/ki",
+      "track": "wide_box",
+      "with_row_correction": {
+        "status": "PROVED",
+        "verifier_method": "PROVED_CPP_DYADIC_HYBRID",
+        "certified": true,
+        "coeffs": {
+          "h_L": "15/61",
+          "a_L": "15/61",
+          "a_M": "1",
+          "a_E": "637/55",
+          "c_psi": "2/53",
+          "c_LL": "3/4",
+          "c_MM": "122/21",
+          "c_EE": "85/6",
+          "c_ME": "190/59",
+          "b_psiL": "2/53",
+          "eta_LL": "23/63",
+          "eta_MM": "5/2",
+          "nu_ME": "65/44"
+        },
+        "c_cert_exact": "2335/1024",
+        "c_cert_float": 2.2802734375,
+        "c_phys_exact": "1441/1024",
+        "outer_z_box": [
+          [
+            "-7/4",
+            "9/4"
+          ],
+          [
+            "-33/20",
+            "47/20"
+          ],
+          [
+            "7/10",
+            "13/10"
+          ]
+        ],
+        "outer_z_box_phys": [
+          [
+            "-7/4",
+            "9/4"
+          ],
+          [
+            "-33/20",
+            "47/20"
+          ],
+          [
+            "7/10",
+            "13/10"
+          ]
+        ],
+        "expression": "45050944*E**2*sin(delta_L - delta_M)**2/125205557 + 536960*E**2*sin(delta_L - delta_M)*cos(delta_L - delta_M)/125205557 + 1600*E**2*cos(delta_L - delta_M)**2/125205557 + 226195*E**2/9222 + 190*E*delta_M/59 + 13424*E*w_L*sin(delta_L - delta_M)/81461 + 80*E*w_L*cos(delta_L - delta_M)/81461 + 65*E*w_M/44 + 74959616*E*sin(delta_L)*sin(delta_L - delta_M)/125205557 + 446720*E*sin(delta_L)*cos(delta_L - delta_M)/125205557 - 44590*E*sin(delta_M)/16907 - 536960*E*sin(delta_L - delta_M)*cos(delta_L)/125205557 - 35488228601233*E*sin(1/10)*sin(delta_L - delta_M)/1443369661096 - 211491231235*E*sin(delta_L - delta_M)*cos(1/4)/1443369661096 + 211491231235*E*sin(delta_L - delta_M)*cos(1/10)/1443369661096 + 14762087940203*E*sin(1/4)*sin(delta_L - delta_M)/721684830548 - 3200*E*cos(delta_L)*cos(delta_L - delta_M)/125205557 - 31850*E*cos(delta_M)/1537 - 93124090545*E*sin(1/4)*cos(delta_L - delta_M)/721684830548 - 1334156025*E*cos(1/10)*cos(delta_L - delta_M)/1443369661096 + 1334156025*E*cos(1/4)*cos(delta_L - delta_M)/1443369661096 + 223871380995*E*sin(1/10)*cos(delta_L - delta_M)/1443369661096 - 348097*E/19470 + 3*delta_L**2/4 + 23*delta_L*w_L/63 - 3*delta_L/8 - 20940*delta_L*sin(1/4)/93757 - 150*delta_L*cos(1/10)/93757 + 150*delta_L*cos(1/4)/93757 + 25170*delta_L*sin(1/10)/93757 + 122*delta_M**2/21 + 5*delta_M*w_M/2 - 6449*delta_M/885 - 2750*delta_M*sin(7/20)/1537 - 1145*delta_M*sin(1/10)*cos(1/10)/524 - 20975*delta_M*cos(1/10)*cos(1/4)/1610776 - 8725*delta_M*sin(1/10)*sin(1/4)/805388 + 125*delta_M*sin(1/10)*cos(1/4)/1610776 + 20975*delta_M*sin(1/10)**2/1610776 + 20975*delta_M*cos(1/10)**2/1610776 + 350*delta_M*cos(7/20)/1537 + 1464055*delta_M*sin(1/4)*cos(1/10)/805388 + 15*w_L**2/122 + 11168*w_L*sin(delta_L)/81461 - 80*w_L*cos(delta_L)/81461 - 23*w_L/252 - 11168*w_L*sin(1/4)/81461 - 80*w_L*cos(1/10)/81461 + 80*w_L*cos(1/4)/81461 + 13424*w_L*sin(1/10)/81461 + w_M**2/2 - 207*w_M/88 - 2730819*log(E)/84535 - 448397677*log(E)*sin(1/10)**2/17718536 - 2672215*log(E)*sin(1/10)*cos(1/4)/17718536 - 15925*log(E)*cos(1/10)*cos(1/4)/17718536 + 15925*log(E)*cos(1/10)**2/17718536 + 1111565*log(E)*sin(1/4)*cos(1/10)/8859268 + 186520607*log(E)*sin(1/10)*sin(1/4)/8859268 + 44590*log(E)*sin(7/20)/16907 + 31850*log(E)*cos(7/20)/1537 + 31181056*sin(delta_L)**2/125205557 - 446720*sin(delta_L)*cos(delta_L)/125205557 - 62362112*sin(1/4)*sin(delta_L)/125205557 - 446720*sin(delta_L)*cos(1/10)/125205557 - 150*sin(delta_L)/93757 + 446720*sin(delta_L)*cos(1/4)/125205557 + 74959616*sin(1/10)*sin(delta_L)/125205557 + 40740*sin(delta_M)/16907 - 1464055*sin(1/4)*sin(delta_L - 7/20)/1610776 - 20975*sin(delta_L - 7/20)*cos(1/10)/3221552 + 75*sin(delta_L - 7/20)/93757 + 20975*sin(delta_L - 7/20)*cos(1/4)/3221552 + 3519605*sin(1/10)*sin(delta_L - 7/20)/3221552 - 6734653*sin(1/4)*sin(delta_L - delta_M)/334312 - 96485*sin(delta_L - delta_M)*cos(1/10)/668624 + 75*sin(delta_L - delta_M)/93757 + 96485*sin(delta_L - delta_M)*cos(1/4)/668624 + 16190183*sin(1/10)*sin(delta_L - delta_M)/668624 - 1464055*sin(1/4)*sin(delta_M - 1/4)/1610776 - 20975*sin(delta_M - 1/4)*cos(1/10)/3221552 + 75*sin(delta_M - 1/4)/93757 + 20975*sin(delta_M - 1/4)*cos(1/4)/3221552 + 3519605*sin(1/10)*sin(delta_M - 1/4)/3221552 + 1600*cos(delta_L)**2/125205557 - 20940*cos(delta_L)/93757 - 536960*sin(1/10)*cos(delta_L)/125205557 - 3200*cos(1/4)*cos(delta_L)/125205557 + 3200*cos(1/10)*cos(delta_L)/125205557 + 446720*sin(1/4)*cos(delta_L)/125205557 + 29100*cos(delta_M)/1537 - 12585*cos(delta_L - 7/20)/93757 - 20975*sin(1/10)*cos(delta_L - 7/20)/3221552 - 125*cos(1/4)*cos(delta_L - 7/20)/3221552 + 125*cos(1/10)*cos(delta_L - 7/20)/3221552 + 8725*sin(1/4)*cos(delta_L - 7/20)/1610776 - 12585*cos(delta_L - delta_M)/93757 - 96485*sin(1/10)*cos(delta_L - delta_M)/668624 - 575*cos(1/4)*cos(delta_L - delta_M)/668624 + 575*cos(1/10)*cos(delta_L - delta_M)/668624 + 40135*sin(1/4)*cos(delta_L - delta_M)/334312 - 8725*sin(1/4)*cos(delta_M - 1/4)/1610776 - 125*cos(1/10)*cos(delta_M - 1/4)/3221552 + 125*cos(1/4)*cos(delta_M - 1/4)/3221552 + 20975*sin(1/10)*cos(delta_M - 1/4)/3221552 + 12585*cos(delta_M - 1/4)/93757 - 28204484927/4788062400 - 164610918527*sin(1/4)*cos(1/10)/262430847472 - 386959630827*sin(1/10)**2/524861694944 - 12435*sin(1/10)/187514 - 2365029815*cos(1/10)**2/524861694944 - 446720*sin(1/4)*cos(1/4)/125205557 - 1180608305*sin(1/10)*cos(1/4)/524861694944 + 1600*cos(1/4)**2/125205557 + 2358322615*cos(1/10)*cos(1/4)/524861694944 + 82406459689*sin(1/10)*sin(1/4)/262430847472 + 5385*sin(1/4)/93757 + 31181056*sin(1/4)**2/125205557 + 199579039711*sin(1/10)*cos(1/10)/262430847472 + 25245*cos(1/10)/187514 + 41805*cos(1/4)/187514 + 2625*sin(7/20)/3074 + 5255*cos(7/20)/3074",
+        "vol5_abs": 17.4128,
+        "f_track_box": 0.018894,
+        "chi_cert_pct": 45.213,
+        "f_phys_track_box": 0.005261,
+        "chi_phys_pct": 35.012,
+        "chi_orig_box_pct": 59.43,
+        "radii": {
+          "+delta_L": 1.1872,
+          "-delta_L": 1.1327900000000002,
+          "+delta_M": 0.5722600000000001,
+          "-delta_M": 0.5695,
+          "+E": 0.27821,
+          "-E": 0.26835000000000003,
+          "+w_L": 4.30653,
+          "-w_L": 4.30653,
+          "+w_M": 2.13554,
+          "-w_M": 2.13554,
+          "+(dL+dM)/sqrt2": 0.77012,
+          "-(dL+dM)/sqrt2": 0.76544,
+          "+(dL-dM)/sqrt2": 0.6738700000000001,
+          "-(dL-dM)/sqrt2": 0.6759700000000001
+        },
+        "proof_wall_s": 70.4902,
+        "complexity": {
+          "supported": true,
+          "raw_nodes": 688,
+          "depth": 7,
+          "dag_nodes": 395,
+          "shared_subexprs_count": 76,
+          "max_denom_bits": 41,
+          "trig_count": 16,
+          "log_count": 1,
+          "has_analytic_ext": false
+        }
+      },
+      "without_row_correction": {
+        "status": "UNKNOWN",
+        "certified": false,
+        "c_cert_exact": null,
+        "c_phys_exact": null
+      },
+      "ladder": {
+        "M0_matched_E": {
+          "status": "PROVED",
+          "verifier_method": "PROVED_CPP_DYADIC_HYBRID",
+          "certified": true,
+          "coeffs": {
+            "h_L": "7/53",
+            "a_L": "7/53",
+            "a_M": "1",
+            "a_E": "5/2",
+            "eta_LL": "1/41",
+            "eta_MM": "17/62"
+          },
+          "c_cert_exact": "225/1024",
+          "c_cert_float": 0.2197265625,
+          "c_phys_exact": "225/1024",
+          "outer_z_box": [
+            [
+              "-7/4",
+              "9/4"
+            ],
+            [
+              "-33/20",
+              "47/20"
+            ],
+            [
+              "7/10",
+              "13/10"
+            ]
+          ],
+          "outer_z_box_phys": [
+            [
+              "-7/4",
+              "9/4"
+            ],
+            [
+              "-33/20",
+              "47/20"
+            ],
+            [
+              "7/10",
+              "13/10"
+            ]
+          ],
+          "expression": "6875*E**2/3074 - 875*E*sin(delta_M)/1537 - 17598025*E*sin(1/10)*sin(delta_L - delta_M)/3221552 - 104875*E*sin(delta_L - delta_M)*cos(1/4)/3221552 + 104875*E*sin(delta_L - delta_M)*cos(1/10)/3221552 + 7320275*E*sin(1/4)*sin(delta_L - delta_M)/1610776 - 6875*E*cos(delta_M)/1537 - 43625*E*sin(1/4)*cos(delta_L - delta_M)/1610776 - 625*E*cos(1/10)*cos(delta_L - delta_M)/3221552 + 625*E*cos(1/4)*cos(delta_L - delta_M)/3221552 + 104875*E*sin(1/10)*cos(delta_L - delta_M)/3221552 + 5*E/2 + delta_L*w_L/41 - 9772*delta_L*sin(1/4)/81461 - 70*delta_L*cos(1/10)/81461 + 70*delta_L*cos(1/4)/81461 + 11746*delta_L*sin(1/10)/81461 + 17*delta_M*w_M/62 - 2750*delta_M*sin(7/20)/1537 - 1145*delta_M*sin(1/10)*cos(1/10)/524 - 20975*delta_M*cos(1/10)*cos(1/4)/1610776 - 8725*delta_M*sin(1/10)*sin(1/4)/805388 + 125*delta_M*sin(1/10)*cos(1/4)/1610776 + 20975*delta_M*sin(1/10)**2/1610776 + 20975*delta_M*cos(1/10)**2/1610776 + 350*delta_M*cos(7/20)/1537 + 1464055*delta_M*sin(1/4)*cos(1/10)/805388 + 7*w_L**2/106 - w_L/164 + w_M**2/2 - 119*w_M/1240 - 21435*log(E)/3074 - 17598025*log(E)*sin(1/10)**2/3221552 - 104875*log(E)*sin(1/10)*cos(1/4)/3221552 - 625*log(E)*cos(1/10)*cos(1/4)/3221552 + 625*log(E)*cos(1/10)**2/3221552 + 43625*log(E)*sin(1/4)*cos(1/10)/1610776 + 7320275*log(E)*sin(1/10)*sin(1/4)/1610776 + 875*log(E)*sin(7/20)/1537 + 6875*log(E)*cos(7/20)/1537 - 70*sin(delta_L)/81461 + 525*sin(delta_M)/1537 - 1464055*sin(1/4)*sin(delta_L - 7/20)/1610776 - 20975*sin(delta_L - 7/20)*cos(1/10)/3221552 + 35*sin(delta_L - 7/20)/81461 + 20975*sin(delta_L - 7/20)*cos(1/4)/3221552 + 3519605*sin(1/10)*sin(delta_L - 7/20)/3221552 - 1464055*sin(1/4)*sin(delta_L - delta_M)/402694 - 20975*sin(delta_L - delta_M)*cos(1/10)/805388 + 35*sin(delta_L - delta_M)/81461 + 20975*sin(delta_L - delta_M)*cos(1/4)/805388 + 3519605*sin(1/10)*sin(delta_L - delta_M)/805388 - 1464055*sin(1/4)*sin(delta_M - 1/4)/1610776 - 20975*sin(delta_M - 1/4)*cos(1/10)/3221552 + 35*sin(delta_M - 1/4)/81461 + 20975*sin(delta_M - 1/4)*cos(1/4)/3221552 + 3519605*sin(1/10)*sin(delta_M - 1/4)/3221552 - 9772*cos(delta_L)/81461 + 4125*cos(delta_M)/1537 - 5873*cos(delta_L - 7/20)/81461 - 20975*sin(1/10)*cos(delta_L - 7/20)/3221552 - 125*cos(1/4)*cos(delta_L - 7/20)/3221552 + 125*cos(1/10)*cos(delta_L - 7/20)/3221552 + 8725*sin(1/4)*cos(delta_L - 7/20)/1610776 - 5873*cos(delta_L - delta_M)/81461 - 20975*sin(1/10)*cos(delta_L - delta_M)/805388 - 125*cos(1/4)*cos(delta_L - delta_M)/805388 + 125*cos(1/10)*cos(delta_L - delta_M)/805388 + 8725*sin(1/4)*cos(delta_L - delta_M)/402694 - 8725*sin(1/4)*cos(delta_M - 1/4)/1610776 - 125*cos(1/10)*cos(delta_M - 1/4)/3221552 + 125*cos(1/4)*cos(delta_M - 1/4)/3221552 + 20975*sin(1/10)*cos(delta_M - 1/4)/3221552 + 5873*cos(delta_M - 1/4)/81461 - 7280/1537 - 2032227*sin(1/4)*cos(1/10)/3221552 - 7068575*sin(1/10)**2/6443104 - 29115*cos(1/10)**2/6443104 - 5803*sin(1/10)/162922 - 42125*sin(1/10)*cos(1/4)/6443104 + 29115*cos(1/10)*cos(1/4)/6443104 + 2513*sin(1/4)/81461 + 2940325*sin(1/10)*sin(1/4)/3221552 + 11781*cos(1/10)/162922 + 1603*sin(1/10)*cos(1/10)/2096 + 19509*cos(1/4)/162922 + 2625*sin(7/20)/3074 + 5255*cos(7/20)/3074",
+          "vol5_abs": 1.2923,
+          "f_track_box": 0.001402,
+          "chi_cert_pct": 26.876,
+          "f_phys_track_box": 0.001402,
+          "chi_phys_pct": 26.876,
+          "chi_orig_box_pct": 35.649,
+          "radii": {
+            "+delta_L": 1.44205,
+            "-delta_L": 1.39097,
+            "+delta_M": 0.50583,
+            "-delta_M": 0.49764,
+            "+E": 0.25755,
+            "-E": 0.24229,
+            "+w_L": 1.8240900000000002,
+            "-w_L": 1.8240900000000002,
+            "+w_M": 0.6629100000000001,
+            "-w_M": 0.6629100000000001,
+            "+(dL+dM)/sqrt2": 0.6972900000000001,
+            "-(dL+dM)/sqrt2": 0.6858900000000001,
+            "+(dL-dM)/sqrt2": 0.64934,
+            "-(dL-dM)/sqrt2": 0.6280100000000001
+          },
+          "proof_wall_s": 18.5102,
+          "complexity": {
+            "supported": true,
+            "raw_nodes": 479,
+            "depth": 6,
+            "dag_nodes": 288,
+            "shared_subexprs_count": 45,
+            "max_denom_bits": 23,
+            "trig_count": 16,
+            "log_count": 1,
+            "has_analytic_ext": false
+          }
+        },
+        "M1_matched_Eshape": {
+          "status": "PROVED",
+          "verifier_method": "PROVED_CPP_DYADIC_HYBRID",
+          "certified": true,
+          "coeffs": {
+            "h_L": "1/29",
+            "a_L": "1/29",
+            "a_M": "1",
+            "a_E": "105/58",
+            "c_psi": "1/49",
+            "c_EE": "20/11",
+            "c_ME": "11/32",
+            "b_psiL": "1/49",
+            "eta_LL": "-1/52",
+            "eta_MM": "17/46",
+            "nu_ME": "1/64"
+          },
+          "c_cert_exact": "577/2048",
+          "c_cert_float": 0.28173828125,
+          "c_phys_exact": "577/2048",
+          "outer_z_box": [
+            [
+              "-7/4",
+              "9/4"
+            ],
+            [
+              "-33/20",
+              "47/20"
+            ],
+            [
+              "7/10",
+              "13/10"
+            ]
+          ],
+          "outer_z_box_phys": [
+            [
+              "-7/4",
+              "9/4"
+            ],
+            [
+              "-33/20",
+              "47/20"
+            ],
+            [
+              "7/10",
+              "13/10"
+            ]
+          ],
+          "expression": "22525472*E**2*sin(delta_L - delta_M)**2/115756081 + 268480*E**2*sin(delta_L - delta_M)*cos(delta_L - delta_M)/115756081 + 800*E**2*cos(delta_L - delta_M)**2/115756081 + 3371045*E**2/980606 + 11*E*delta_M/32 + 6712*E*w_L*sin(delta_L - delta_M)/75313 + 40*E*w_L*cos(delta_L - delta_M)/75313 + E*w_M/64 + 37479808*E*sin(delta_L)*sin(delta_L - delta_M)/115756081 + 223360*E*sin(delta_L)*cos(delta_L - delta_M)/115756081 - 18375*E*sin(delta_M)/44573 - 268480*E*sin(delta_L - delta_M)*cos(delta_L)/115756081 - 29838507269*E*sin(1/10)*sin(delta_L - delta_M)/8366370544 - 177821855*E*sin(delta_L - delta_M)*cos(1/4)/8366370544 + 177821855*E*sin(delta_L - delta_M)*cos(1/10)/8366370544 + 12411965479*E*sin(1/4)*sin(delta_L - delta_M)/4183185272 - 1600*E*cos(delta_L)*cos(delta_L - delta_M)/115756081 - 144375*E*cos(delta_M)/44573 - 2613257905*E*sin(1/4)*cos(delta_L - delta_M)/121312372888 - 37439225*E*cos(1/10)*cos(delta_L - delta_M)/242624745776 + 37439225*E*cos(1/4)*cos(delta_L - delta_M)/242624745776 + 6282301955*E*sin(1/10)*cos(delta_L - delta_M)/242624745776 - 397363*E/204160 - delta_L*w_L/52 - 1396*delta_L*sin(1/4)/44573 - 10*delta_L*cos(1/10)/44573 + 10*delta_L*cos(1/4)/44573 + 1678*delta_L*sin(1/10)/44573 + 17*delta_M*w_M/46 - 2750*delta_M*sin(7/20)/1537 - 11*delta_M/32 - 1145*delta_M*sin(1/10)*cos(1/10)/524 - 20975*delta_M*cos(1/10)*cos(1/4)/1610776 - 8725*delta_M*sin(1/10)*sin(1/4)/805388 + 125*delta_M*sin(1/10)*cos(1/4)/1610776 + 20975*delta_M*sin(1/10)**2/1610776 + 20975*delta_M*cos(1/10)**2/1610776 + 350*delta_M*cos(7/20)/1537 + 1464055*delta_M*sin(1/4)*cos(1/10)/805388 + w_L**2/58 + 5584*w_L*sin(delta_L)/75313 - 40*w_L*cos(delta_L)/75313 - 5584*w_L*sin(1/4)/75313 - 40*w_L*cos(1/10)/75313 + 40*w_L*cos(1/4)/75313 + w_L/208 + 6712*w_L*sin(1/10)/75313 + w_M**2/2 - 1067*w_M/7360 - 450135*log(E)/89146 - 369558525*log(E)*sin(1/10)**2/93425008 - 2202375*log(E)*sin(1/10)*cos(1/4)/93425008 - 13125*log(E)*cos(1/10)*cos(1/4)/93425008 + 13125*log(E)*cos(1/10)**2/93425008 + 916125*log(E)*sin(1/4)*cos(1/10)/46712504 + 153725775*log(E)*sin(1/10)*sin(1/4)/46712504 + 18375*log(E)*sin(7/20)/44573 + 144375*log(E)*cos(7/20)/44573 + 15590528*sin(delta_L)**2/115756081 - 223360*sin(delta_L)*cos(delta_L)/115756081 - 31181056*sin(1/4)*sin(delta_L)/115756081 - 223360*sin(delta_L)*cos(1/10)/115756081 - 10*sin(delta_L)/44573 + 223360*sin(delta_L)*cos(1/4)/115756081 + 37479808*sin(1/10)*sin(delta_L)/115756081 + 8225*sin(delta_M)/44573 - 1464055*sin(1/4)*sin(delta_L - 7/20)/1610776 - 20975*sin(delta_L - 7/20)*cos(1/10)/3221552 + 5*sin(delta_L - 7/20)/44573 + 20975*sin(delta_L - 7/20)*cos(1/4)/3221552 + 3519605*sin(1/10)*sin(delta_L - 7/20)/3221552 - 27817045*sin(1/4)*sin(delta_L - delta_M)/11678126 - 398525*sin(delta_L - delta_M)*cos(1/10)/23356252 + 5*sin(delta_L - delta_M)/44573 + 398525*sin(delta_L - delta_M)*cos(1/4)/23356252 + 66872495*sin(1/10)*sin(delta_L - delta_M)/23356252 - 1464055*sin(1/4)*sin(delta_M - 1/4)/1610776 - 20975*sin(delta_M - 1/4)*cos(1/10)/3221552 + 5*sin(delta_M - 1/4)/44573 + 20975*sin(delta_M - 1/4)*cos(1/4)/3221552 + 3519605*sin(1/10)*sin(delta_M - 1/4)/3221552 + 800*cos(delta_L)**2/115756081 - 1396*cos(delta_L)/44573 - 268480*sin(1/10)*cos(delta_L)/115756081 - 1600*cos(1/4)*cos(delta_L)/115756081 + 1600*cos(1/10)*cos(delta_L)/115756081 + 223360*sin(1/4)*cos(delta_L)/115756081 + 64625*cos(delta_M)/44573 - 839*cos(delta_L - 7/20)/44573 - 20975*sin(1/10)*cos(delta_L - 7/20)/3221552 - 125*cos(1/4)*cos(delta_L - 7/20)/3221552 + 125*cos(1/10)*cos(delta_L - 7/20)/3221552 + 8725*sin(1/4)*cos(delta_L - 7/20)/1610776 - 839*cos(delta_L - delta_M)/44573 - 398525*sin(1/10)*cos(delta_L - delta_M)/23356252 - 2375*cos(1/4)*cos(delta_L - delta_M)/23356252 + 2375*cos(1/10)*cos(delta_L - delta_M)/23356252 + 165775*sin(1/4)*cos(delta_L - delta_M)/11678126 - 8725*sin(1/4)*cos(delta_M - 1/4)/1610776 - 125*cos(1/10)*cos(delta_M - 1/4)/3221552 + 125*cos(1/4)*cos(delta_M - 1/4)/3221552 + 20975*sin(1/10)*cos(delta_M - 1/4)/3221552 + 839*cos(delta_M - 1/4)/44573 - 467987469/313793920 - 152584949491*sin(1/4)*cos(1/10)/242624745776 - 437928810351*sin(1/10)**2/485249491552 - 2189384395*cos(1/10)**2/485249491552 - 829*sin(1/10)/89146 - 223360*sin(1/4)*cos(1/4)/115756081 - 2047091965*sin(1/10)*cos(1/4)/485249491552 + 800*cos(1/4)**2/115756081 + 359*sin(1/4)/44573 + 2186030795*cos(1/10)*cos(1/4)/485249491552 + 15590528*sin(1/4)**2/115756081 + 142887019157*sin(1/10)*sin(1/4)/242624745776 + 1683*cos(1/10)/89146 + 2787*cos(1/4)/89146 + 184994263763*sin(1/10)*cos(1/10)/242624745776 + 2625*sin(7/20)/3074 + 5255*cos(7/20)/3074",
+          "vol5_abs": 2.3716000000000004,
+          "f_track_box": 0.002573,
+          "chi_cert_pct": 30.346,
+          "f_phys_track_box": 0.002573,
+          "chi_phys_pct": 30.346,
+          "chi_orig_box_pct": 40.347,
+          "radii": {
+            "+delta_L": 0.72336,
+            "-delta_L": 0.6881400000000001,
+            "+delta_M": 0.52456,
+            "-delta_M": 0.51266,
+            "+E": 0.25844,
+            "-E": 0.24921000000000001,
+            "+w_L": 4.0423800000000005,
+            "-w_L": 4.0423800000000005,
+            "+w_M": 0.75065,
+            "-w_M": 0.75065,
+            "+(dL+dM)/sqrt2": 0.76729,
+            "-(dL+dM)/sqrt2": 0.74299,
+            "+(dL-dM)/sqrt2": 0.49676000000000003,
+            "-(dL-dM)/sqrt2": 0.49677000000000004
+          },
+          "proof_wall_s": 17.8684,
+          "complexity": {
+            "supported": true,
+            "raw_nodes": 677,
+            "depth": 7,
+            "dag_nodes": 384,
+            "shared_subexprs_count": 76,
+            "max_denom_bits": 39,
+            "trig_count": 16,
+            "log_count": 1,
+            "has_analytic_ext": false
+          }
+        },
+        "A3_damp_only": {
+          "status": "PROVED",
+          "verifier_method": "PROVED_CPP_DYADIC_HYBRID",
+          "c_cert_exact": "59/512",
+          "expression": "16894104*E**2*sin(delta_L - delta_M)**2/68508701 + 201360*E**2*sin(delta_L - delta_M)*cos(delta_L - delta_M)/68508701 + 600*E**2*cos(delta_L - delta_M)**2/68508701 + 1375*E**2/1537 + 5034*E*w_L*sin(delta_L - delta_M)/44573 + 30*E*w_L*cos(delta_L - delta_M)/44573 + 28109856*E*sin(delta_L)*sin(delta_L - delta_M)/68508701 + 167520*E*sin(delta_L)*cos(delta_L - delta_M)/68508701 - 350*E*sin(delta_M)/1537 - 201360*E*sin(delta_L - delta_M)*cos(delta_L)/68508701 - 121469311681*E*sin(1/10)*sin(delta_L - delta_M)/71797118648 - 723893395*E*sin(delta_L - delta_M)*cos(1/4)/71797118648 + 723893395*E*sin(delta_L - delta_M)*cos(1/10)/71797118648 + 50527758971*E*sin(1/4)*sin(delta_L - delta_M)/35898559324 - 1200*E*cos(delta_L)*cos(delta_L - delta_M)/68508701 - 2750*E*cos(delta_M)/1537 - 476679905*E*sin(1/4)*cos(delta_L - delta_M)/35898559324 - 6829225*E*cos(1/10)*cos(delta_L - delta_M)/71797118648 + 6829225*E*cos(1/4)*cos(delta_L - delta_M)/71797118648 + 1145943955*E*sin(1/10)*cos(delta_L - delta_M)/71797118648 + E - 349*delta_L*sin(1/4)/7685 - delta_L*cos(1/10)/3074 + delta_L*cos(1/4)/3074 + 839*delta_L*sin(1/10)/15370 + 2*delta_M*w_M/9 - 2750*delta_M*sin(7/20)/1537 - 1145*delta_M*sin(1/10)*cos(1/10)/524 - 20975*delta_M*cos(1/10)*cos(1/4)/1610776 - 8725*delta_M*sin(1/10)*sin(1/4)/805388 + 125*delta_M*sin(1/10)*cos(1/4)/1610776 + 20975*delta_M*sin(1/10)**2/1610776 + 20975*delta_M*cos(1/10)**2/1610776 + 350*delta_M*cos(7/20)/1537 + 1464055*delta_M*sin(1/4)*cos(1/10)/805388 + w_L**2/40 + 4188*w_L*sin(delta_L)/44573 - 30*w_L*cos(delta_L)/44573 - 4188*w_L*sin(1/4)/44573 - 30*w_L*cos(1/10)/44573 + 30*w_L*cos(1/4)/44573 + 5034*w_L*sin(1/10)/44573 + w_M**2/2 - 7*w_M/90 - 4287*log(E)/1537 - 3519605*log(E)*sin(1/10)**2/1610776 - 20975*log(E)*sin(1/10)*cos(1/4)/1610776 - 125*log(E)*cos(1/10)*cos(1/4)/1610776 + 125*log(E)*cos(1/10)**2/1610776 + 8725*log(E)*sin(1/4)*cos(1/10)/805388 + 1464055*log(E)*sin(1/10)*sin(1/4)/805388 + 350*log(E)*sin(7/20)/1537 + 2750*log(E)*cos(7/20)/1537 + 11692896*sin(delta_L)**2/68508701 - 167520*sin(delta_L)*cos(delta_L)/68508701 - 23385792*sin(1/4)*sin(delta_L)/68508701 - 167520*sin(delta_L)*cos(1/10)/68508701 - sin(delta_L)/3074 + 167520*sin(delta_L)*cos(1/4)/68508701 + 28109856*sin(1/10)*sin(delta_L)/68508701 - 1464055*sin(1/4)*sin(delta_L - 7/20)/1610776 - 20975*sin(delta_L - 7/20)*cos(1/10)/3221552 + sin(delta_L - 7/20)/6148 + 20975*sin(delta_L - 7/20)*cos(1/4)/3221552 + 3519605*sin(1/10)*sin(delta_L - 7/20)/3221552 - 1464055*sin(1/4)*sin(delta_L - delta_M)/1610776 - 20975*sin(delta_L - delta_M)*cos(1/10)/3221552 + sin(delta_L - delta_M)/6148 + 20975*sin(delta_L - delta_M)*cos(1/4)/3221552 + 3519605*sin(1/10)*sin(delta_L - delta_M)/3221552 - 1464055*sin(1/4)*sin(delta_M - 1/4)/1610776 - 20975*sin(delta_M - 1/4)*cos(1/10)/3221552 + sin(delta_M - 1/4)/6148 + 20975*sin(delta_M - 1/4)*cos(1/4)/3221552 + 3519605*sin(1/10)*sin(delta_M - 1/4)/3221552 + 600*cos(delta_L)**2/68508701 - 349*cos(delta_L)/7685 - 201360*sin(1/10)*cos(delta_L)/68508701 - 1200*cos(1/4)*cos(delta_L)/68508701 + 1200*cos(1/10)*cos(delta_L)/68508701 + 167520*sin(1/4)*cos(delta_L)/68508701 - 839*cos(delta_L - 7/20)/30740 - 20975*sin(1/10)*cos(delta_L - 7/20)/3221552 - 125*cos(1/4)*cos(delta_L - 7/20)/3221552 + 125*cos(1/10)*cos(delta_L - 7/20)/3221552 + 8725*sin(1/4)*cos(delta_L - 7/20)/1610776 - 839*cos(delta_L - delta_M)/30740 - 20975*sin(1/10)*cos(delta_L - delta_M)/3221552 - 125*cos(1/4)*cos(delta_L - delta_M)/3221552 + 125*cos(1/10)*cos(delta_L - delta_M)/3221552 + 8725*sin(1/4)*cos(delta_L - delta_M)/1610776 - 8725*sin(1/4)*cos(delta_M - 1/4)/1610776 - 125*cos(1/10)*cos(delta_M - 1/4)/3221552 + 125*cos(1/4)*cos(delta_M - 1/4)/3221552 + 20975*sin(1/10)*cos(delta_M - 1/4)/3221552 + 839*cos(delta_M - 1/4)/30740 - 2912/1537 - 90231332151*sin(1/4)*cos(1/10)/143594237296 - 244247509507*sin(1/10)**2/287188474592 - 1295227695*cos(1/10)**2/287188474592 - 829*sin(1/10)/61480 - 167520*sin(1/4)*cos(1/4)/68508701 - 1033536505*sin(1/10)*cos(1/4)/287188474592 + 600*cos(1/4)**2/68508701 + 359*sin(1/4)/30740 + 1292712495*cos(1/10)*cos(1/4)/287188474592 + 11692896*sin(1/4)**2/68508701 + 72140848049*sin(1/10)*sin(1/4)/143594237296 + 1683*cos(1/10)/61480 + 2787*cos(1/4)/61480 + 109397397143*sin(1/10)*cos(1/10)/143594237296 + 2625*sin(7/20)/3074 + 5255*cos(7/20)/3074"
+        },
+        "A2_frozen_diag": {
+          "status": "PROVED",
+          "verifier_method": "PROVED_CPP_DYADIC_HYBRID",
+          "c_cert_exact": "115/1024",
+          "expression": "1375*E**2/1537 - 350*E*sin(delta_M)/1537 - 3519605*E*sin(1/10)*sin(delta_L - delta_M)/1610776 - 20975*E*sin(delta_L - delta_M)*cos(1/4)/1610776 + 20975*E*sin(delta_L - delta_M)*cos(1/10)/1610776 + 1464055*E*sin(1/4)*sin(delta_L - delta_M)/805388 - 2750*E*cos(delta_M)/1537 - 8725*E*sin(1/4)*cos(delta_L - delta_M)/805388 - 125*E*cos(1/10)*cos(delta_L - delta_M)/1610776 + 125*E*cos(1/4)*cos(delta_L - delta_M)/1610776 + 20975*E*sin(1/10)*cos(delta_L - delta_M)/1610776 + E + 4*delta_L*w_L/27 - 13960*delta_L*sin(1/4)/47647 - 100*delta_L*cos(1/10)/47647 + 100*delta_L*cos(1/4)/47647 + 16780*delta_L*sin(1/10)/47647 + 2*delta_M*w_M/9 - 2750*delta_M*sin(7/20)/1537 - 1145*delta_M*sin(1/10)*cos(1/10)/524 - 20975*delta_M*cos(1/10)*cos(1/4)/1610776 - 8725*delta_M*sin(1/10)*sin(1/4)/805388 + 125*delta_M*sin(1/10)*cos(1/4)/1610776 + 20975*delta_M*sin(1/10)**2/1610776 + 20975*delta_M*cos(1/10)**2/1610776 + 350*delta_M*cos(7/20)/1537 + 1464055*delta_M*sin(1/4)*cos(1/10)/805388 + 5*w_L**2/31 - w_L/27 + w_M**2/2 - 7*w_M/90 - 4287*log(E)/1537 - 3519605*log(E)*sin(1/10)**2/1610776 - 20975*log(E)*sin(1/10)*cos(1/4)/1610776 - 125*log(E)*cos(1/10)*cos(1/4)/1610776 + 125*log(E)*cos(1/10)**2/1610776 + 8725*log(E)*sin(1/4)*cos(1/10)/805388 + 1464055*log(E)*sin(1/10)*sin(1/4)/805388 + 350*log(E)*sin(7/20)/1537 + 2750*log(E)*cos(7/20)/1537 - 100*sin(delta_L)/47647 - 1464055*sin(1/4)*sin(delta_L - 7/20)/1610776 - 20975*sin(delta_L - 7/20)*cos(1/10)/3221552 + 50*sin(delta_L - 7/20)/47647 + 20975*sin(delta_L - 7/20)*cos(1/4)/3221552 + 3519605*sin(1/10)*sin(delta_L - 7/20)/3221552 - 1464055*sin(1/4)*sin(delta_L - delta_M)/1610776 - 20975*sin(delta_L - delta_M)*cos(1/10)/3221552 + 50*sin(delta_L - delta_M)/47647 + 20975*sin(delta_L - delta_M)*cos(1/4)/3221552 + 3519605*sin(1/10)*sin(delta_L - delta_M)/3221552 - 1464055*sin(1/4)*sin(delta_M - 1/4)/1610776 - 20975*sin(delta_M - 1/4)*cos(1/10)/3221552 + 50*sin(delta_M - 1/4)/47647 + 20975*sin(delta_M - 1/4)*cos(1/4)/3221552 + 3519605*sin(1/10)*sin(delta_M - 1/4)/3221552 - 13960*cos(delta_L)/47647 - 8390*cos(delta_L - 7/20)/47647 - 20975*sin(1/10)*cos(delta_L - 7/20)/3221552 - 125*cos(1/4)*cos(delta_L - 7/20)/3221552 + 125*cos(1/10)*cos(delta_L - 7/20)/3221552 + 8725*sin(1/4)*cos(delta_L - 7/20)/1610776 - 8390*cos(delta_L - delta_M)/47647 - 20975*sin(1/10)*cos(delta_L - delta_M)/3221552 - 125*cos(1/4)*cos(delta_L - delta_M)/3221552 + 125*cos(1/10)*cos(delta_L - delta_M)/3221552 + 8725*sin(1/4)*cos(delta_L - delta_M)/1610776 - 8725*sin(1/4)*cos(delta_M - 1/4)/1610776 - 125*cos(1/10)*cos(delta_M - 1/4)/3221552 + 125*cos(1/4)*cos(delta_M - 1/4)/3221552 + 20975*sin(1/10)*cos(delta_M - 1/4)/3221552 + 8390*cos(delta_M - 1/4)/47647 - 2912/1537 - 2032227*sin(1/4)*cos(1/10)/3221552 - 7068575*sin(1/10)**2/6443104 - 4145*sin(1/10)/47647 - 29115*cos(1/10)**2/6443104 - 42125*sin(1/10)*cos(1/4)/6443104 + 29115*cos(1/10)*cos(1/4)/6443104 + 3590*sin(1/4)/47647 + 2940325*sin(1/10)*sin(1/4)/3221552 + 1603*sin(1/10)*cos(1/10)/2096 + 8415*cos(1/10)/47647 + 13935*cos(1/4)/47647 + 2625*sin(7/20)/3074 + 5255*cos(7/20)/3074"
+        }
+      },
+      "baselines": {
+        "Strong-Q": {
+          "status": "REFUTED_BOUNDARY",
+          "certified": false
+        },
+        "Bare": {
+          "status": "REFUTED_LOCAL",
+          "certified": false
+        },
+        "Indep": {
+          "status": "REFUTED_LOCAL",
+          "certified": false
+        },
+        "Tang2026": {
+          "status": "NOT_APPLICABLE_FIXED_E",
+          "certified": false
+        }
+      }
+    },
+    "H2_D": {
+      "label": "Low D_M",
+      "track": "wide_box",
+      "with_row_correction": {
+        "status": "PROVED",
+        "verifier_method": "PROVED_CPP_DYADIC_HYBRID",
+        "certified": true,
+        "coeffs": {
+          "h_L": "3/58",
+          "a_L": "3/58",
+          "a_M": "1",
+          "a_E": "89/40",
+          "c_psi": "1/43",
+          "c_LL": "5/53",
+          "c_MM": "13/64",
+          "c_EE": "115/39",
+          "c_ME": "14/37",
+          "b_psiL": "1/43",
+          "eta_LL": "3/64",
+          "eta_MM": "19/44",
+          "nu_ME": "-3/20"
+        },
+        "c_cert_exact": "417/1024",
+        "c_cert_float": 0.4072265625,
+        "c_phys_exact": "371/1024",
+        "outer_z_box": [
+          [
+            "-7/4",
+            "9/4"
+          ],
+          [
+            "-33/20",
+            "47/20"
+          ],
+          [
+            "7/10",
+            "13/10"
+          ]
+        ],
+        "outer_z_box_phys": [
+          [
+            "-7/4",
+            "9/4"
+          ],
+          [
+            "-33/20",
+            "47/20"
+          ],
+          [
+            "7/10",
+            "13/10"
+          ]
+        ],
+        "expression": "6335289*E**2*sin(delta_L - delta_M)**2/203163734 + 37755*E**2*sin(delta_L - delta_M)*cos(delta_L - delta_M)/101581867 + 225*E**2*cos(delta_L - delta_M)**2/203163734 + 2368565*E**2/479544 + 14*E*delta_M/37 + 2517*E*w_L*sin(delta_L - delta_M)/66091 + 15*E*w_L*cos(delta_L - delta_M)/66091 - 3*E*w_M/20 + 5270598*E*sin(delta_L)*sin(delta_L - delta_M)/101581867 + 31410*E*sin(delta_L)*cos(delta_L - delta_M)/101581867 - 3115*E*sin(delta_M)/6148 - 37755*E*sin(delta_L - delta_M)*cos(delta_L)/101581867 - 4087417947203*E*sin(1/10)*sin(delta_L - delta_M)/851662372928 - 24358867385*E*sin(delta_L - delta_M)*cos(1/4)/851662372928 + 24358867385*E*sin(delta_L - delta_M)*cos(1/10)/851662372928 + 1700248943473*E*sin(1/4)*sin(delta_L - delta_M)/425831186464 - 225*E*cos(delta_L)*cos(delta_L - delta_M)/101581867 - 24475*E*cos(delta_M)/6148 - 10395933475*E*sin(1/4)*cos(delta_L - delta_M)/425831186464 - 148938875*E*cos(1/10)*cos(delta_L - delta_M)/851662372928 + 148938875*E*cos(1/4)*cos(delta_L - delta_M)/851662372928 + 24991943225*E*sin(1/10)*cos(delta_L - delta_M)/851662372928 - 219617*E/57720 + 5*delta_L**2/53 + 3*delta_L*w_L/64 - 5*delta_L/106 - 4188*delta_L*sin(1/4)/44573 - 30*delta_L*cos(1/10)/44573 + 30*delta_L*cos(1/4)/44573 + 5034*delta_L*sin(1/10)/44573 + 13*delta_M**2/64 + 19*delta_M*w_M/44 - 2750*delta_M*sin(7/20)/1537 - 12327*delta_M/23680 - 1145*delta_M*sin(1/10)*cos(1/10)/524 - 20975*delta_M*cos(1/10)*cos(1/4)/1610776 - 8725*delta_M*sin(1/10)*sin(1/4)/805388 + 125*delta_M*sin(1/10)*cos(1/4)/1610776 + 20975*delta_M*sin(1/10)**2/1610776 + 20975*delta_M*cos(1/10)**2/1610776 + 350*delta_M*cos(7/20)/1537 + 1464055*delta_M*sin(1/4)*cos(1/10)/805388 + 3*w_L**2/116 + 2094*w_L*sin(delta_L)/66091 - 15*w_L*cos(delta_L)/66091 - 3*w_L/256 - 2094*w_L*sin(1/4)/66091 - 15*w_L*cos(1/10)/66091 + 15*w_L*cos(1/4)/66091 + 2517*w_L*sin(1/10)/66091 + w_M**2/2 - w_M/880 - 381543*log(E)/61480 - 62648969*log(E)*sin(1/10)**2/12886208 - 373355*log(E)*sin(1/10)*cos(1/4)/12886208 - 2225*log(E)*cos(1/10)*cos(1/4)/12886208 + 2225*log(E)*cos(1/10)**2/12886208 + 155305*log(E)*sin(1/4)*cos(1/10)/6443104 + 26060179*log(E)*sin(1/10)*sin(1/4)/6443104 + 3115*log(E)*sin(7/20)/6148 + 24475*log(E)*cos(7/20)/6148 + 2192418*sin(delta_L)**2/101581867 - 31410*sin(delta_L)*cos(delta_L)/101581867 - 4384836*sin(1/4)*sin(delta_L)/101581867 - 30*sin(delta_L)/44573 - 31410*sin(delta_L)*cos(1/10)/101581867 + 31410*sin(delta_L)*cos(1/4)/101581867 + 5270598*sin(1/10)*sin(delta_L)/101581867 + 1715*sin(delta_M)/6148 - 1464055*sin(1/4)*sin(delta_L - 7/20)/1610776 - 20975*sin(delta_L - 7/20)*cos(1/10)/3221552 + 15*sin(delta_L - 7/20)/44573 + 20975*sin(delta_L - 7/20)*cos(1/4)/3221552 + 3519605*sin(1/10)*sin(delta_L - 7/20)/3221552 - 20203959*sin(1/4)*sin(delta_L - delta_M)/6443104 - 289455*sin(delta_L - delta_M)*cos(1/10)/12886208 + 15*sin(delta_L - delta_M)/44573 + 289455*sin(delta_L - delta_M)*cos(1/4)/12886208 + 48570549*sin(1/10)*sin(delta_L - delta_M)/12886208 - 1464055*sin(1/4)*sin(delta_M - 1/4)/1610776 - 20975*sin(delta_M - 1/4)*cos(1/10)/3221552 + 15*sin(delta_M - 1/4)/44573 + 20975*sin(delta_M - 1/4)*cos(1/4)/3221552 + 3519605*sin(1/10)*sin(delta_M - 1/4)/3221552 + 225*cos(delta_L)**2/203163734 - 4188*cos(delta_L)/44573 - 37755*sin(1/10)*cos(delta_L)/101581867 - 225*cos(1/4)*cos(delta_L)/101581867 + 225*cos(1/10)*cos(delta_L)/101581867 + 31410*sin(1/4)*cos(delta_L)/101581867 + 13475*cos(delta_M)/6148 - 2517*cos(delta_L - 7/20)/44573 - 20975*sin(1/10)*cos(delta_L - 7/20)/3221552 - 125*cos(1/4)*cos(delta_L - 7/20)/3221552 + 125*cos(1/10)*cos(delta_L - 7/20)/3221552 + 8725*sin(1/4)*cos(delta_L - 7/20)/1610776 - 2517*cos(delta_L - delta_M)/44573 - 289455*sin(1/10)*cos(delta_L - delta_M)/12886208 - 1725*cos(1/4)*cos(delta_L - delta_M)/12886208 + 1725*cos(1/10)*cos(delta_L - delta_M)/12886208 + 120405*sin(1/4)*cos(delta_L - delta_M)/6443104 - 8725*sin(1/4)*cos(delta_M - 1/4)/1610776 - 125*cos(1/10)*cos(delta_M - 1/4)/3221552 + 125*cos(1/4)*cos(delta_M - 1/4)/3221552 + 20975*sin(1/10)*cos(delta_M - 1/4)/3221552 + 2517*cos(delta_M - 1/4)/44573 - 62657672873/56778009600 - 134246079297*sin(1/4)*cos(1/10)/212915593232 - 453890424581*sin(1/10)**2/425831186464 - 1923767865*cos(1/10)**2/425831186464 - 2487*sin(1/10)/89146 - 2625814415*sin(1/10)*cos(1/4)/425831186464 - 31410*sin(1/4)*cos(1/4)/101581867 + 225*cos(1/4)**2/203163734 + 2192418*sin(1/4)**2/101581867 + 1923296265*cos(1/10)*cos(1/4)/425831186464 + 1077*sin(1/4)/44573 + 183281846167*sin(1/10)*sin(1/4)/212915593232 + 5049*cos(1/10)/89146 + 162756598321*sin(1/10)*cos(1/10)/212915593232 + 8361*cos(1/4)/89146 + 2625*sin(7/20)/3074 + 5255*cos(7/20)/3074",
+        "vol5_abs": 5.5186,
+        "f_track_box": 0.005988,
+        "chi_cert_pct": 35.93,
+        "f_phys_track_box": 0.004433,
+        "chi_phys_pct": 33.833,
+        "chi_orig_box_pct": 47.384,
+        "radii": {
+          "+delta_L": 1.3354300000000001,
+          "-delta_L": 1.28418,
+          "+delta_M": 0.61531,
+          "-delta_M": 0.6047100000000001,
+          "+E": 0.26284,
+          "-E": 0.25437000000000004,
+          "+w_L": 3.9681300000000004,
+          "-w_L": 3.9681300000000004,
+          "+w_M": 0.9024700000000001,
+          "-w_M": 0.9024700000000001,
+          "+(dL+dM)/sqrt2": 0.8256600000000001,
+          "-(dL+dM)/sqrt2": 0.8119700000000001,
+          "+(dL-dM)/sqrt2": 0.74346,
+          "-(dL-dM)/sqrt2": 0.7258100000000001
+        },
+        "proof_wall_s": 5.8033,
+        "complexity": {
+          "supported": true,
+          "raw_nodes": 688,
+          "depth": 7,
+          "dag_nodes": 395,
+          "shared_subexprs_count": 76,
+          "max_denom_bits": 40,
+          "trig_count": 16,
+          "log_count": 1,
+          "has_analytic_ext": false
+        }
+      },
+      "without_row_correction": {
+        "status": "PROVED",
+        "verifier_method": "PROVED_CPP_DYADIC_HYBRID",
+        "certified": true,
+        "coeffs": {
+          "h_L": "1/14",
+          "a_L": "1/14",
+          "a_M": "1",
+          "a_E": "118/49",
+          "c_LL": "6/59",
+          "c_MM": "13/50",
+          "c_EE": "91/30",
+          "c_ME": "3/8",
+          "eta_LL": "5/53",
+          "eta_MM": "26/61",
+          "nu_ME": "-5/61"
+        },
+        "c_cert_exact": "105/256",
+        "c_cert_float": 0.41015625,
+        "c_phys_exact": "195/512",
+        "outer_z_box": [
+          [
+            "-7/4",
+            "9/4"
+          ],
+          [
+            "-33/20",
+            "47/20"
+          ],
+          [
+            "7/10",
+            "13/10"
+          ]
+        ],
+        "outer_z_box_phys": [
+          [
+            "-7/4",
+            "9/4"
+          ],
+          [
+            "-33/20",
+            "47/20"
+          ],
+          [
+            "7/10",
+            "13/10"
+          ]
+        ],
+        "expression": "11720983*E**2/2259390 + 3*E*delta_M/8 - 5*E*w_M/61 - 5900*E*sin(delta_M)/10759 - 207656695*E*sin(1/10)*sin(delta_L - delta_M)/39464012 - 1237525*E*sin(delta_L - delta_M)*cos(1/4)/39464012 + 1237525*E*sin(delta_L - delta_M)*cos(1/10)/39464012 + 86379245*E*sin(1/4)*sin(delta_L - delta_M)/19732006 - 324500*E*cos(delta_M)/75313 - 514775*E*sin(1/4)*cos(delta_L - delta_M)/19732006 - 7375*E*cos(1/10)*cos(delta_L - delta_M)/39464012 + 7375*E*cos(1/4)*cos(delta_L - delta_M)/39464012 + 1237525*E*sin(1/10)*cos(delta_L - delta_M)/39464012 - 17827*E/4704 + 6*delta_L**2/59 + 5*delta_L*w_L/53 - 3*delta_L/59 - 1396*delta_L*sin(1/4)/10759 - 10*delta_L*cos(1/10)/10759 + 10*delta_L*cos(1/4)/10759 + 1678*delta_L*sin(1/10)/10759 + 13*delta_M**2/50 + 26*delta_M*w_M/61 - 2750*delta_M*sin(7/20)/1537 - 557*delta_M/1000 - 1145*delta_M*sin(1/10)*cos(1/10)/524 - 20975*delta_M*cos(1/10)*cos(1/4)/1610776 - 8725*delta_M*sin(1/10)*sin(1/4)/805388 + 125*delta_M*sin(1/10)*cos(1/4)/1610776 + 20975*delta_M*sin(1/10)**2/1610776 + 20975*delta_M*cos(1/10)**2/1610776 + 350*delta_M*cos(7/20)/1537 + 1464055*delta_M*sin(1/4)*cos(1/10)/805388 + w_L**2/28 - 5*w_L/212 + w_M**2/2 - 41*w_M/610 - 505866*log(E)/75313 - 207656695*log(E)*sin(1/10)**2/39464012 - 1237525*log(E)*sin(1/10)*cos(1/4)/39464012 - 7375*log(E)*cos(1/10)*cos(1/4)/39464012 + 7375*log(E)*cos(1/10)**2/39464012 + 514775*log(E)*sin(1/4)*cos(1/10)/19732006 + 86379245*log(E)*sin(1/10)*sin(1/4)/19732006 + 5900*log(E)*sin(7/20)/10759 + 324500*log(E)*cos(7/20)/75313 - 10*sin(delta_L)/10759 + 3450*sin(delta_M)/10759 - 1464055*sin(1/4)*sin(delta_L - 7/20)/1610776 - 20975*sin(delta_L - 7/20)*cos(1/10)/3221552 + 5*sin(delta_L - 7/20)/10759 + 20975*sin(delta_L - 7/20)*cos(1/4)/3221552 + 3519605*sin(1/10)*sin(delta_L - 7/20)/3221552 - 273778285*sin(1/4)*sin(delta_L - delta_M)/78928024 - 3922325*sin(delta_L - delta_M)*cos(1/10)/157856048 + 5*sin(delta_L - delta_M)/10759 + 3922325*sin(delta_L - delta_M)*cos(1/4)/157856048 + 658166135*sin(1/10)*sin(delta_L - delta_M)/157856048 - 1464055*sin(1/4)*sin(delta_M - 1/4)/1610776 - 20975*sin(delta_M - 1/4)*cos(1/10)/3221552 + 5*sin(delta_M - 1/4)/10759 + 20975*sin(delta_M - 1/4)*cos(1/4)/3221552 + 3519605*sin(1/10)*sin(delta_M - 1/4)/3221552 - 1396*cos(delta_L)/10759 + 189750*cos(delta_M)/75313 - 839*cos(delta_L - 7/20)/10759 - 20975*sin(1/10)*cos(delta_L - 7/20)/3221552 - 125*cos(1/4)*cos(delta_L - 7/20)/3221552 + 125*cos(1/10)*cos(delta_L - 7/20)/3221552 + 8725*sin(1/4)*cos(delta_L - 7/20)/1610776 - 839*cos(delta_L - delta_M)/10759 - 3922325*sin(1/10)*cos(delta_L - delta_M)/157856048 - 23375*cos(1/4)*cos(delta_L - delta_M)/157856048 + 23375*cos(1/10)*cos(delta_L - delta_M)/157856048 + 1631575*sin(1/4)*cos(delta_L - delta_M)/78928024 - 8725*sin(1/4)*cos(delta_M - 1/4)/1610776 - 125*cos(1/10)*cos(delta_M - 1/4)/3221552 + 125*cos(1/4)*cos(delta_M - 1/4)/3221552 + 20975*sin(1/10)*cos(delta_M - 1/4)/3221552 + 839*cos(delta_M - 1/4)/10759 - 25893666817/19043430000 - 2032227*sin(1/4)*cos(1/10)/3221552 - 7068575*sin(1/10)**2/6443104 - 29115*cos(1/10)**2/6443104 - 829*sin(1/10)/21518 - 42125*sin(1/10)*cos(1/4)/6443104 + 29115*cos(1/10)*cos(1/4)/6443104 + 359*sin(1/4)/10759 + 2940325*sin(1/10)*sin(1/4)/3221552 + 1603*sin(1/10)*cos(1/10)/2096 + 1683*cos(1/10)/21518 + 2787*cos(1/4)/21518 + 2625*sin(7/20)/3074 + 5255*cos(7/20)/3074",
+        "vol5_abs": 4.3131,
+        "f_track_box": 0.00468,
+        "chi_cert_pct": 34.202,
+        "f_phys_track_box": 0.00387,
+        "chi_phys_pct": 32.927,
+        "chi_orig_box_pct": 45.176,
+        "radii": {
+          "+delta_L": 1.3711300000000002,
+          "-delta_L": 1.3482,
+          "+delta_M": 0.6085100000000001,
+          "-delta_M": 0.59933,
+          "+E": 0.25669000000000003,
+          "-E": 0.24842,
+          "+w_L": 3.38886,
+          "-w_L": 3.38886,
+          "+w_M": 0.90571,
+          "-w_M": 0.90571,
+          "+(dL+dM)/sqrt2": 0.8064,
+          "-(dL+dM)/sqrt2": 0.7954000000000001,
+          "+(dL-dM)/sqrt2": 0.76448,
+          "-(dL-dM)/sqrt2": 0.7429300000000001
+        },
+        "proof_wall_s": 30.0268,
+        "complexity": {
+          "supported": true,
+          "raw_nodes": 501,
+          "depth": 6,
+          "dag_nodes": 310,
+          "shared_subexprs_count": 45,
+          "max_denom_bits": 35,
+          "trig_count": 16,
+          "log_count": 1,
+          "has_analytic_ext": false
+        }
+      },
+      "ladder": {
+        "M0_matched_E": {
+          "status": "PROVED",
+          "verifier_method": "PROVED_CPP_DYADIC_HYBRID",
+          "certified": true,
+          "coeffs": {
+            "h_L": "5/107",
+            "a_L": "5/107",
+            "a_M": "1",
+            "a_E": "249/100",
+            "c_psi": "1/128",
+            "b_psiL": "1/128",
+            "eta_LL": "1/128",
+            "eta_MM": "32/125"
+          },
+          "c_cert_exact": "229/1024",
+          "c_cert_float": 0.2236328125,
+          "c_phys_exact": "229/1024",
+          "outer_z_box": [
+            [
+              "-7/4",
+              "9/4"
+            ],
+            [
+              "-33/20",
+              "47/20"
+            ],
+            [
+              "7/10",
+              "13/10"
+            ]
+          ],
+          "outer_z_box_phys": [
+            [
+              "-7/4",
+              "9/4"
+            ],
+            [
+              "-33/20",
+              "47/20"
+            ],
+            [
+              "7/10",
+              "13/10"
+            ]
+          ],
+          "expression": "6335289*E**2*sin(delta_L - delta_M)**2/604766464 + 37755*E**2*sin(delta_L - delta_M)*cos(delta_L - delta_M)/302383232 + 225*E**2*cos(delta_L - delta_M)**2/604766464 + 13695*E**2/6148 + 2517*E*w_L*sin(delta_L - delta_M)/196736 + 15*E*w_L*cos(delta_L - delta_M)/196736 + 2635299*E*sin(delta_L)*sin(delta_L - delta_M)/151191616 + 15705*E*sin(delta_L)*cos(delta_L - delta_M)/151191616 - 1743*E*sin(delta_M)/3074 - 37755*E*sin(delta_L - delta_M)*cos(delta_L)/302383232 - 1073449256397*E*sin(1/10)*sin(delta_L - delta_M)/198061016960 - 1279438923*E*sin(delta_L - delta_M)*cos(1/4)/39612203392 + 1279438923*E*sin(delta_L - delta_M)*cos(1/10)/39612203392 + 446524184127*E*sin(1/4)*sin(delta_L - delta_M)/99030508480 - 225*E*cos(delta_L)*cos(delta_L - delta_M)/302383232 - 13695*E*cos(delta_M)/3074 - 536324703*E*sin(1/4)*cos(delta_L - delta_M)/19806101696 - 7683735*E*cos(1/10)*cos(delta_L - delta_M)/39612203392 + 7683735*E*cos(1/4)*cos(delta_L - delta_M)/39612203392 + 1289330733*E*sin(1/10)*cos(delta_L - delta_M)/39612203392 + 249*E/100 + delta_L*w_L/128 - 13960*delta_L*sin(1/4)/164459 - 100*delta_L*cos(1/10)/164459 + 100*delta_L*cos(1/4)/164459 + 16780*delta_L*sin(1/10)/164459 + 32*delta_M*w_M/125 - 2750*delta_M*sin(7/20)/1537 - 1145*delta_M*sin(1/10)*cos(1/10)/524 - 20975*delta_M*cos(1/10)*cos(1/4)/1610776 - 8725*delta_M*sin(1/10)*sin(1/4)/805388 + 125*delta_M*sin(1/10)*cos(1/4)/1610776 + 20975*delta_M*sin(1/10)**2/1610776 + 20975*delta_M*cos(1/10)**2/1610776 + 350*delta_M*cos(7/20)/1537 + 1464055*delta_M*sin(1/4)*cos(1/10)/805388 + 5*w_L**2/214 + 1047*w_L*sin(delta_L)/98368 - 15*w_L*cos(delta_L)/196736 - 1047*w_L*sin(1/4)/98368 - w_L/512 - 15*w_L*cos(1/10)/196736 + 15*w_L*cos(1/4)/196736 + 2517*w_L*sin(1/10)/196736 + w_M**2/2 - 56*w_M/625 - 1067463*log(E)/153700 - 175276329*log(E)*sin(1/10)**2/32215520 - 208911*log(E)*sin(1/10)*cos(1/4)/6443104 - 1245*log(E)*cos(1/10)*cos(1/4)/6443104 + 1245*log(E)*cos(1/10)**2/6443104 + 86901*log(E)*sin(1/4)*cos(1/10)/3221552 + 72909939*log(E)*sin(1/10)*sin(1/4)/16107760 + 1743*log(E)*sin(7/20)/3074 + 13695*log(E)*cos(7/20)/3074 + 1096209*sin(delta_L)**2/151191616 - 15705*sin(delta_L)*cos(delta_L)/151191616 - 1096209*sin(1/4)*sin(delta_L)/75595808 - 100*sin(delta_L)/164459 - 15705*sin(delta_L)*cos(1/10)/151191616 + 15705*sin(delta_L)*cos(1/4)/151191616 + 2635299*sin(1/10)*sin(delta_L)/151191616 + 1043*sin(delta_M)/3074 - 1464055*sin(1/4)*sin(delta_L - 7/20)/1610776 - 20975*sin(delta_L - 7/20)*cos(1/10)/3221552 + 50*sin(delta_L - 7/20)/164459 + 20975*sin(delta_L - 7/20)*cos(1/4)/3221552 + 3519605*sin(1/10)*sin(delta_L - 7/20)/3221552 - 58269389*sin(1/4)*sin(delta_L - delta_M)/16107760 - 166961*sin(delta_L - delta_M)*cos(1/10)/6443104 + 50*sin(delta_L - delta_M)/164459 + 166961*sin(delta_L - delta_M)*cos(1/4)/6443104 + 140080279*sin(1/10)*sin(delta_L - delta_M)/32215520 - 1464055*sin(1/4)*sin(delta_M - 1/4)/1610776 - 20975*sin(delta_M - 1/4)*cos(1/10)/3221552 + 50*sin(delta_M - 1/4)/164459 + 20975*sin(delta_M - 1/4)*cos(1/4)/3221552 + 3519605*sin(1/10)*sin(delta_M - 1/4)/3221552 + 225*cos(delta_L)**2/604766464 - 13960*cos(delta_L)/164459 - 37755*sin(1/10)*cos(delta_L)/302383232 - 225*cos(1/4)*cos(delta_L)/302383232 + 225*cos(1/10)*cos(delta_L)/302383232 + 15705*sin(1/4)*cos(delta_L)/151191616 + 8195*cos(delta_M)/3074 - 8390*cos(delta_L - 7/20)/164459 - 20975*sin(1/10)*cos(delta_L - 7/20)/3221552 - 125*cos(1/4)*cos(delta_L - 7/20)/3221552 + 125*cos(1/10)*cos(delta_L - 7/20)/3221552 + 8725*sin(1/4)*cos(delta_L - 7/20)/1610776 - 8390*cos(delta_L - delta_M)/164459 - 166961*sin(1/10)*cos(delta_L - delta_M)/6443104 - 995*cos(1/4)*cos(delta_L - delta_M)/6443104 + 995*cos(1/10)*cos(delta_L - delta_M)/6443104 + 69451*sin(1/4)*cos(delta_L - delta_M)/3221552 - 8725*sin(1/4)*cos(delta_M - 1/4)/1610776 - 125*cos(1/10)*cos(delta_M - 1/4)/3221552 + 125*cos(1/4)*cos(delta_M - 1/4)/3221552 + 20975*sin(1/10)*cos(delta_M - 1/4)/3221552 + 8390*cos(delta_M - 1/4)/164459 - 181272/38425 - 12492074241*sin(1/4)*cos(1/10)/19806101696 - 86085275341*sin(1/10)**2/79224406784 - 357968565*cos(1/10)**2/79224406784 - 4145*sin(1/10)/164459 - 254038595*sin(1/10)*cos(1/4)/39612203392 - 15705*sin(1/4)*cos(1/4)/151191616 + 225*cos(1/4)**2/604766464 + 1096209*sin(1/4)**2/151191616 + 178969545*cos(1/10)*cos(1/4)/39612203392 + 3590*sin(1/4)/164459 + 17731893931*sin(1/10)*sin(1/4)/19806101696 + 8415*cos(1/10)/164459 + 30290074151*sin(1/10)*cos(1/10)/39612203392 + 13935*cos(1/4)/164459 + 2625*sin(7/20)/3074 + 5255*cos(7/20)/3074",
+          "vol5_abs": 2.5287,
+          "f_track_box": 0.0027440000000000003,
+          "chi_cert_pct": 30.738,
+          "f_phys_track_box": 0.0027440000000000003,
+          "chi_phys_pct": 30.738,
+          "chi_orig_box_pct": 40.417,
+          "radii": {
+            "+delta_L": 1.66541,
+            "-delta_L": 1.54719,
+            "+delta_M": 0.5076900000000001,
+            "-delta_M": 0.49926000000000004,
+            "+E": 0.26041000000000003,
+            "-E": 0.24482,
+            "+w_L": 3.09378,
+            "-w_L": 3.09378,
+            "+w_M": 0.66878,
+            "-w_M": 0.66878,
+            "+(dL+dM)/sqrt2": 0.7080200000000001,
+            "-(dL+dM)/sqrt2": 0.6958000000000001,
+            "+(dL-dM)/sqrt2": 0.65175,
+            "-(dL-dM)/sqrt2": 0.6310100000000001
+          },
+          "proof_wall_s": 6.4005,
+          "complexity": {
+            "supported": true,
+            "raw_nodes": 666,
+            "depth": 7,
+            "dag_nodes": 373,
+            "shared_subexprs_count": 76,
+            "max_denom_bits": 38,
+            "trig_count": 16,
+            "log_count": 1,
+            "has_analytic_ext": false
+          }
+        },
+        "M1_matched_Eshape": {
+          "status": "PROVED",
+          "verifier_method": "PROVED_CPP_DYADIC_HYBRID",
+          "certified": true,
+          "coeffs": {
+            "h_L": "3/40",
+            "a_L": "3/40",
+            "a_M": "1",
+            "a_E": "115/74",
+            "c_psi": "8/115",
+            "c_EE": "109/47",
+            "c_ME": "31/120",
+            "b_psiL": "8/115",
+            "eta_LL": "1/114",
+            "eta_MM": "37/84",
+            "nu_ME": "-31/111"
+          },
+          "c_cert_exact": "163/512",
+          "c_cert_float": 0.318359375,
+          "c_phys_exact": "575/2048",
+          "outer_z_box": [
+            [
+              "-7/4",
+              "9/4"
+            ],
+            [
+              "-33/20",
+              "47/20"
+            ],
+            [
+              "7/10",
+              "13/10"
+            ]
+          ],
+          "outer_z_box_phys": [
+            [
+              "-7/4",
+              "9/4"
+            ],
+            [
+              "-33/20",
+              "47/20"
+            ],
+            [
+              "7/10",
+              "13/10"
+            ]
+          ],
+          "expression": "25341156*E**2*sin(delta_L - delta_M)**2/271672435 + 60408*E**2*sin(delta_L - delta_M)*cos(delta_L - delta_M)/54334487 + 180*E**2*cos(delta_L - delta_M)**2/54334487 + 19829317*E**2/5345686 + 31*E*delta_M/120 + 20136*E*w_L*sin(delta_L - delta_M)/176755 + 24*E*w_L*cos(delta_L - delta_M)/35351 - 31*E*w_M/111 + 42164784*E*sin(delta_L)*sin(delta_L - delta_M)/271672435 + 50256*E*sin(delta_L)*cos(delta_L - delta_M)/54334487 - 20125*E*sin(delta_M)/56869 - 60408*E*sin(delta_L - delta_M)*cos(delta_L)/54334487 - 67611880243901*E*sin(1/10)*sin(delta_L - delta_M)/21068740679120 - 80586269659*E*sin(delta_L - delta_M)*cos(1/4)/4213748135824 + 80586269659*E*sin(delta_L - delta_M)*cos(1/10)/4213748135824 + 28124608110991*E*sin(1/4)*sin(delta_L - delta_M)/10534370339560 - 360*E*cos(delta_L)*cos(delta_L - delta_M)/54334487 - 158125*E*cos(delta_M)/56869 - 37419036281*E*sin(1/4)*cos(delta_L - delta_M)/2106874067912 - 536089345*E*cos(1/10)*cos(delta_L - delta_M)/4213748135824 + 536089345*E*cos(1/4)*cos(delta_L - delta_M)/4213748135824 + 89955792091*E*sin(1/10)*cos(delta_L - delta_M)/4213748135824 - 13249763*E/4173600 + delta_L*w_L/114 - 1047*delta_L*sin(1/4)/7685 - 3*delta_L*cos(1/10)/3074 + 3*delta_L*cos(1/4)/3074 + 2517*delta_L*sin(1/10)/15370 + 37*delta_M*w_M/84 - 2750*delta_M*sin(7/20)/1537 - 31*delta_M/120 - 1145*delta_M*sin(1/10)*cos(1/10)/524 - 20975*delta_M*cos(1/10)*cos(1/4)/1610776 - 8725*delta_M*sin(1/10)*sin(1/4)/805388 + 125*delta_M*sin(1/10)*cos(1/4)/1610776 + 20975*delta_M*sin(1/10)**2/1610776 + 20975*delta_M*cos(1/10)**2/1610776 + 350*delta_M*cos(7/20)/1537 + 1464055*delta_M*sin(1/4)*cos(1/10)/805388 + 3*w_L**2/80 + 16752*w_L*sin(delta_L)/176755 - 24*w_L*cos(delta_L)/35351 - 16752*w_L*sin(1/4)/176755 - w_L/456 - 24*w_L*cos(1/10)/35351 + 24*w_L*cos(1/4)/35351 + 20136*w_L*sin(1/10)/176755 + w_M**2/2 + 1111*w_M/8880 - 493005*log(E)/113738 - 404754575*log(E)*sin(1/10)**2/119197424 - 2412125*log(E)*sin(1/10)*cos(1/4)/119197424 - 14375*log(E)*cos(1/10)*cos(1/4)/119197424 + 14375*log(E)*cos(1/10)**2/119197424 + 1003375*log(E)*sin(1/4)*cos(1/10)/59598712 + 168366325*log(E)*sin(1/10)*sin(1/4)/59598712 + 20125*log(E)*sin(7/20)/56869 + 158125*log(E)*cos(7/20)/56869 + 17539344*sin(delta_L)**2/271672435 - 50256*sin(delta_L)*cos(delta_L)/54334487 - 35078688*sin(1/4)*sin(delta_L)/271672435 - 3*sin(delta_L)/3074 - 50256*sin(delta_L)*cos(1/10)/54334487 + 50256*sin(delta_L)*cos(1/4)/54334487 + 42164784*sin(1/10)*sin(delta_L)/271672435 + 7175*sin(delta_M)/56869 - 1464055*sin(1/4)*sin(delta_L - 7/20)/1610776 - 20975*sin(delta_L - 7/20)*cos(1/10)/3221552 + 3*sin(delta_L - 7/20)/6148 + 20975*sin(delta_L - 7/20)*cos(1/4)/3221552 + 3519605*sin(1/10)*sin(delta_L - 7/20)/3221552 - 57098145*sin(1/4)*sin(delta_L - delta_M)/29799356 - 818025*sin(delta_L - delta_M)*cos(1/10)/59598712 + 3*sin(delta_L - delta_M)/6148 + 818025*sin(delta_L - delta_M)*cos(1/4)/59598712 + 137264595*sin(1/10)*sin(delta_L - delta_M)/59598712 - 1464055*sin(1/4)*sin(delta_M - 1/4)/1610776 - 20975*sin(delta_M - 1/4)*cos(1/10)/3221552 + 3*sin(delta_M - 1/4)/6148 + 20975*sin(delta_M - 1/4)*cos(1/4)/3221552 + 3519605*sin(1/10)*sin(delta_M - 1/4)/3221552 + 180*cos(delta_L)**2/54334487 - 1047*cos(delta_L)/7685 - 60408*sin(1/10)*cos(delta_L)/54334487 - 360*cos(1/4)*cos(delta_L)/54334487 + 360*cos(1/10)*cos(delta_L)/54334487 + 50256*sin(1/4)*cos(delta_L)/54334487 + 56375*cos(delta_M)/56869 - 2517*cos(delta_L - 7/20)/30740 - 20975*sin(1/10)*cos(delta_L - 7/20)/3221552 - 125*cos(1/4)*cos(delta_L - 7/20)/3221552 + 125*cos(1/10)*cos(delta_L - 7/20)/3221552 + 8725*sin(1/4)*cos(delta_L - 7/20)/1610776 - 2517*cos(delta_L - delta_M)/30740 - 818025*sin(1/10)*cos(delta_L - delta_M)/59598712 - 4875*cos(1/4)*cos(delta_L - delta_M)/59598712 + 4875*cos(1/10)*cos(delta_L - delta_M)/59598712 + 340275*sin(1/4)*cos(delta_L - delta_M)/29799356 - 8725*sin(1/4)*cos(delta_M - 1/4)/1610776 - 125*cos(1/10)*cos(delta_M - 1/4)/3221552 + 125*cos(1/4)*cos(delta_M - 1/4)/3221552 + 20975*sin(1/10)*cos(delta_M - 1/4)/3221552 + 2517*cos(delta_M - 1/4)/30740 - 3430294669/6414823200 - 71735920101*sin(1/4)*cos(1/10)/113885084752 - 1143175848173*sin(1/10)**2/1138850847520 - 1028489805*cos(1/10)**2/227770169504 - 2487*sin(1/10)/61480 - 1235930539*sin(1/10)*cos(1/4)/227770169504 - 50256*sin(1/4)*cos(1/4)/54334487 + 180*cos(1/4)**2/54334487 + 17539344*sin(1/4)**2/271672435 + 1027735245*cos(1/10)*cos(1/4)/227770169504 + 1077*sin(1/4)/30740 + 431339758111*sin(1/10)*sin(1/4)/569425423760 + 86971567493*sin(1/10)*cos(1/10)/113885084752 + 5049*cos(1/10)/61480 + 8361*cos(1/4)/61480 + 2625*sin(7/20)/3074 + 5255*cos(7/20)/3074",
+          "vol5_abs": 3.544,
+          "f_track_box": 0.0038450000000000003,
+          "chi_cert_pct": 32.884,
+          "f_phys_track_box": 0.0027760000000000003,
+          "chi_phys_pct": 30.81,
+          "chi_orig_box_pct": 43.311,
+          "radii": {
+            "+delta_L": 0.9674600000000001,
+            "-delta_L": 0.91376,
+            "+delta_M": 0.5857100000000001,
+            "-delta_M": 0.5726300000000001,
+            "+E": 0.26977,
+            "-E": 0.26133,
+            "+w_L": 2.9136900000000003,
+            "-w_L": 2.9136900000000003,
+            "+w_M": 0.79795,
+            "-w_M": 0.79795,
+            "+(dL+dM)/sqrt2": 0.81942,
+            "-(dL+dM)/sqrt2": 0.7976500000000001,
+            "+(dL-dM)/sqrt2": 0.61428,
+            "-(dL-dM)/sqrt2": 0.60738
+          },
+          "proof_wall_s": 22.895400000000002,
+          "complexity": {
+            "supported": true,
+            "raw_nodes": 677,
+            "depth": 7,
+            "dag_nodes": 384,
+            "shared_subexprs_count": 76,
+            "max_denom_bits": 45,
+            "trig_count": 16,
+            "log_count": 1,
+            "has_analytic_ext": false
+          }
+        },
+        "A3_damp_only": {
+          "status": "PROVED",
+          "verifier_method": "PROVED_CPP_DYADIC_HYBRID",
+          "c_cert_exact": "59/512",
+          "expression": "40123497*E**2*sin(delta_L - delta_M)**2/236236900 + 47823*E**2*sin(delta_L - delta_M)*cos(delta_L - delta_M)/23623690 + 57*E**2*cos(delta_L - delta_M)**2/9449476 + 1375*E**2/1537 + 15941*E*w_L*sin(delta_L - delta_M)/76850 + 19*E*w_L*cos(delta_L - delta_M)/15370 + 16690227*E*sin(delta_L)*sin(delta_L - delta_M)/59059225 + 19893*E*sin(delta_L)*cos(delta_L - delta_M)/11811845 - 350*E*sin(delta_M)/1537 - 47823*E*sin(delta_L - delta_M)*cos(delta_L)/23623690 - 114216109697*E*sin(1/10)*sin(delta_L - delta_M)/61894067800 - 136133623*E*sin(delta_L - delta_M)*cos(1/4)/12378813560 + 136133623*E*sin(delta_L - delta_M)*cos(1/10)/12378813560 + 47510634427*E*sin(1/4)*sin(delta_L - delta_M)/30947033900 - 57*E*cos(delta_L)*cos(delta_L - delta_M)/4724738 - 2750*E*cos(delta_M)/1537 - 77475557*E*sin(1/4)*cos(delta_L - delta_M)/6189406780 - 221993*E*cos(1/10)*cos(delta_L - delta_M)/2475762712 + 221993*E*cos(1/4)*cos(delta_L - delta_M)/2475762712 + 186252127*E*sin(1/10)*cos(delta_L - delta_M)/12378813560 + E - 2792*delta_L*sin(1/4)/7685 - 4*delta_L*cos(1/10)/1537 + 4*delta_L*cos(1/4)/1537 + 3356*delta_L*sin(1/10)/7685 + delta_M*w_M/4 - 2750*delta_M*sin(7/20)/1537 - 1145*delta_M*sin(1/10)*cos(1/10)/524 - 20975*delta_M*cos(1/10)*cos(1/4)/1610776 - 8725*delta_M*sin(1/10)*sin(1/4)/805388 + 125*delta_M*sin(1/10)*cos(1/4)/1610776 + 20975*delta_M*sin(1/10)**2/1610776 + 20975*delta_M*cos(1/10)**2/1610776 + 350*delta_M*cos(7/20)/1537 + 1464055*delta_M*sin(1/4)*cos(1/10)/805388 + w_L**2/10 + 6631*w_L*sin(delta_L)/38425 - 19*w_L*cos(delta_L)/15370 - 6631*w_L*sin(1/4)/38425 - 19*w_L*cos(1/10)/15370 + 19*w_L*cos(1/4)/15370 + 15941*w_L*sin(1/10)/76850 + w_M**2/2 - 7*w_M/80 - 4287*log(E)/1537 - 3519605*log(E)*sin(1/10)**2/1610776 - 20975*log(E)*sin(1/10)*cos(1/4)/1610776 - 125*log(E)*cos(1/10)*cos(1/4)/1610776 + 125*log(E)*cos(1/10)**2/1610776 + 8725*log(E)*sin(1/4)*cos(1/10)/805388 + 1464055*log(E)*sin(1/10)*sin(1/4)/805388 + 350*log(E)*sin(7/20)/1537 + 2750*log(E)*cos(7/20)/1537 + 6942657*sin(delta_L)**2/59059225 - 19893*sin(delta_L)*cos(delta_L)/11811845 - 13885314*sin(1/4)*sin(delta_L)/59059225 - 4*sin(delta_L)/1537 - 19893*sin(delta_L)*cos(1/10)/11811845 + 19893*sin(delta_L)*cos(1/4)/11811845 + 16690227*sin(1/10)*sin(delta_L)/59059225 - 1464055*sin(1/4)*sin(delta_L - 7/20)/1610776 - 20975*sin(delta_L - 7/20)*cos(1/10)/3221552 + 2*sin(delta_L - 7/20)/1537 + 20975*sin(delta_L - 7/20)*cos(1/4)/3221552 + 3519605*sin(1/10)*sin(delta_L - 7/20)/3221552 - 1464055*sin(1/4)*sin(delta_L - delta_M)/1610776 - 20975*sin(delta_L - delta_M)*cos(1/10)/3221552 + 2*sin(delta_L - delta_M)/1537 + 20975*sin(delta_L - delta_M)*cos(1/4)/3221552 + 3519605*sin(1/10)*sin(delta_L - delta_M)/3221552 - 1464055*sin(1/4)*sin(delta_M - 1/4)/1610776 - 20975*sin(delta_M - 1/4)*cos(1/10)/3221552 + 2*sin(delta_M - 1/4)/1537 + 20975*sin(delta_M - 1/4)*cos(1/4)/3221552 + 3519605*sin(1/10)*sin(delta_M - 1/4)/3221552 + 57*cos(delta_L)**2/9449476 - 2792*cos(delta_L)/7685 - 47823*sin(1/10)*cos(delta_L)/23623690 - 57*cos(1/4)*cos(delta_L)/4724738 + 57*cos(1/10)*cos(delta_L)/4724738 + 19893*sin(1/4)*cos(delta_L)/11811845 - 1678*cos(delta_L - 7/20)/7685 - 20975*sin(1/10)*cos(delta_L - 7/20)/3221552 - 125*cos(1/4)*cos(delta_L - 7/20)/3221552 + 125*cos(1/10)*cos(delta_L - 7/20)/3221552 + 8725*sin(1/4)*cos(delta_L - 7/20)/1610776 - 1678*cos(delta_L - delta_M)/7685 - 20975*sin(1/10)*cos(delta_L - delta_M)/3221552 - 125*cos(1/4)*cos(delta_L - delta_M)/3221552 + 125*cos(1/10)*cos(delta_L - delta_M)/3221552 + 8725*sin(1/4)*cos(delta_L - delta_M)/1610776 - 8725*sin(1/4)*cos(delta_M - 1/4)/1610776 - 125*cos(1/10)*cos(delta_M - 1/4)/3221552 + 125*cos(1/4)*cos(delta_M - 1/4)/3221552 + 20975*sin(1/10)*cos(delta_M - 1/4)/3221552 + 1678*cos(delta_M - 1/4)/7685 - 2912/1537 - 15575968767*sin(1/4)*cos(1/10)/24757627120 - 829*sin(1/10)/7685 - 229560569519*sin(1/10)**2/247576271200 - 44690019*cos(1/10)**2/9903050848 - 223493617*sin(1/10)*cos(1/4)/49515254240 - 19893*sin(1/4)*cos(1/4)/11811845 + 57*cos(1/4)**2/9449476 + 44630283*cos(1/10)*cos(1/4)/9903050848 + 6942657*sin(1/4)**2/59059225 + 77999272333*sin(1/10)*sin(1/4)/123788135600 + 718*sin(1/4)/7685 + 18884269031*sin(1/10)*cos(1/10)/24757627120 + 1683*cos(1/10)/7685 + 2625*sin(7/20)/3074 + 2787*cos(1/4)/7685 + 5255*cos(7/20)/3074"
+        },
+        "A2_frozen_diag": {
+          "status": "PROVED",
+          "verifier_method": "PROVED_CPP_DYADIC_HYBRID",
+          "c_cert_exact": "7/64",
+          "expression": "1375*E**2/1537 - 350*E*sin(delta_M)/1537 - 3519605*E*sin(1/10)*sin(delta_L - delta_M)/1610776 - 20975*E*sin(delta_L - delta_M)*cos(1/4)/1610776 + 20975*E*sin(delta_L - delta_M)*cos(1/10)/1610776 + 1464055*E*sin(1/4)*sin(delta_L - delta_M)/805388 - 2750*E*cos(delta_M)/1537 - 8725*E*sin(1/4)*cos(delta_L - delta_M)/805388 - 125*E*cos(1/10)*cos(delta_L - delta_M)/1610776 + 125*E*cos(1/4)*cos(delta_L - delta_M)/1610776 + 20975*E*sin(1/10)*cos(delta_L - delta_M)/1610776 + E + 2*delta_L*w_L/29 - 2792*delta_L*sin(1/4)/16907 - 20*delta_L*cos(1/10)/16907 + 20*delta_L*cos(1/4)/16907 + 3356*delta_L*sin(1/10)/16907 + delta_M*w_M/8 - 2750*delta_M*sin(7/20)/1537 - 1145*delta_M*sin(1/10)*cos(1/10)/524 - 20975*delta_M*cos(1/10)*cos(1/4)/1610776 - 8725*delta_M*sin(1/10)*sin(1/4)/805388 + 125*delta_M*sin(1/10)*cos(1/4)/1610776 + 20975*delta_M*sin(1/10)**2/1610776 + 20975*delta_M*cos(1/10)**2/1610776 + 350*delta_M*cos(7/20)/1537 + 1464055*delta_M*sin(1/4)*cos(1/10)/805388 + w_L**2/22 - w_L/58 + w_M**2/2 - 7*w_M/160 - 4287*log(E)/1537 - 3519605*log(E)*sin(1/10)**2/1610776 - 20975*log(E)*sin(1/10)*cos(1/4)/1610776 - 125*log(E)*cos(1/10)*cos(1/4)/1610776 + 125*log(E)*cos(1/10)**2/1610776 + 8725*log(E)*sin(1/4)*cos(1/10)/805388 + 1464055*log(E)*sin(1/10)*sin(1/4)/805388 + 350*log(E)*sin(7/20)/1537 + 2750*log(E)*cos(7/20)/1537 - 20*sin(delta_L)/16907 - 1464055*sin(1/4)*sin(delta_L - 7/20)/1610776 - 20975*sin(delta_L - 7/20)*cos(1/10)/3221552 + 10*sin(delta_L - 7/20)/16907 + 20975*sin(delta_L - 7/20)*cos(1/4)/3221552 + 3519605*sin(1/10)*sin(delta_L - 7/20)/3221552 - 1464055*sin(1/4)*sin(delta_L - delta_M)/1610776 - 20975*sin(delta_L - delta_M)*cos(1/10)/3221552 + 10*sin(delta_L - delta_M)/16907 + 20975*sin(delta_L - delta_M)*cos(1/4)/3221552 + 3519605*sin(1/10)*sin(delta_L - delta_M)/3221552 - 1464055*sin(1/4)*sin(delta_M - 1/4)/1610776 - 20975*sin(delta_M - 1/4)*cos(1/10)/3221552 + 10*sin(delta_M - 1/4)/16907 + 20975*sin(delta_M - 1/4)*cos(1/4)/3221552 + 3519605*sin(1/10)*sin(delta_M - 1/4)/3221552 - 2792*cos(delta_L)/16907 - 1678*cos(delta_L - 7/20)/16907 - 20975*sin(1/10)*cos(delta_L - 7/20)/3221552 - 125*cos(1/4)*cos(delta_L - 7/20)/3221552 + 125*cos(1/10)*cos(delta_L - 7/20)/3221552 + 8725*sin(1/4)*cos(delta_L - 7/20)/1610776 - 1678*cos(delta_L - delta_M)/16907 - 20975*sin(1/10)*cos(delta_L - delta_M)/3221552 - 125*cos(1/4)*cos(delta_L - delta_M)/3221552 + 125*cos(1/10)*cos(delta_L - delta_M)/3221552 + 8725*sin(1/4)*cos(delta_L - delta_M)/1610776 - 8725*sin(1/4)*cos(delta_M - 1/4)/1610776 - 125*cos(1/10)*cos(delta_M - 1/4)/3221552 + 125*cos(1/4)*cos(delta_M - 1/4)/3221552 + 20975*sin(1/10)*cos(delta_M - 1/4)/3221552 + 1678*cos(delta_M - 1/4)/16907 - 2912/1537 - 2032227*sin(1/4)*cos(1/10)/3221552 - 7068575*sin(1/10)**2/6443104 - 829*sin(1/10)/16907 - 29115*cos(1/10)**2/6443104 - 42125*sin(1/10)*cos(1/4)/6443104 + 29115*cos(1/10)*cos(1/4)/6443104 + 718*sin(1/4)/16907 + 2940325*sin(1/10)*sin(1/4)/3221552 + 1603*sin(1/10)*cos(1/10)/2096 + 153*cos(1/10)/1537 + 2787*cos(1/4)/16907 + 2625*sin(7/20)/3074 + 5255*cos(7/20)/3074"
+        }
+      },
+      "baselines": {
+        "Strong-Q": {
+          "status": "REFUTED_BOUNDARY",
+          "certified": false
+        },
+        "Bare": {
+          "status": "REFUTED_LOCAL",
+          "certified": false
+        },
+        "Indep": {
+          "status": "REFUTED_LOCAL",
+          "certified": false
+        },
+        "Tang2026": {
+          "status": "NOT_APPLICABLE_FIXED_E",
+          "certified": false
+        }
+      }
+    }
+  }
+}
